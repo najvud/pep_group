@@ -1,12 +1,35 @@
 {
-  "generated_at": "2026-11-30T00:58:19.947023+00:00",
+  "generated_at": "2026-11-30T09:36:09.833638+00:00",
   "pagination": {
     "page": 4,
     "page_size": 16,
-    "total_posts": 64,
-    "total_pages": 4
+    "total_posts": 65,
+    "total_pages": 5
   },
   "posts": [
+    {
+      "id": 2006,
+      "date": "2026-09-17T07:30:49+00:00",
+      "text": "♥️ Споры с ФАС: предотвратить, выиграть или договориться?\n\n8 октября на встрече Антимонопольного клуба журнала «Конкуренция и право» разберемся, как бизнесу выстроить стратегию в споре с антимонопольным органом — от профилактики до судебного разбирательства.\n\n♥️ Обсудим:\n— как предотвратить спор с ФАС;\n— что делать, если дело уже дошло до суда;\n— когда стоит бороться за победу, а когда — искать компромисс с регулятором.\n\n♥️ На одной площадке встретятся представители ФАС, бизнеса и консультанты, которые ведут антимонопольные споры на практике.\n\nОт «Пепеляев Групп» в дискуссии участвует Айдар Султанов, руководитель представительства «Пепеляев Групп» в Республике Татарстан.\n\nМодератор — Илья Тюленев, руководитель антимонопольной практики «Пепеляев Групп», главный эксперт журнала «Конкуренция и право».\n\n♥️ Подробности и регистрация по ссылке",
+      "text_html": "♥️ Споры с ФАС: предотвратить, выиграть или договориться?<br><br>8 октября на встрече Антимонопольного клуба журнала «Конкуренция и право» разберемся, как бизнесу выстроить стратегию в споре с антимонопольным органом — от профилактики до судебного разбирательства.<br><br>♥️ Обсудим:<br>— как предотвратить спор с ФАС;<br>— что делать, если дело уже дошло до суда;<br>— когда стоит бороться за победу, а когда — искать компромисс с регулятором.<br><br>♥️ На одной площадке встретятся представители ФАС, бизнеса и консультанты, которые ведут антимонопольные споры на практике.<br><br>От «Пепеляев Групп» в дискуссии участвует <a href=\"https://www.pgplaw.ru/to-get-the-team/sultanov/\" target=\"_blank\" rel=\"noopener noreferrer\">Айдар Султанов</a>, руководитель представительства «Пепеляев Групп» в Республике Татарстан.<br><br>Модератор — <a href=\"https://www.pgplaw.ru/to-get-the-team/tiulenev/\" target=\"_blank\" rel=\"noopener noreferrer\">Илья Тюленев</a>, руководитель антимонопольной практики «Пепеляев Групп», главный эксперт журнала «Конкуренция и право».<br><br>♥️ Подробности и регистрация по <a href=\"https://www.pgplaw.ru/events/upcoming-events/antimopolny-club-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">ссылке</a>",
+      "views": 831,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2006-1-2d5595f10269-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2006-1-2d5595f10269-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/pgp_official/2006",
+      "forwarded_from": {
+        "source_url": "https://t.me/PgAntitrust/1469",
+        "channel_url": "https://t.me/s/PgAntitrust",
+        "channel_username": "PgAntitrust",
+        "channel_title": "PG Antitrust | Антимонопольное право"
+      }
+    },
     {
       "id": 2005,
       "date": "2026-09-16T10:04:59+00:00",
@@ -17,8 +40,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2005-1-377880fcf22c-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2005-1-377880fcf22c-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2005-1-660e8c52d684-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2005-1-660e8c52d684-v4.jpg"
         }
       ],
       "video_url": null,
@@ -35,8 +58,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2004-1-4d677dd776e9-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2004-1-4d677dd776e9-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2004-1-c0168224538f-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2004-1-c0168224538f-v4.jpg"
         }
       ],
       "video_url": null,
@@ -58,12 +81,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2002-1-b37172284a8b-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2002-1-b37172284a8b-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2002-1-f280aa54d1be-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2002-1-f280aa54d1be-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2002-2-ac82887c53d3-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2002-2-ac82887c53d3-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2002-2-d006453c3cc1-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2002-2-d006453c3cc1-v4.jpg"
         }
       ],
       "video_url": null,
@@ -80,8 +103,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2001-1-9b2305ebbee8-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2001-1-9b2305ebbee8-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2001-1-ec526fd938eb-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2001-1-ec526fd938eb-v4.jpg"
         }
       ],
       "video_url": null,
@@ -98,8 +121,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2000-1-fb51ce4f4df2-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2000-1-fb51ce4f4df2-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2000-1-5804736217f3-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2000-1-5804736217f3-v4.jpg"
         }
       ],
       "video_url": null,
@@ -116,8 +139,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1999-1-26ec85c07d3c-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1999-1-26ec85c07d3c-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1999-1-e4ed7b3dad5e-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1999-1-e4ed7b3dad5e-v4.jpg"
         }
       ],
       "video_url": null,
@@ -134,8 +157,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1998-1-94f179e679cc-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1998-1-94f179e679cc-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1998-1-416a1f32ef86-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1998-1-416a1f32ef86-v4.jpg"
         }
       ],
       "video_url": null,
@@ -152,12 +175,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1996-1-16134e8889a2-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1996-1-16134e8889a2-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1996-1-3ed2573de22d-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1996-1-3ed2573de22d-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1996-2-dec9d9c8fefb-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1996-2-dec9d9c8fefb-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1996-2-d7fff05b8a41-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1996-2-d7fff05b8a41-v4.jpg"
         }
       ],
       "video_url": null,
@@ -174,8 +197,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1995-1-352d7be2bd08-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1995-1-352d7be2bd08-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1995-1-bc82f4e96c15-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1995-1-bc82f4e96c15-v4.jpg"
         }
       ],
       "video_url": null,
@@ -187,7 +210,7 @@
       "date": "2026-09-04T10:04:37+00:00",
       "text": "❗️Реклама на запрещенных площадках: как рекламодателям обезопасить себя?\n\nВ выпуске программы Adindex «Дело в рекламе» Илья Тюленев, руководитель антимонопольной практики «Пепеляев Групп», рассказал:\n\n🔸 как распределяется ответственность между сторонами;\n\n🔸 какие условия стоит включать в договоры с блогерами и рекламораспространителями;\n\n🔸 почему важно заранее согласовывать площадки размещения.\n\nОтдельно эксперт остановился на налоговых рисках: расходы на рекламу на запрещённых ресурсах нельзя учитывать при расчёте налогооблагаемой прибыли.\n\n⬆️ Смотрите интервью, чтобы узнать подробнее о рисках рекламодателей и способах их минимизировать.",
       "text_html": "❗️Реклама на запрещенных площадках: как рекламодателям обезопасить себя?<br><br>В <a href=\"https://vkvideo.ru/video-14899079_456247020?t=44m15s\" target=\"_blank\" rel=\"noopener noreferrer\">выпуске программы</a> Adindex «Дело в рекламе» <a href=\"https://www.pgplaw.ru/to-get-the-team/tiulenev/\" target=\"_blank\" rel=\"noopener noreferrer\">Илья Тюленев</a>, руководитель антимонопольной практики «Пепеляев Групп», рассказал:<br><br>🔸 как распределяется ответственность между сторонами;<br><br>🔸 какие условия стоит включать в договоры с блогерами и рекламораспространителями;<br><br>🔸 почему важно заранее согласовывать площадки размещения.<br><br>Отдельно эксперт остановился на налоговых рисках: расходы на рекламу на запрещённых ресурсах нельзя учитывать при расчёте налогооблагаемой прибыли.<br><br>⬆️ Смотрите интервью, чтобы узнать подробнее о рисках рекламодателей и способах их минимизировать.",
-      "views": 877,
+      "views": 878,
       "comments_count": 0,
       "comments_url": null,
       "photos": [],
@@ -210,8 +233,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1993-1-eb1031dacb01-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1993-1-eb1031dacb01-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1993-1-90028208811b-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1993-1-90028208811b-v4.jpg"
         }
       ],
       "video_url": null,
@@ -228,8 +251,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1992-1-afb358d26885-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1992-1-afb358d26885-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1992-1-85e311b0de06-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1992-1-85e311b0de06-v4.jpg"
         }
       ],
       "video_url": null,
@@ -246,12 +269,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1990-1-eefa9e1911af-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1990-1-eefa9e1911af-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1990-1-d33a5486b11c-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1990-1-d33a5486b11c-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1990-2-959b08ac6527-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1990-2-959b08ac6527-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1990-2-68c308b539b6-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1990-2-68c308b539b6-v4.jpg"
         }
       ],
       "video_url": null,
@@ -268,8 +291,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1987-1-66288ac6cda7-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1987-1-66288ac6cda7-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1987-1-fc3a0909bdc5-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1987-1-fc3a0909bdc5-v4.jpg"
         }
       ],
       "video_url": null,
@@ -286,30 +309,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1986-1-a5af9d7f9f58-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1986-1-a5af9d7f9f58-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1986-1-47f437b4407e-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1986-1-47f437b4407e-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/1986",
-      "forwarded_from": null
-    },
-    {
-      "id": 1985,
-      "date": "2026-08-31T12:01:55+00:00",
-      "text": "⚡️️️ Передача предприятий во временное управление государства в случае необеспечения безопасности\n\nПрезидентом РФ подписан Указ, наделяющий Правительство РФ полномочиями по введению временного управления в отношении предприятий в случае невыполнения требований обеспечения безопасности.\n\n📄 Указ вводит возможность установления временного управления имуществом хозяйствующих субъектов в следующих случаях:\n\n🔘 непринятие либо несвоевременное принятие мер по обеспечению безопасности объектов критический инфраструктуры;\n\n🔘 нарушение установленных требований к безопасности;\n\n🔘 создание угрозы безопасности или нормальному функционированию объектов КИ;\n\n🔘 невосстановление или несвоевременное восстановление их функционирования.\n\nУказ вступил в силу 24 августа 2026 года.\n\nВажно!\n\nКомпаниям, чья деятельность связана с объектами КИ, стоит заранее подготовить документальное подтверждение, что приняты все необходимые меры безопасности, включая противодействие атакам беспилотных воздушных судов. Основания для введения временного управления сформулированы широко и оценочно, а наличие такой доказательной базы снижает риск инициирования этой процедуры и облегчает защиту позиции компании в случае спора.\n\nПолный текст алерта доступен по ссылке 👉\n\n📧 Если у вас возникнут вопросы по данной теме, Наталья Коваленко, партнер, и Евгений Леонов, советник «Пепеляев Групп», готовы на них ответить.\n\n#pg_алерты",
-      "text_html": "⚡️️️ Передача предприятий во временное управление государства в случае необеспечения безопасности<br><br>Президентом РФ подписан Указ, наделяющий Правительство РФ полномочиями по введению временного управления в отношении предприятий в случае невыполнения требований обеспечения безопасности.<br><br>📄 Указ вводит возможность установления временного управления имуществом хозяйствующих субъектов в следующих случаях:<br><br>🔘 непринятие либо несвоевременное принятие мер по обеспечению безопасности объектов критический инфраструктуры;<br><br>🔘 нарушение установленных требований к безопасности;<br><br>🔘 создание угрозы безопасности или нормальному функционированию объектов КИ;<br><br>🔘 невосстановление или несвоевременное восстановление их функционирования.<br><br>Указ вступил в силу 24 августа 2026 года.<br><br>Важно!<br><br>Компаниям, чья деятельность связана с объектами КИ, стоит заранее подготовить документальное подтверждение, что приняты все необходимые меры безопасности, включая противодействие атакам беспилотных воздушных судов. Основания для введения временного управления сформулированы широко и оценочно, а наличие такой доказательной базы снижает риск инициирования этой процедуры и облегчает защиту позиции компании в случае спора.<br><br>Полный текст алерта доступен <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/peredacha-predpriyatiy-vo-vremennoe-upravlenie-gosudarstva/\" target=\"_blank\" rel=\"noopener noreferrer\">по ссылке</a> 👉<br><br>📧 Если у вас возникнут вопросы по данной теме, <a href=\"https://www.pgplaw.ru/to-get-the-team/natalya-ivashchenko/\" target=\"_blank\" rel=\"noopener noreferrer\">Наталья Коваленко</a>, партнер, и <a href=\"https://www.pgplaw.ru/to-get-the-team/evgeniy-leonov/\" target=\"_blank\" rel=\"noopener noreferrer\">Евгений Леонов</a>, советник «Пепеляев Групп», готовы на них ответить.<br><br>#pg_алерты",
-      "views": 1790,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1985-1-646a1653b74c-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1985-1-646a1653b74c-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgp_official/1985",
       "forwarded_from": null
     }
   ]
