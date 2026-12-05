@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:16:52.483048+00:00",
+  "generated_at": "2026-12-05T04:28:15.653388+00:00",
   "pagination": {
     "page": 2,
     "page_size": 16,
@@ -37,10 +37,10 @@
       "video_url": null,
       "tg_url": "https://t.me/pgecology/1454",
       "forwarded_from": {
-        "source_url": "https://t.me/pgecology/1454",
-        "channel_url": "https://t.me/s/pgecology",
-        "channel_username": "pgecology",
-        "channel_title": "18:05\n\n  \n    Media is too big\n    VIEW IN TELEGRAM"
+        "source_url": "https://t.me/Mining_MiG/1429",
+        "channel_url": "https://t.me/s/Mining_MiG",
+        "channel_username": "Mining_MiG",
+        "channel_title": "Горное дело МиГ"
       }
     },
     {
@@ -229,8 +229,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1439-1-011d05728376-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1439-1-011d05728376-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1439-1-6eccf2682a11-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1439-1-6eccf2682a11-v4.jpg"
         }
       ],
       "video_url": null,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:16:32.834071+00:00",
+  "generated_at": "2026-12-05T04:28:01.782117+00:00",
   "pagination": {
     "page": 2,
     "page_size": 16,
@@ -24,10 +24,9 @@
       "video_url": null,
       "tg_url": "https://t.me/InvestmentLaw/1154",
       "forwarded_from": {
-        "source_url": "https://t.me/Koshelevaprim/2010",
-        "channel_url": "https://t.me/s/Koshelevaprim",
-        "channel_username": "Koshelevaprim",
-        "channel_title": "Кошелева Наталия"
+        "source_url": "https://t.me/InvestmentLaw/1154",
+        "channel_url": "https://t.me/s/InvestmentLaw",
+        "channel_username": "InvestmentLaw"
       }
     },
     {
@@ -42,10 +41,8 @@
       "video_url": null,
       "tg_url": "https://t.me/InvestmentLaw/1153",
       "forwarded_from": {
-        "source_url": "https://t.me/Koshelevaprim/2009",
-        "channel_url": "https://t.me/s/Koshelevaprim",
-        "channel_username": "Koshelevaprim",
-        "channel_title": "Кошелева Наталия"
+        "source_url": "https://t.me?q=%23%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%BD%D0%BE",
+        "channel_url": "https://t.me?q=%23%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%BD%D0%BE"
       }
     },
     {
@@ -175,8 +172,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/investment-law/media/posts/thumbs/1142-1-1a209d9d812a-v4.jpg",
-          "full_url": "data/channels/investment-law/media/posts/1142-1-1a209d9d812a-v4.jpg"
+          "thumb_url": "data/channels/investment-law/media/posts/thumbs/1142-1-b254f501c3fc-v4.jpg",
+          "full_url": "data/channels/investment-law/media/posts/1142-1-b254f501c3fc-v4.jpg"
         }
       ],
       "video_url": null,
