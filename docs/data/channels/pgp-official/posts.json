@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:39:57.029469+00:00",
+  "generated_at": "2026-12-06T10:54:41.992881+00:00",
   "site": {
     "channel_username": "pgp_official",
     "channel_title": "Pepeliaev Group | Пепеляев Групп",
@@ -19,16 +19,34 @@
   "pagination": {
     "page": 1,
     "page_size": 16,
-    "total_posts": 62,
+    "total_posts": 63,
     "total_pages": 4
   },
   "posts": [
+    {
+      "id": 2094,
+      "date": "2026-12-06T07:01:40+00:00",
+      "text": "🎉 Сегодня день рождения Сергея Геннадьевича Пепеляева!\n\nКажется, в сутках Сергея Геннадьевича по-прежнему больше 24 часов. Иначе сложно объяснить, как в одном расписании помещаются управление компанией, сложнейшие юридические вопросы, преподавание, экспертная работа, новые идеи и еще множество интересов за пределами профессии.\n\n⭐️ Для нас Вы – пример увлеченности своим делом, интеллектуальной смелости и умения не останавливаться на достигнутом.\n\nЖелаем Вам энергии, новых идей и возможностей для их воплощения. Пусть работа продолжает приносить удовольствие, рядом всегда будут интересные собеседники и надежные единомышленники, а поводов для радости будет не меньше, чем для новых свершений.\n\nС днём рождения, Сергей Геннадьевич!\n\nВаша команда ❤️",
+      "text_html": "🎉 Сегодня день рождения Сергея Геннадьевича Пепеляева!<br><br>Кажется, в сутках Сергея Геннадьевича по-прежнему больше 24 часов. Иначе сложно объяснить, как в одном расписании помещаются управление компанией, сложнейшие юридические вопросы, преподавание, экспертная работа, новые идеи и еще множество интересов за пределами профессии.<br><br>⭐️ Для нас Вы – пример увлеченности своим делом, интеллектуальной смелости и умения не останавливаться на достигнутом.<br><br>Желаем Вам энергии, новых идей и возможностей для их воплощения. Пусть работа продолжает приносить удовольствие, рядом всегда будут интересные собеседники и надежные единомышленники, а поводов для радости будет не меньше, чем для новых свершений.<br><br>С днём рождения, Сергей Геннадьевич!<br><br>Ваша команда ❤️",
+      "views": 428,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2094-1-8786b528bbac-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2094-1-8786b528bbac-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/pgp_official/2094",
+      "forwarded_from": null
+    },
     {
       "id": 2089,
       "date": "2026-12-04T12:20:20+00:00",
       "text": "🏆«Пепеляев Групп» улучшила свои позиции в рейтинге Право-300 в 2026 году\n\n«Пепеляев Групп» рекомендована в 39 номинациях федерального и регионального рейтингов, включая специальные номинации.\n\n🔥Впервые фирма участвовала и получила признание в номинациях: медицина, семейное и наследственное право, энергетика, уголовное право.\n\nОфис в Санкт-Петербурге числится в первой группе сразу по трем номинациям:\n🔴Налоговое консультирование и налоговые споры,\n🔴Недвижимость, земля, строительство,\n🔴Корпоративное право / Слияния и поглощения.\n\nТакже мы одержали победу в Специальных номинациях:\n🔴«Законотворческая деятельность» – Реформа законодательства о банкротстве (Юлия Литовцева).\n🔴«Научно-просветительская деятельность» – Магистерская программа МГУ «Право и медицина» (Константин Шарловский).\n\nПодробности – в карточках и на нашем сайте 👉",
       "text_html": "🏆«Пепеляев Групп» улучшила свои позиции в рейтинге Право-300 в 2026 году<br><br>«Пепеляев Групп» рекомендована в 39 номинациях федерального и регионального рейтингов, включая специальные номинации.<br><br>🔥Впервые фирма участвовала и получила признание в номинациях: медицина, семейное и наследственное право, энергетика, уголовное право.<br><br>Офис в Санкт-Петербурге числится в первой группе сразу по трем номинациям:<br>🔴Налоговое консультирование и налоговые споры,<br>🔴Недвижимость, земля, строительство,<br>🔴Корпоративное право / Слияния и поглощения.<br><br>Также мы одержали победу в Специальных номинациях:<br>🔴«Законотворческая деятельность» – Реформа законодательства о банкротстве (Юлия Литовцева).<br>🔴«Научно-просветительская деятельность» – Магистерская программа МГУ «Право и медицина» (Константин Шарловский).<br><br>Подробности – в карточках и на <a href=\"https://www.pgplaw.ru/news/press-releases/pepelyaev-grupp-uluchshila-svoi-pozitsii-v-reytinge-pravo-300-v-2026-godu/\" target=\"_blank\" rel=\"noopener noreferrer\">нашем сайте</a> 👉",
-      "views": 377,
+      "views": 500,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
@@ -62,13 +80,13 @@
       "date": "2026-12-04T07:33:08+00:00",
       "text": "💻 Телекоммуникации, медиа, ИТ, персональные данные: дайджест\n\nВ обзоре собрали принятые акты, ключевые законодательные инициативы, регуляторные тренды, судебную практику и события отрасли.\n\nГлавные новости:\n\n🔘 Установлены сроки перехода значимых объектов КИИ на российское ПО.\n\n🔘 Правительство РФ утвердило правила уплаты технологического сбора за электронику.\n\n🔘 Предлагается обновить перечень радиоэлектронной продукции для целей применения налоговых льгот.\n\n🔘 Минцифры России предлагает правила присвоения ИИ-моделям статуса суверенных и национальных.\n\n🔘 Правительство РФ утвердило правила возмещения средств при мошеннических переводах.\n\nКакие изменения могут повлиять на бизнес, и на что стоит обратить внимание компаниям — читайте по ссылке 👉\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "💻 Телекоммуникации, медиа, ИТ, персональные данные: дайджест<br><br>В обзоре собрали принятые акты, ключевые законодательные инициативы, регуляторные тренды, судебную практику и события отрасли.<br><br>Главные новости:<br><br>🔘 Установлены сроки перехода значимых объектов КИИ на российское ПО.<br><br>🔘 Правительство РФ утвердило правила уплаты технологического сбора за электронику.<br><br>🔘 Предлагается обновить перечень радиоэлектронной продукции для целей применения налоговых льгот.<br><br>🔘 Минцифры России предлагает правила присвоения ИИ-моделям статуса суверенных и национальных.<br><br>🔘 Правительство РФ утвердило правила возмещения средств при мошеннических переводах.<br><br>Какие изменения могут повлиять на бизнес, и на что стоит обратить внимание компаниям — <a href=\"https://www.pgplaw.ru/analytics-and-brochures/telecom-digest/telecom-digest-04-12-26/\" target=\"_blank\" rel=\"noopener noreferrer\">читайте по ссылке</a> 👉<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 430,
+      "views": 487,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2088-1-314a2bf963af-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2088-1-314a2bf963af-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2088-1-725c92328058-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2088-1-725c92328058-v4.jpg"
         }
       ],
       "video_url": null,
@@ -80,33 +98,33 @@
       "date": "2026-12-03T09:02:25+00:00",
       "text": "🎉 Поздравляем коллег и партнеров с Днём юриста!\n\nЮридическая профессия объединяет людей с очень разными талантами: стратегическим мышлением, вниманием к деталям, искусством переговоров и умением находить нестандартные решения.\n\n😄 Сегодня вместе с нашим фирменным персонажем предлагаем взглянуть на профессию немного под другим углом. Собрали пять юридических архетипов, их суперсилы, любимые вопросы и характерные рабочие привычки. Конечно, в каждом из вас могут сочетаться сразу несколько.\n\n🔥 Желаем интересных проектов, профессиональных открытий, смелых идей и удовольствия от любимого дела. И пусть всегда находится место для новых суперспособностей!",
       "text_html": "🎉 Поздравляем коллег и партнеров с Днём юриста!<br><br>Юридическая профессия объединяет людей с очень разными талантами: стратегическим мышлением, вниманием к деталям, искусством переговоров и умением находить нестандартные решения.<br><br>😄 Сегодня вместе с нашим фирменным персонажем предлагаем взглянуть на профессию немного под другим углом. Собрали пять юридических архетипов, их суперсилы, любимые вопросы и характерные рабочие привычки. Конечно, в каждом из вас могут сочетаться сразу несколько.<br><br>🔥 Желаем интересных проектов, профессиональных открытий, смелых идей и удовольствия от любимого дела. И пусть всегда находится место для новых суперспособностей!",
-      "views": 518,
+      "views": 552,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-1-ca2d08d6f008-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2082-1-ca2d08d6f008-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-1-896fd045a6f4-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2082-1-896fd045a6f4-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-2-5bba6c048af1-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2082-2-5bba6c048af1-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-2-bc67ff9cadb9-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2082-2-bc67ff9cadb9-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-3-4a570c21be16-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2082-3-4a570c21be16-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-3-e2c1b9128524-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2082-3-e2c1b9128524-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-4-02eff1124d29-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2082-4-02eff1124d29-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-4-1141f9512231-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2082-4-1141f9512231-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-5-04a5e2ea66ab-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2082-5-04a5e2ea66ab-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-5-e01faf719b27-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2082-5-e01faf719b27-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-6-2190119de7fd-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2082-6-2190119de7fd-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2082-6-14bf7a819f70-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2082-6-14bf7a819f70-v4.jpg"
         }
       ],
       "video_url": null,
@@ -118,13 +136,13 @@
       "date": "2026-12-03T07:10:01+00:00",
       "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️ Налоговые новости. Дайджест за 23-29 ноября 2026 г.\n\n▫️ СпецИнвестРежимы в Сибири и на Дальнем Востоке. Дайджест за 23-29 ноября 2026 г.\n\n▫️ Письма Минфина и ФНС, обновления ноября 2026 г.\n\n▫️ Банкротство: взгляд эксперта. Обзор № 349  за 26 ноября – 2 декабря 2026 г.\n\nПринятые изменения в НК РФ:\n\n🔘 Общие положения Кодекса\n\n🔘 Поддержка компаний в части защиты от БПЛА\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки| MAX| Приложение PG",
       "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-30-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 23-29 ноября 2026 г</a>.<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/spec-invest-obzor/invest-news-digest-30-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">СпецИнвестРежимы в Сибири и на Дальнем Востоке. Дайджест за 23-29 ноября 2026 г</a>.<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/pisma-minfina-i-fns-obnovleniya-noyabrya-2026-g/\" target=\"_blank\" rel=\"noopener noreferrer\">Письма Минфина и ФНС, обновления ноября 2026 г</a>.<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-02-12-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 349  за 26 ноября – 2 декабря 2026 г</a>.<br><br>Принятые изменения в НК РФ:<br><br>🔘 <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/nk-rf-osen-2026-obshchie-polozheniya-kodeksa-prinyato/\" target=\"_blank\" rel=\"noopener noreferrer\">Общие положения Кодекса</a><br><br>🔘 <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/podderzhka-kompaniy-v-chasti-zashchity-ot-bpla-prinyato/\" target=\"_blank\" rel=\"noopener noreferrer\">Поддержка компаний в части защиты от БПЛА</a><br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки</a>| <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX</a>| <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 518,
+      "views": 551,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2081-1-c8b05bf0d853-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2081-1-c8b05bf0d853-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2081-1-75a303339c2f-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2081-1-75a303339c2f-v4.jpg"
         }
       ],
       "video_url": null,
@@ -136,13 +154,13 @@
       "date": "2026-12-01T09:04:28+00:00",
       "text": "💡 Рабы лампы: как цифровизация создает новые риски для налогоплательщиков\n\nВнедрение информационных технологий приводит к тому, что участники налоговых отношений все больше попадают в зависимость от неподконтрольных и непонятных им алгоритмов и процессов.\n\n▫️В своей новой колонке в Forbes управляющий партнер «Пепеляев Групп» Сергей Пепеляев на примерах из практики показывает, к каким последствиям для бизнеса и граждан могут приводить сбои в электронных системах налогового администрирования.\n\n💬 «Притчей во языцех стал ответ инспекторов на просьбы налогоплательщиков обосновать размер начисленных пеней: «Так машина посчитала». Этот пример иллюстрирует превращение всех участников налоговых отношений в «рабов лампы» из сказки про Аладдина, зависящих от неподконтрольных и непонятных им алгоритмов и процессов. А что начнется, когда в России начнут массово внедрять ИИ в работу налоговых органов?»\n\nСергей Пепеляев выделяет три блока правовых проблем, связанных с применением электронных технологий налогового контроля:\n\n1️⃣ Снижение уровня нормативно-технического регулирования работы электронных систем обработки данных.\n2️⃣ Правовая зависимость участников налоговых отношений от электронных систем обработки данных.\n3️⃣ Непроработанность вопросов ответственности за вред, причиненный вследствие сбоев в работе электронных систем. \n\n🔘Эксперт отмечает необходимость разработки новых правовых механизмов, способных защитить права налогоплательщиков в условиях всеобщей цифровизации.\n\nПодробнее читайте на сайте Forbes👉",
       "text_html": "💡 Рабы лампы: как цифровизация создает новые риски для налогоплательщиков<br><br>Внедрение информационных технологий приводит к тому, что участники налоговых отношений все больше попадают в зависимость от неподконтрольных и непонятных им алгоритмов и процессов.<br><br>▫️В своей новой колонке в Forbes управляющий партнер «Пепеляев Групп» <a href=\"https://www.pgplaw.ru/to-get-the-team/sergey-pepeliaev/\" target=\"_blank\" rel=\"noopener noreferrer\">Сергей Пепеляев</a> на примерах из практики показывает, к каким последствиям для бизнеса и граждан могут приводить сбои в электронных системах налогового администрирования.<br><br>💬 «Притчей во языцех стал ответ инспекторов на просьбы налогоплательщиков обосновать размер начисленных пеней: «Так машина посчитала». Этот пример иллюстрирует превращение всех участников налоговых отношений в «рабов лампы» из сказки про Аладдина, зависящих от неподконтрольных и непонятных им алгоритмов и процессов. А что начнется, когда в России начнут массово внедрять ИИ в работу налоговых органов?»<br><br>Сергей Пепеляев выделяет три блока правовых проблем, связанных с применением электронных технологий налогового контроля:<br><br>1️⃣ Снижение уровня нормативно-технического регулирования работы электронных систем обработки данных.<br>2️⃣ Правовая зависимость участников налоговых отношений от электронных систем обработки данных.<br>3️⃣ Непроработанность вопросов ответственности за вред, причиненный вследствие сбоев в работе электронных систем. <br><br>🔘Эксперт отмечает необходимость разработки новых правовых механизмов, способных защитить права налогоплательщиков в условиях всеобщей цифровизации.<br><br><a href=\"https://www.forbes.ru/mneniya/573429-raby-lampy-kak-cifrovizacia-sozdaet-novye-riski-dla-nalogoplatel-sikov\" target=\"_blank\" rel=\"noopener noreferrer\">Подробнее читайте на сайте Forbes</a>👉",
-      "views": 1210,
+      "views": 1290,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2080-1-7993a9621ae1-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2080-1-7993a9621ae1-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2080-1-8f0acf5ffcb1-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2080-1-8f0acf5ffcb1-v4.jpg"
         }
       ],
       "video_url": null,
@@ -154,17 +172,17 @@
       "date": "2026-11-30T07:03:13+00:00",
       "text": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность\n\nДлинный, длительный, долгий. Какое слово выбрать?\n\nЧитайте в карточке правописания!\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность<br><br>Длинный, длительный, долгий. Какое слово выбрать?<br><br>Читайте в карточке правописания!<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 539,
+      "views": 564,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2078-1-6f031dc73e03-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2078-1-6f031dc73e03-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2078-1-c01d3a0995c0-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2078-1-c01d3a0995c0-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2078-2-9ca9401f01aa-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2078-2-9ca9401f01aa-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2078-2-f522854c712d-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2078-2-f522854c712d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -176,22 +194,21 @@
       "date": "2026-11-27T07:20:33+00:00",
       "text": "⚡️Масштабные поправки в Налоговый кодекс. Часть 1\n\nЭксперты «Пепеляев Групп» информируют об изменениях в Налоговом кодексе РФ. Государственная Дума приняла правительственный законопроект № 617-9 с многочисленными поправками в НК РФ.\n\n▫️Налоги на имущество\nПро налогообложение имущества организаций; земельный налог на участки под ИЖС и «дорогие» участки под многоэтажное строительство.\n\n▫️Акцизы для организаций алкогольной, табачной и фармацевтической отраслей\nВ алерте разбираем принятые нормы об акцизах для алкогольной, табачной и фармацевтической отраслей.\n\n▫️ Акцизы для организаций нефтяной индустрии\nРассказываем об изменениях в порядке исчисления и уплаты акцизов для нефтеперерабатывающих заводов: от применения вычетов при давальческой переработке до условий получения и сохранения свидетельства НПЗ.\n\n▫️ТЦО-отчетность и ответственность\nО требованиях к переводу иностранных документов и повышение штрафов в сфере ТЦО.\n\n#алерты_статьи #изменения_законодательства\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "⚡️Масштабные поправки в Налоговый кодекс. Часть 1<br><br>Эксперты «Пепеляев Групп» информируют об <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/?tag=%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F+%D0%B2+%D0%9D%D0%9A+%D0%A0%D0%A4\" target=\"_blank\" rel=\"noopener noreferrer\">изменениях</a> в Налоговом кодексе РФ. Государственная Дума приняла правительственный законопроект № 617-9 с многочисленными поправками в НК РФ.<br><br>▫️<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-nalogi-na-imushchestvo-2/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоги на имущество</a><br>Про налогообложение имущества организаций; земельный налог на участки под ИЖС и «дорогие» участки под многоэтажное строительство.<br><br>▫️<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-aktsizy-alkogol-tabak-farma/\" target=\"_blank\" rel=\"noopener noreferrer\">Акцизы для организаций алкогольной, табачной и фармацевтической отраслей</a><br>В алерте разбираем принятые нормы об акцизах для алкогольной, табачной и фармацевтической отраслей.<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-aktsizy-neft-industria/\" target=\"_blank\" rel=\"noopener noreferrer\">Акцизы для организаций нефтяной индустрии</a><br>Рассказываем об изменениях в порядке исчисления и уплаты акцизов для нефтеперерабатывающих заводов: от применения вычетов при давальческой переработке до условий получения и сохранения свидетельства НПЗ.<br><br>▫️<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-ttso-otchetnost-i-otvetstvennost-2/\" target=\"_blank\" rel=\"noopener noreferrer\">ТЦО-отчетность и ответственность</a><br>О требованиях к переводу иностранных документов и повышение штрафов в сфере ТЦО.<br><br>#алерты_статьи #изменения_законодательства<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 715,
+      "views": 740,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2077-1-3dfdd1c844ae-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2077-1-3dfdd1c844ae-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2077-1-64f47ea3fc5e-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2077-1-64f47ea3fc5e-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/2077",
       "forwarded_from": {
-        "source_url": "https://t.me/PG_Tax/3068",
-        "channel_url": "https://t.me/s/PG_Tax",
-        "channel_username": "PG_Tax",
-        "channel_title": "PG Tax | Налоги"
+        "source_url": "https://t.me/pgp_official/2077",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official"
       }
     },
     {
@@ -199,13 +216,13 @@
       "date": "2026-11-26T13:03:33+00:00",
       "text": "💊 9 декабря приглашаем представителей фармацевтического рынка и сферы медтеха на ежегодную встречу «Пепеляев Групп», которая в этот раз пройдет в формате интеллектуальной игры «Своя игра».\n\nВместе с экспертами вспомним ключевые правовые события уходящего года и обсудим:\n\n▫️Какие изменения законодательства оказались наиболее значимыми для бизнеса?\n▫️Что стало предметом самых острых дискуссий?\n▫️Какие законодательные инициативы и судебные решения могут повлиять на развитие отрасли в будущем?\n\n👍 По традиции предлагаем участникам оценить итоги 2026 года и заглянуть вперед: определить наиболее ожидаемые правовые изменения и события, которые могут повлиять на фарму и медтех в 2027 году.\n\nПроверим, насколько совпадают экспертные оценки участников рынка! \n\n📢 Пройти опрос\n\n🌐 Подробнее о мероприятии и регистрация — по ссылке.\n\n#pg_мероприятия",
       "text_html": "💊 9 декабря приглашаем представителей фармацевтического рынка и сферы медтеха на ежегодную встречу «Пепеляев Групп», которая в этот раз пройдет в формате интеллектуальной игры «Своя игра».<br><br>Вместе с экспертами вспомним ключевые правовые события уходящего года и обсудим:<br><br>▫️Какие изменения законодательства оказались наиболее значимыми для бизнеса?<br>▫️Что стало предметом самых острых дискуссий?<br>▫️Какие законодательные инициативы и судебные решения могут повлиять на развитие отрасли в будущем?<br><br>👍 По традиции предлагаем участникам оценить итоги 2026 года и заглянуть вперед: определить наиболее ожидаемые правовые изменения и события, которые могут повлиять на фарму и медтех в 2027 году.<br><br>Проверим, насколько совпадают экспертные оценки участников рынка! <br><br>📢 <a href=\"https://forms.gle/hQgjE6gKzHQ94x9s5\" target=\"_blank\" rel=\"noopener noreferrer\">Пройти опрос</a><br><br>🌐 Подробнее о мероприятии и регистрация — <a href=\"https://www.pgplaw.ru/events/upcoming-events/pravovye-itogi-goda-v-farmatsevtike-i-medtekhe-/\" target=\"_blank\" rel=\"noopener noreferrer\">по ссылке</a>.<br><br>#pg_мероприятия",
-      "views": 615,
+      "views": 629,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2076-1-4f4ab43841b5-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2076-1-4f4ab43841b5-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2076-1-eb0cebeeb8ed-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2076-1-eb0cebeeb8ed-v4.jpg"
         }
       ],
       "video_url": null,
@@ -222,13 +239,13 @@
       "date": "2026-11-26T10:00:59+00:00",
       "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️Налоговые новости. Дайджест за 16-22 ноября 2026 г.\n\n▫️СпецИнвестРежимы в Сибири и на Дальнем Востоке. Дайджест 16-22 ноября 2026 г.\n\n▫️Банкротство: взгляд эксперта. Обзор № 348 за 19–25 ноября 2026 г.\n\nНаши другие материалы:\n\n🎬Правильное определение материального истца в делах по искам прокуроров\nVK | Rutube | YouTube\n\nПринятые изменения в НК РФ, осень-2026:\n\n🔘Налоги на имущество\n\n🔘Акцизы для организаций алкогольной, табачной и фармацевтической отраслей\n\n🔘Акцизы для организаций нефтяной индустрии\n\n🔘ТЦО-отчетность и ответственность\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️<a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-23-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 16-22 ноября 2026 г.</a><br><br>▫️<a href=\"https://www.pgplaw.ru/analytics-and-brochures/spec-invest-obzor/invest-news-digest-23-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">СпецИнвестРежимы в Сибири и на Дальнем Востоке. Дайджест 16-22 ноября 2026 г.</a><br><br>▫️<a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-25-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 348 за 19–25 ноября 2026 г.</a><br><br>Наши другие материалы:<br><br>🎬<a href=\"https://www.pgplaw.ru/analytics-and-brochures/video/pravilnoe-opredelenie-materialnogo-isttsa-v-delakh-po-iskam-prokurorov/\" target=\"_blank\" rel=\"noopener noreferrer\">Правильное определение материального истца в делах по искам прокуроров</a><br><a href=\"https://vkvideo.ru/video-227047542_456239434\" target=\"_blank\" rel=\"noopener noreferrer\">VK</a> | <a href=\"https://rutube.ru/video/401db7f5fa2e75a010ea302bd024b7c3/\" target=\"_blank\" rel=\"noopener noreferrer\">Rutube</a> | <a href=\"https://youtu.be/uqOTfhpbCHk\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube</a><br><br>Принятые изменения в НК РФ, осень-2026:<br><br>🔘<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-nalogi-na-imushchestvo-2/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоги на имущество</a><br><br>🔘<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-aktsizy-alkogol-tabak-farma/\" target=\"_blank\" rel=\"noopener noreferrer\">Акцизы для организаций алкогольной, табачной и фармацевтической отраслей</a><br><br>🔘<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-aktsizy-neft-industria/\" target=\"_blank\" rel=\"noopener noreferrer\">Акцизы для организаций нефтяной индустрии</a><br><br>🔘<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-ttso-otchetnost-i-otvetstvennost-2/\" target=\"_blank\" rel=\"noopener noreferrer\">ТЦО-отчетность и ответственность</a><br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 621,
+      "views": 630,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2075-1-34e622bf291d-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2075-1-34e622bf291d-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2075-1-a86ab29d6f28-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2075-1-a86ab29d6f28-v4.jpg"
         }
       ],
       "video_url": null,
@@ -240,13 +257,13 @@
       "date": "2026-11-25T09:00:51+00:00",
       "text": "💡В ТПП России представили законопроект по совершенствованию таможенного регулирования\n\n19 ноября 2026 г. в рамках заседания Совета ТПП РФ по таможенной политике Александр Косов, партнер, руководитель практики таможенного права и внешнеторгового регулирования, представил законопроект, направленный на повышение стабильности и предсказуемости таможенного регулирования.\n\n📜 Проект федерального закона «О внесении изменений в статьи 15 и 19 Федерального закона «О таможенном регулировании в Российской Федерации и о внесении изменений в отдельные законодательные акты Российской Федерации» разработан по инициативе Совета с участием ТПП России.\n\n💬 «Законопроект подготовлен в целях повышения стабильности и предсказуемости таможенного регулирования при классификации товаров по единой Товарной номенклатуре внешнеэкономической деятельности Евразийского экономического союза (ТН ВЭД ЕАЭС), а также снижения конфликтного потенциала при проведении таможенного контроля после выпуска товаров».\n\n🔘Документом предлагается законодательно закрепить принцип, согласно которому изменение классификационного подхода не должно ухудшать положение добросовестного участника внешнеэкономической деятельности в отношении поставок, осуществленных до официального изменения такого подхода.\n\nЧитать новость на сайте👉",
       "text_html": "💡В ТПП России представили законопроект по совершенствованию таможенного регулирования<br><br>19 ноября 2026 г. в рамках заседания Совета ТПП РФ по таможенной политике <a href=\"https://www.pgplaw.ru/to-get-the-team/aleksandr-kosov/\" target=\"_blank\" rel=\"noopener noreferrer\">Александр Косов</a>, партнер, руководитель практики таможенного права и внешнеторгового регулирования, представил законопроект, направленный на повышение стабильности и предсказуемости таможенного регулирования.<br><br>📜 Проект федерального закона «О внесении изменений в статьи 15 и 19 Федерального закона «О таможенном регулировании в Российской Федерации и о внесении изменений в отдельные законодательные акты Российской Федерации» разработан по инициативе Совета с участием ТПП России.<br><br>💬 «Законопроект подготовлен в целях повышения стабильности и предсказуемости таможенного регулирования при классификации товаров по единой Товарной номенклатуре внешнеэкономической деятельности Евразийского экономического союза (ТН ВЭД ЕАЭС), а также снижения конфликтного потенциала при проведении таможенного контроля после выпуска товаров».<br><br>🔘Документом предлагается законодательно закрепить принцип, согласно которому изменение классификационного подхода не должно ухудшать положение добросовестного участника внешнеэкономической деятельности в отношении поставок, осуществленных до официального изменения такого подхода.<br><br>Читать новость <a href=\"https://www.pgplaw.ru/news/press-releases/v-tpp-rossii-predstavili-zakonoproekt-po-sovershenstvovaniyu-tamozhennogo-regulirovaniya/\" target=\"_blank\" rel=\"noopener noreferrer\">на сайте</a>👉",
-      "views": 1530,
+      "views": 1540,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2073-1-747231ba0cde-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2073-1-747231ba0cde-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2073-1-98c65d3a8776-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2073-1-98c65d3a8776-v4.jpg"
         }
       ],
       "video_url": null,
@@ -258,7 +275,7 @@
       "date": "2026-11-20T19:30:29+00:00",
       "text": "Сергей Геннадьевич сейчас исполнил реп для всех на Премии Лучшие юридические департаменты 🔥",
       "text_html": "Сергей Геннадьевич сейчас исполнил реп для всех на Премии Лучшие юридические департаменты 🔥",
-      "views": 985,
+      "views": 987,
       "comments_count": 0,
       "comments_url": null,
       "photos": [],
@@ -281,12 +298,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2070-1-5661da0dd247-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2070-1-5661da0dd247-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2070-1-6d1904fbb81b-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2070-1-6d1904fbb81b-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2070-2-a3b5edba0fe5-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2070-2-a3b5edba0fe5-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2070-2-ef19bcdb392d-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2070-2-ef19bcdb392d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -298,13 +315,13 @@
       "date": "2026-11-19T10:04:40+00:00",
       "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️ Телекоммуникации, медиа, ИТ, персональные данные. Дайджест за 29 сентября – 9 ноября 2026 г.\n\n▫️ Налоговые новости. Дайджест за 9-15 ноября 2026 г.\n\n▫️ СпецИнвестРежимы в Сибири и на Дальнем Востоке. Дайджест 9-15 ноября 2026 г.\n\n▫️ Ограничения и меры поддержки для бизнеса: дайджест за 2-15 ноября 2026 г.\n\n▫️ Банкротство: взгляд эксперта. Обзор № 347 за 12–18 ноября 2026 г.\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/telecom-digest/telecom-digest-13-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Телекоммуникации, медиа, ИТ, персональные данные. Дайджест за 29 сентября – 9 ноября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-16-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 9-15 ноября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/spec-invest-obzor/invest-news-digest-16-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">СпецИнвестРежимы в Сибири и на Дальнем Востоке. Дайджест 9-15 ноября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/sanctions-support-digest/support-digest-16-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Ограничения и меры поддержки для бизнеса: дайджест за 2-15 ноября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-18-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 347 за 12–18 ноября 2026 г.</a><br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 994,
+      "views": 998,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2069-1-6151c2ad51d8-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2069-1-6151c2ad51d8-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2069-1-0baf972fbae8-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2069-1-0baf972fbae8-v4.jpg"
         }
       ],
       "video_url": null,
@@ -316,7 +333,7 @@
       "date": "2026-11-18T07:03:37+00:00",
       "text": "Что общего между рэпом и Сергеем Геннадьевичем Пепеляевым?\n\nВсе просто — IT!\n\nНичего не поняли? Сейчас объясним 😁\n\nПепеляев Групп — партнер номинации «IT-компании» премии «Лучшие юридические департаменты — 2026».\n\n🎙️ Что заставило Сергея Геннадьевича зачитать рэп? Конечно, вызовы, с которыми сталкиваются юридические департаменты IT-компаний! Новые технологии, неизведанные правовые вопросы, налоговые риски — обо всем этом Сергей Геннадьевич рассказал в весьма неожиданном формате.\n\nЛучше включить видео и услышать все самим!\n\nЗа победу в номинации «IT-компании» борются:\n\n⭐️ Navio \n⭐️ Циан \n⭐️ Технопарк \n⭐️ Эшелон\n⭐️ HeadHunter \n⭐️ Ренью\n⭐️ НОРБИТ\n⭐️ iSpring \n⭐️ Voximplant\n⭐️ Декодика\n⭐️ Профит-Лига\n⭐️ ЛИГА ЦИФРОВОЙ ЭКОНОМИКИ\n⭐️ Cloud ru\n⭐️ Поле\n⭐️ ИТ-Холдинг Т1\n\n🏆 Победителя номинации «IT-компании» узнаем уже 20 ноября на церемонии награждения в Marriott Imperial Plaza.\n\n🎟 Еще не купили билет? Срочно пишите Наташе.\n\nКоличество мест в зале ограничено. \n\n🩵 Подписаться на канал Премии «Лучшие юридические департаменты»",
       "text_html": "Что общего между рэпом и Сергеем Геннадьевичем Пепеляевым?<br><br>Все просто — IT!<br><br>Ничего не поняли? Сейчас объясним 😁<br><br>Пепеляев Групп — партнер номинации «IT-компании» премии «Лучшие юридические департаменты — 2026».<br><br>🎙️ Что заставило Сергея Геннадьевича зачитать рэп? Конечно, вызовы, с которыми сталкиваются юридические департаменты IT-компаний! Новые технологии, неизведанные правовые вопросы, налоговые риски — обо всем этом Сергей Геннадьевич рассказал в весьма неожиданном формате.<br><br>Лучше включить видео и услышать все самим!<br><br>За победу в номинации «IT-компании» борются:<br><br>⭐️ Navio <br>⭐️ Циан <br>⭐️ Технопарк <br>⭐️ Эшелон<br>⭐️ HeadHunter <br>⭐️ Ренью<br>⭐️ НОРБИТ<br>⭐️ iSpring <br>⭐️ Voximplant<br>⭐️ Декодика<br>⭐️ Профит-Лига<br>⭐️ ЛИГА ЦИФРОВОЙ ЭКОНОМИКИ<br>⭐️ Cloud ru<br>⭐️ Поле<br>⭐️ ИТ-Холдинг Т1<br><br>🏆 Победителя номинации «IT-компании» узнаем уже 20 ноября на церемонии награждения в Marriott Imperial Plaza.<br><br>🎟 Еще не купили билет? Срочно пишите <a href=\"https://t.me/PantyNat\" target=\"_blank\" rel=\"noopener noreferrer\">Наташе.</a><br><br>Количество мест в зале ограничено. <br><br>🩵 <a href=\"https://t.me/+aJJ1ZXxsozAzMmIy\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на канал Премии «Лучшие юридические департаменты»</a>",
-      "views": 1010,
+      "views": 1020,
       "comments_count": 0,
       "comments_url": null,
       "photos": [],
@@ -334,13 +351,13 @@
       "date": "2026-11-17T10:03:19+00:00",
       "text": "🔥Защитили руководителя компании от субсидиарной ответственности\n\nЮристы практики банкротства и антикризисной защиты бизнеса «Пепеляев Групп» добились отмены решения о привлечении клиента к субсидиарной ответственности в деле о банкротстве и защитили активы на сумму около 1 млрд рублей.\n\nДелимся подробностями в карточках и на сайте 👉\n\n#pg_победы",
       "text_html": "🔥Защитили руководителя компании от субсидиарной ответственности<br><br>Юристы <a href=\"https://www.pgplaw.ru/practice-and-industry/practices/bankruptcy/\" target=\"_blank\" rel=\"noopener noreferrer\">практики банкротства и антикризисной защиты бизнеса</a> «Пепеляев Групп» добились отмены решения о привлечении клиента к субсидиарной ответственности в деле о банкротстве и защитили активы на сумму около 1 млрд рублей.<br><br>Делимся подробностями в карточках и <a href=\"https://www.pgplaw.ru/our-experience/258092/\" target=\"_blank\" rel=\"noopener noreferrer\">на сайте</a> 👉<br><br>#pg_победы",
-      "views": 884,
+      "views": 887,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-1-a07b3b07efd1-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2063-1-a07b3b07efd1-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-1-de95221b668a-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2063-1-de95221b668a-v4.jpg"
         },
         {
           "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-2-f031ef75058c-v4.jpg",
@@ -361,28 +378,6 @@
       ],
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/2063",
-      "forwarded_from": null
-    },
-    {
-      "id": 2061,
-      "date": "2026-11-16T07:00:55+00:00",
-      "text": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность\n\nПрежде всего. Обособляется ли запятыми?\n\nЧитайте в карточке правописания!\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
-      "text_html": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность<br><br>Прежде всего. Обособляется ли запятыми?<br><br>Читайте в карточке правописания!<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 850,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2061-1-54c298264618-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2061-1-54c298264618-v4.jpg"
-        },
-        {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2061-2-d2c375852888-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2061-2-d2c375852888-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgp_official/2061",
       "forwarded_from": null
     }
   ]

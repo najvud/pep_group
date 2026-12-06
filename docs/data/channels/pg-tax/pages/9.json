@@ -1,12 +1,35 @@
 {
-  "generated_at": "2026-12-06T02:41:36.204487+00:00",
+  "generated_at": "2026-12-06T10:57:13.819288+00:00",
   "pagination": {
     "page": 9,
     "page_size": 16,
-    "total_posts": 175,
+    "total_posts": 176,
     "total_pages": 11
   },
   "posts": [
+    {
+      "id": 2947,
+      "date": "2026-09-30T13:04:21+00:00",
+      "text": "🛟 Атака БПЛА: почему важно действовать сразу?\n\nПосле атаки перед предприятием одновременно стоят две задачи: \n\n▫️ как можно быстрее восстановить работу;\n▫️ сохранить доказательства, которые понадобятся через несколько недель или месяцев.\n\n❗️ Особое значение имеет причинная связь: у компании должна быть возможность показать не просто факт атаки БПЛА, а какое именно последствие она вызвала и какое конкретное обязательство вследствие этого невозможно было исполнить. \n\nВ каких ситуациях особенно важно действовать оперативно?\n\n🔘повреждено имущество, произошел пожар, авария или остановка производства;\n🔘 необходимо определить размер ущерба или событие является страховым случаем;\n🔘 предприятие не может исполнять обязательства перед контрагентами;\n🔘необходимо подтвердить обстоятельства непреодолимой силы или сформировать доказательства;\n🔘 возбуждено уголовное дело и требуется добиться признания компании потерпевшей.\n\n☝️ В таких ситуациях необходимо создать единую правовую стратегию – сохранить необходимые доказательства, минимизировать финансовые потери и создать правовую основу для последующего возмещения причиненного ущерба.\n\nПодробнее о том, что делать, если атака уже произошла, — на сайте «Пепеляев Групп»👉",
+      "text_html": "🛟 Атака БПЛА: почему важно действовать сразу?<br><br>После атаки перед предприятием одновременно стоят две задачи: <br><br>▫️ как можно быстрее восстановить работу;<br>▫️ сохранить доказательства, которые понадобятся через несколько недель или месяцев.<br><br>❗️ Особое значение имеет причинная связь: у компании должна быть возможность показать не просто факт атаки БПЛА, а какое именно последствие она вызвала и какое конкретное обязательство вследствие этого невозможно было исполнить. <br><br>В каких ситуациях особенно важно действовать оперативно?<br><br>🔘повреждено имущество, произошел пожар, авария или остановка производства;<br>🔘 необходимо определить размер ущерба или событие является страховым случаем;<br>🔘 предприятие не может исполнять обязательства перед контрагентами;<br>🔘необходимо подтвердить обстоятельства непреодолимой силы или сформировать доказательства;<br>🔘 возбуждено уголовное дело и требуется добиться признания компании потерпевшей.<br><br>☝️ В таких ситуациях необходимо создать единую правовую стратегию – сохранить необходимые доказательства, минимизировать финансовые потери и создать правовую основу для последующего возмещения причиненного ущерба.<br><br>Подробнее о том, что делать, если атака уже произошла, — <a href=\"https://www.pgplaw.ru/practice-and-industry/practices/sanktsii-yuridicheskaya-podderzhka-biznesa/yuridicheskaya-podderzhka-biznesa-posle-atak-bpla/\" target=\"_blank\" rel=\"noopener noreferrer\">на сайте «Пепеляев Групп»</a>👉",
+      "views": 858,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2947-1-46d1af13d16b-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2947-1-46d1af13d16b-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/PG_Tax/2947",
+      "forwarded_from": {
+        "source_url": "https://t.me/pgp_official/2015",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official",
+        "channel_title": "Pepeliaev Group | Пепеляев Групп"
+      }
+    },
     {
       "id": 2946,
       "date": "2026-09-30T11:03:14+00:00",
@@ -17,8 +40,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2946-1-9e54e5e6563c-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2946-1-9e54e5e6563c-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2946-1-1be0551d2c6d-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2946-1-1be0551d2c6d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -35,8 +58,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2945-1-9c27f494fbae-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2945-1-9c27f494fbae-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2945-1-7f7fe4747586-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2945-1-7f7fe4747586-v4.jpg"
         }
       ],
       "video_url": null,
@@ -53,8 +76,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2943-1-44016cfedaea-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2943-1-44016cfedaea-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2943-1-9cbfea5a5a5d-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2943-1-9cbfea5a5a5d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -71,8 +94,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2942-1-31c155ced1cc-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2942-1-31c155ced1cc-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2942-1-a5fe1c54e126-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2942-1-a5fe1c54e126-v4.jpg"
         }
       ],
       "video_url": null,
@@ -89,8 +112,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2941-1-5a21e768c183-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2941-1-5a21e768c183-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2941-1-c69a221983a5-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2941-1-c69a221983a5-v4.jpg"
         }
       ],
       "video_url": null,
@@ -107,8 +130,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2940-1-83a70b555725-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2940-1-83a70b555725-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2940-1-209b8c67bc81-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2940-1-209b8c67bc81-v4.jpg"
         }
       ],
       "video_url": null,
@@ -125,8 +148,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2939-1-bcb04c632f0a-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2939-1-bcb04c632f0a-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2939-1-4cbdec5104bb-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2939-1-4cbdec5104bb-v4.jpg"
         }
       ],
       "video_url": null,
@@ -148,8 +171,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2938-1-b1881904f932-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2938-1-b1881904f932-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2938-1-d83142610368-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2938-1-d83142610368-v4.jpg"
         }
       ],
       "video_url": null,
@@ -166,8 +189,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2937-1-dd5f6baae1f5-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2937-1-dd5f6baae1f5-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2937-1-7d1e5ff8793a-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2937-1-7d1e5ff8793a-v4.jpg"
         }
       ],
       "video_url": null,
@@ -184,8 +207,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2936-1-014804e7b329-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2936-1-014804e7b329-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2936-1-8b25eeb087e8-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2936-1-8b25eeb087e8-v4.jpg"
         }
       ],
       "video_url": null,
@@ -202,16 +225,16 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2932-1-041e5c88e942-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2932-1-041e5c88e942-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2932-1-67254c26d509-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2932-1-67254c26d509-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2932-2-09d7e2344464-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2932-2-09d7e2344464-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2932-2-c26b762a5ac6-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2932-2-c26b762a5ac6-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2932-3-0e6076ffde91-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2932-3-0e6076ffde91-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2932-3-8936737854f0-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2932-3-8936737854f0-v4.jpg"
         }
       ],
       "video_url": null,
@@ -228,8 +251,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2931-1-1949e4f868c4-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2931-1-1949e4f868c4-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2931-1-56745def9061-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2931-1-56745def9061-v4.jpg"
         }
       ],
       "video_url": null,
@@ -246,8 +269,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2930-1-ec5f60e2f0f9-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2930-1-ec5f60e2f0f9-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2930-1-c309595c1e7c-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2930-1-c309595c1e7c-v4.jpg"
         }
       ],
       "video_url": null,
@@ -264,8 +287,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2929-1-2606531b7c7c-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2929-1-2606531b7c7c-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2929-1-a6e7048d366d-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2929-1-a6e7048d366d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -282,30 +305,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2928-1-2fb4b9a66b56-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2928-1-2fb4b9a66b56-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2928-1-31602cdd4355-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2928-1-31602cdd4355-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/PG_Tax/2928",
-      "forwarded_from": null
-    },
-    {
-      "id": 2927,
-      "date": "2026-09-22T11:01:31+00:00",
-      "text": "💻 ИИ в суде: почему налоговому юристу пора готовиться\n\nРуководитель Сибирского офиса «Пепеляев Групп» Егор Лысенко комментирует Концепцию внедрения искусственного интеллекта в судопроизводство, принятую ВС РФ.\n\n💬 Верховный Суд утвердил Концепцию внедрения ИИ в судопроизводство. \n\nНа мой взгляд, в ней описан здравый и продуманный круг задач: \n🔴анализ материалов дела и позиций сторон,\n🔴выявление противоречий в доказательствах,\n🔴построение хронологии, \n🔴поиск релевантной практики, \n🔴помощь в подготовке проектов судебных актов.\n\nРешение по делу остаётся за судьёй. \n\n❓ Что меняется для юриста?\n\nХотя решение принимает судья, для стороны это не повод считать, что ничего не меняется. \n\n1️⃣Если такие инструменты будут внедрены, ИИ сможет участвовать в подготовке той первичной картины дела, с которой работает судья: \n🔴краткого изложения доводов, \n🔴связей между фактами и документами, перечня 🔴несостыковок. Это возможное практическое 🔴последствие Концепции.\n\n2️⃣Концепция предполагает сопоставление проекта судебного акта со сложившейся практикой; среди ожидаемых результатов — единообразие и снижение числа отмен. \nНа 2030 год намечен целевой показатель: доля проектов, утверждаемых судьями без существенных правок, — не менее 80%. \n\n☝️ Я вижу здесь риск, что при работе с ИИ судье будет проще ориентироваться на типовое дело, чем заметить отличие конкретного спора.\n\nНо в налоговых спорах дьявол кроется в деталях. По моему опыту, большинство из них — прежде всего споры о фактах: что именно произошло, какими документами это подтверждается и почему похожая на первый взгляд практика неприменима к конкретным обстоятельствам. Потерянная в кратком резюме деталь может изменить восприятие всей позиции налогоплательщика.\n\nЕсли Верховный Суд готовится менять работу с судебным делом, юристам — особенно налоговым литигаторам — тем более нужно готовиться. \n\n💡 Как с этим работать \n\nРаздел III Концепции можно использовать как подсказку, какие навыки работы с ИИ стоит развивать уже сейчас:\n\n   ⚙️ Строить хронологию и искать противоречия в материалах до того, как их обнаружит другая сторона или суд.\n   ⚙️ Проверять для каждого существенного довода связку «факт → доказательство → точная ссылка на источник».\n   ⚙️ Сопоставлять дело с практикой и с помощью ИИ выявлять именно те фактические отличия, которые не позволяют свести спор к шаблону.\n\n☝️ Это не повод доверять языковым моделям юридическую квалификацию или выбор стратегии. \n\nНо это повод активно использовать их как инструмент подготовки позиции, проверять выводы и развивать собственный навык. \nНа мой взгляд, без такого навыка будет всё труднее защищать интересы налогоплательщика в сложном споре.\n\nЕсли вы готовите сложный налоговый спор, готов обсудить, какие из этих проверок уже применимы к вашему доказательственному досье — без раскрытия конфиденциальных материалов.\n\n#комментарий_эксперта\n\n➖➖\n📧 Для проверки позиции в духе Концепции ВС РФ и по всем иным вопросам о налогах цифровой эры пишите Егору напрямую: e.lysenko@pgplaw.ru",
-      "text_html": "💻 ИИ в суде: почему налоговому юристу пора готовиться<br><br>Руководитель Сибирского офиса «Пепеляев Групп» <a href=\"https://www.pgplaw.ru/to-get-the-team/egor-lysenko/\" target=\"_blank\" rel=\"noopener noreferrer\">Егор Лысенко</a> комментирует Концепцию внедрения искусственного интеллекта в судопроизводство, принятую ВС РФ.<br><br>💬 Верховный Суд утвердил <a href=\"https://www.vsrf.ru/about/info/documents_regulations/37649\" target=\"_blank\" rel=\"noopener noreferrer\">Концепцию внедрения ИИ в судопроизводство</a>. <br><br>На мой взгляд, в ней описан здравый и продуманный круг задач: <br>🔴анализ материалов дела и позиций сторон,<br>🔴выявление противоречий в доказательствах,<br>🔴построение хронологии, <br>🔴поиск релевантной практики, <br>🔴помощь в подготовке проектов судебных актов.<br><br>Решение по делу остаётся за судьёй. <br><br>❓ Что меняется для юриста?<br><br>Хотя решение принимает судья, для стороны это не повод считать, что ничего не меняется. <br><br>1️⃣Если такие инструменты будут внедрены, ИИ сможет участвовать в подготовке той первичной картины дела, с которой работает судья: <br>🔴краткого изложения доводов, <br>🔴связей между фактами и документами, перечня 🔴несостыковок. Это возможное практическое 🔴последствие Концепции.<br><br>2️⃣Концепция предполагает сопоставление проекта судебного акта со сложившейся практикой; среди ожидаемых результатов — единообразие и снижение числа отмен. <br>На 2030 год намечен целевой показатель: доля проектов, утверждаемых судьями без существенных правок, — не менее 80%. <br><br>☝️ Я вижу здесь риск, что при работе с ИИ судье будет проще ориентироваться на типовое дело, чем заметить отличие конкретного спора.<br><br>Но в налоговых спорах дьявол кроется в деталях. По моему опыту, большинство из них — прежде всего споры о фактах: что именно произошло, какими документами это подтверждается и почему похожая на первый взгляд практика неприменима к конкретным обстоятельствам. Потерянная в кратком резюме деталь может изменить восприятие всей позиции налогоплательщика.<br><br>Если Верховный Суд готовится менять работу с судебным делом, юристам — особенно налоговым литигаторам — тем более нужно готовиться. <br><br>💡 Как с этим работать <br><br>Раздел III Концепции можно использовать как подсказку, какие навыки работы с ИИ стоит развивать уже сейчас:<br><br>   ⚙️ Строить хронологию и искать противоречия в материалах до того, как их обнаружит другая сторона или суд.<br>   ⚙️ Проверять для каждого существенного довода связку «факт → доказательство → точная ссылка на источник».<br>   ⚙️ Сопоставлять дело с практикой и с помощью ИИ выявлять именно те фактические отличия, которые не позволяют свести спор к шаблону.<br><br>☝️ Это не повод доверять языковым моделям юридическую квалификацию или выбор стратегии. <br><br>Но это повод активно использовать их как инструмент подготовки позиции, проверять выводы и развивать собственный навык. <br>На мой взгляд, без такого навыка будет всё труднее защищать интересы налогоплательщика в сложном споре.<br><br>Если вы готовите сложный налоговый спор, готов обсудить, какие из этих проверок уже применимы к вашему доказательственному досье — без раскрытия конфиденциальных материалов.<br><br>#комментарий_эксперта<br><br>➖➖<br>📧 Для проверки позиции в духе Концепции ВС РФ и по всем иным вопросам о налогах цифровой эры пишите Егору напрямую: e.lysenko@pgplaw.ru",
-      "views": 1030,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2927-1-1c80a8b2c1d0-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2927-1-1c80a8b2c1d0-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/PG_Tax/2927",
       "forwarded_from": null
     }
   ]

@@ -1,12 +1,30 @@
 {
-  "generated_at": "2026-12-06T02:41:36.209528+00:00",
+  "generated_at": "2026-12-06T10:57:13.824375+00:00",
   "pagination": {
     "page": 11,
     "page_size": 16,
-    "total_posts": 175,
+    "total_posts": 176,
     "total_pages": 11
   },
   "posts": [
+    {
+      "id": 2909,
+      "date": "2026-09-14T10:29:05+00:00",
+      "text": "📢 Новости региональных УФНС\n\nНа сайте \"Налоговеда\" опубликован обзор новостей региональных УФНС за август.\n\nВ фокусе внимания Управлений службы:\n     🔴разъяснения законодательства по вопросам исчисления НДФЛ, НДС, налога на прибыль,\n     🔴новый порядок применения смягчающих обстоятельств,\n     🔴изменения в порядке распоряжения средствами на ЕНС,\n     🔴итоги контрольной работы за первое полугодие 2026.\n\n#обзор_новостей_УФНС\n\n➖➖\n💡 Индивидуальные обзоры изменений налогового законодательства и практики с учётом специфики Вашего бизнеса — оформить здесь 👉",
+      "text_html": "📢 Новости региональных УФНС<br><br>На сайте \"Налоговеда\" опубликован <a href=\"https://nalogoved.ru/docs/16843.html\" target=\"_blank\" rel=\"noopener noreferrer\">обзор</a> новостей региональных УФНС за август.<br><br>В фокусе внимания Управлений службы:<br>     🔴разъяснения законодательства по вопросам исчисления НДФЛ, НДС, налога на прибыль,<br>     🔴новый порядок применения смягчающих обстоятельств,<br>     🔴изменения в порядке распоряжения средствами на ЕНС,<br>     🔴итоги контрольной работы за первое полугодие 2026.<br><br>#обзор_новостей_УФНС<br><br>➖➖<br>💡 Индивидуальные обзоры изменений налогового законодательства и практики с учётом специфики Вашего бизнеса — <a href=\"https://www.pgplaw.ru/practice-and-industry/practices/obzory-zakonodatelstva-i-praktiki/\" target=\"_blank\" rel=\"noopener noreferrer\">оформить здесь</a> 👉",
+      "views": 906,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2909-1-ee930a34175d-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2909-1-ee930a34175d-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/PG_Tax/2909",
+      "forwarded_from": null
+    },
     {
       "id": 2908,
       "date": "2026-09-14T08:00:18+00:00",
@@ -17,8 +35,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2908-1-615b71e12425-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2908-1-615b71e12425-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2908-1-9dc333d3a5cf-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2908-1-9dc333d3a5cf-v4.jpg"
         }
       ],
       "video_url": null,
@@ -35,8 +53,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2906-1-e52f6b173d05-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2906-1-e52f6b173d05-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2906-1-c23aae261fb2-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2906-1-c23aae261fb2-v4.jpg"
         }
       ],
       "video_url": null,
@@ -53,8 +71,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2905-1-d450767a6a69-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2905-1-d450767a6a69-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2905-1-fec3b270e095-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2905-1-fec3b270e095-v4.jpg"
         }
       ],
       "video_url": null,
@@ -84,8 +102,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2901-1-048e8ac63058-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2901-1-048e8ac63058-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2901-1-5ae1e8af977c-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2901-1-5ae1e8af977c-v4.jpg"
         }
       ],
       "video_url": null,
@@ -102,8 +120,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2900-1-c6568c04fa44-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2900-1-c6568c04fa44-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2900-1-b12d700c00a4-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2900-1-b12d700c00a4-v4.jpg"
         }
       ],
       "video_url": null,
@@ -120,8 +138,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2899-1-372e16981821-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2899-1-372e16981821-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2899-1-8da340c33be0-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2899-1-8da340c33be0-v4.jpg"
         }
       ],
       "video_url": null,
@@ -138,8 +156,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2898-1-a90f1ce8a7e1-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2898-1-a90f1ce8a7e1-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2898-1-55f3d1da98f9-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2898-1-55f3d1da98f9-v4.jpg"
         }
       ],
       "video_url": null,
@@ -156,8 +174,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2896-1-130912f1d34b-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2896-1-130912f1d34b-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2896-1-96a3dcbc7ed4-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2896-1-96a3dcbc7ed4-v4.jpg"
         }
       ],
       "video_url": null,
@@ -174,8 +192,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2895-1-8dd44ad58fb2-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2895-1-8dd44ad58fb2-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2895-1-0cb8b79d4509-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2895-1-0cb8b79d4509-v4.jpg"
         }
       ],
       "video_url": null,
@@ -192,12 +210,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2893-1-f2a6b7d41ddf-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2893-1-f2a6b7d41ddf-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2893-1-0d05708f4b41-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2893-1-0d05708f4b41-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2893-2-245be3b9025e-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2893-2-245be3b9025e-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2893-2-0e2b6a2db9f0-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2893-2-0e2b6a2db9f0-v4.jpg"
         }
       ],
       "video_url": null,
@@ -214,8 +232,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2892-1-f1b6695ab5ed-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2892-1-f1b6695ab5ed-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2892-1-c1aef4688c20-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2892-1-c1aef4688c20-v4.jpg"
         }
       ],
       "video_url": null,
@@ -232,8 +250,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2891-1-e9e355f59820-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2891-1-e9e355f59820-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2891-1-81212330fbe1-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2891-1-81212330fbe1-v4.jpg"
         }
       ],
       "video_url": null,
@@ -255,8 +273,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2890-1-c1bd652cf5d9-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2890-1-c1bd652cf5d9-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2890-1-91fcfbd28140-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2890-1-91fcfbd28140-v4.jpg"
         }
       ],
       "video_url": null,
@@ -273,8 +291,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2889-1-3cf0f4581f96-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2889-1-3cf0f4581f96-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2889-1-ec5211628e60-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2889-1-ec5211628e60-v4.jpg"
         }
       ],
       "video_url": null,
