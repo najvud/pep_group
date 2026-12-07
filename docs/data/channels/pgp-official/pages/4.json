@@ -1,30 +1,12 @@
 {
-  "generated_at": "2026-12-07T09:45:37.553335+00:00",
+  "generated_at": "2026-12-07T23:22:04.538429+00:00",
   "pagination": {
     "page": 4,
     "page_size": 16,
-    "total_posts": 62,
+    "total_posts": 60,
     "total_pages": 4
   },
   "posts": [
-    {
-      "id": 2015,
-      "date": "2026-09-30T09:00:49+00:00",
-      "text": "🛟 Атака БПЛА: почему важно действовать сразу?\n\nПосле атаки перед предприятием одновременно стоят две задачи: \n\n▫️ как можно быстрее восстановить работу;\n▫️ сохранить доказательства, которые понадобятся через несколько недель или месяцев.\n\n❗️ Особое значение имеет причинная связь: у компании должна быть возможность показать не просто факт атаки БПЛА, а какое именно последствие она вызвала и какое конкретное обязательство вследствие этого невозможно было исполнить. \n\nВ каких ситуациях особенно важно действовать оперативно?\n\n🔘повреждено имущество, произошел пожар, авария или остановка производства;\n🔘 необходимо определить размер ущерба или событие является страховым случаем;\n🔘 предприятие не может исполнять обязательства перед контрагентами;\n🔘необходимо подтвердить обстоятельства непреодолимой силы или сформировать доказательства;\n🔘 возбуждено уголовное дело и требуется добиться признания компании потерпевшей.\n\n☝️ В таких ситуациях необходимо создать единую правовую стратегию – сохранить необходимые доказательства, минимизировать финансовые потери и создать правовую основу для последующего возмещения причиненного ущерба.\n\nПодробнее о том, что делать, если атака уже произошла, — на сайте «Пепеляев Групп»👉",
-      "text_html": "🛟 Атака БПЛА: почему важно действовать сразу?<br><br>После атаки перед предприятием одновременно стоят две задачи: <br><br>▫️ как можно быстрее восстановить работу;<br>▫️ сохранить доказательства, которые понадобятся через несколько недель или месяцев.<br><br>❗️ Особое значение имеет причинная связь: у компании должна быть возможность показать не просто факт атаки БПЛА, а какое именно последствие она вызвала и какое конкретное обязательство вследствие этого невозможно было исполнить. <br><br>В каких ситуациях особенно важно действовать оперативно?<br><br>🔘повреждено имущество, произошел пожар, авария или остановка производства;<br>🔘 необходимо определить размер ущерба или событие является страховым случаем;<br>🔘 предприятие не может исполнять обязательства перед контрагентами;<br>🔘необходимо подтвердить обстоятельства непреодолимой силы или сформировать доказательства;<br>🔘 возбуждено уголовное дело и требуется добиться признания компании потерпевшей.<br><br>☝️ В таких ситуациях необходимо создать единую правовую стратегию – сохранить необходимые доказательства, минимизировать финансовые потери и создать правовую основу для последующего возмещения причиненного ущерба.<br><br>Подробнее о том, что делать, если атака уже произошла, — <a href=\"https://www.pgplaw.ru/practice-and-industry/practices/sanktsii-yuridicheskaya-podderzhka-biznesa/yuridicheskaya-podderzhka-biznesa-posle-atak-bpla/\" target=\"_blank\" rel=\"noopener noreferrer\">на сайте «Пепеляев Групп»</a>👉",
-      "views": 2110,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2015-1-99e6c5905ad5-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2015-1-99e6c5905ad5-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgp_official/2015",
-      "forwarded_from": null
-    },
     {
       "id": 2012,
       "date": "2026-09-24T13:35:15+00:00",
@@ -35,16 +17,16 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-1-f73141ef8456-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2012-1-f73141ef8456-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-1-76ec2c2a5116-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2012-1-76ec2c2a5116-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-2-85bcecb9e7fe-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2012-2-85bcecb9e7fe-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-2-a44974e1a4a4-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2012-2-a44974e1a4a4-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-3-c9d1956affcb-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2012-3-c9d1956affcb-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-3-fff134886e13-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2012-3-fff134886e13-v4.jpg"
         }
       ],
       "video_url": null,
@@ -61,13 +43,13 @@
       "date": "2026-09-24T10:01:04+00:00",
       "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️ Налоговые новости. Дайджест за 14–20 сентября 2026 г.\n\n▫️ Ограничения и меры поддержки для бизнеса: дайджест за 7–20 сентября 2026 г.\n\n▫️ Банкротство: взгляд эксперта. Обзор № 339 за 17–23 сентября 2026 г.\n\n▫️ Значимые споры в сфере недропользования\n\nТакже читайте другие наши материалы:\n\n🔘 Алерт «Новый порядок смягчения штрафов налоговыми органами»\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-21-09-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 14–20 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/sanctions-support-digest/support-digest-21-09-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Ограничения и меры поддержки для бизнеса: дайджест за 7–20 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-23-09-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 339 за 17–23 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/ecology-digest/znachimye-spory-v-sfere-nedropolzovaniya/\" target=\"_blank\" rel=\"noopener noreferrer\">Значимые споры в сфере недропользования</a><br><br>Также читайте другие наши материалы:<br><br>🔘 Алерт <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/novyy-poryadok-smyagcheniya-shtrafov-nalogovymi-organami/\" target=\"_blank\" rel=\"noopener noreferrer\">«Новый порядок смягчения штрафов налоговыми органами»</a><br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 948,
+      "views": 949,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2011-1-e9411ce1ba57-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2011-1-e9411ce1ba57-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2011-1-7d10fa0dc7c4-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2011-1-7d10fa0dc7c4-v4.jpg"
         }
       ],
       "video_url": null,
@@ -84,8 +66,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2010-1-b693c4d93a7f-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2010-1-b693c4d93a7f-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2010-1-0946bbab254b-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2010-1-0946bbab254b-v4.jpg"
         }
       ],
       "video_url": null,
@@ -102,12 +84,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2008-1-0aa2802ae6e4-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2008-1-0aa2802ae6e4-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2008-1-996d2857a2ac-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2008-1-996d2857a2ac-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2008-2-8af15bfa3df3-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2008-2-8af15bfa3df3-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2008-2-e96f0ebdde69-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2008-2-e96f0ebdde69-v4.jpg"
         }
       ],
       "video_url": null,
@@ -124,8 +106,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2007-1-04db2d7e18bb-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2007-1-04db2d7e18bb-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2007-1-5c1cfb25d37b-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2007-1-5c1cfb25d37b-v4.jpg"
         }
       ],
       "video_url": null,
@@ -142,8 +124,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2006-1-4b1c96a7a893-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2006-1-4b1c96a7a893-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2006-1-e50480c8a8cc-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2006-1-e50480c8a8cc-v4.jpg"
         }
       ],
       "video_url": null,
@@ -165,8 +147,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2005-1-e3d9c080dc6c-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2005-1-e3d9c080dc6c-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2005-1-3355aa5d734c-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2005-1-3355aa5d734c-v4.jpg"
         }
       ],
       "video_url": null,
@@ -183,8 +165,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2004-1-e773592bea9f-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2004-1-e773592bea9f-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2004-1-43a7570e62a9-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2004-1-43a7570e62a9-v4.jpg"
         }
       ],
       "video_url": null,
@@ -206,12 +188,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2002-1-cd69e1dc8f3e-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2002-1-cd69e1dc8f3e-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2002-1-62ac6827a24f-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2002-1-62ac6827a24f-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2002-2-9fe913eafb09-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2002-2-9fe913eafb09-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2002-2-77c47793984f-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2002-2-77c47793984f-v4.jpg"
         }
       ],
       "video_url": null,
@@ -228,8 +210,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2001-1-f310ea35a731-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2001-1-f310ea35a731-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2001-1-a0edbb142260-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2001-1-a0edbb142260-v4.jpg"
         }
       ],
       "video_url": null,
@@ -246,8 +228,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2000-1-d1b1986ff0b6-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2000-1-d1b1986ff0b6-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2000-1-5b45fbee7474-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2000-1-5b45fbee7474-v4.jpg"
         }
       ],
       "video_url": null,
@@ -264,30 +246,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1999-1-b2c8a00e9ca6-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1999-1-b2c8a00e9ca6-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1999-1-33abd2fdc164-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/1999-1-33abd2fdc164-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/1999",
-      "forwarded_from": null
-    },
-    {
-      "id": 1998,
-      "date": "2026-09-07T10:00:01+00:00",
-      "text": "⭐️ Антон Пчёлкин назначен советником «Пепеляев Групп» \n\nСтарший юрист практики интеллектуальной собственности и товарных знаков Антон Пчёлкин назначен на позицию советника компании.\n\n🔘Антон обладает значительным опытом сопровождения судебных споров в сфере интеллектуальной собственности, консультирования по вопросам использования и защиты результатов интеллектуальной деятельности, сопровождения сделок и проведения IP due diligence. \n\nОн также консультирует клиентов по вопросам использования и распространения программ для ЭВМ и баз данных, а также правового режима служебных произведений.\n\n 💬 «За годы работы Антон сформировал сильную экспертизу в сопровождении сложных проектов и споров в сфере интеллектуальной собственности. Он глубоко погружается в проект, точно оценивает правовые риски и находит практические решения. \nНазначение советником закономерно отражает его профессиональный рост и ту роль, которую Антон уже играет в работе практики».\n\n– Комментирует Валентина Орлова, партнер, руководитель практики интеллектуальной собственности и товарных знаков «Пепеляев Групп».\n\nЧитать новость на сайте 👉",
-      "text_html": "⭐️ Антон Пчёлкин назначен советником «Пепеляев Групп» <br><br>Старший юрист практики интеллектуальной собственности и товарных знаков Антон Пчёлкин назначен на позицию советника компании.<br><br>🔘Антон обладает значительным опытом сопровождения судебных споров в сфере интеллектуальной собственности, консультирования по вопросам использования и защиты результатов интеллектуальной деятельности, сопровождения сделок и проведения IP due diligence. <br><br>Он также консультирует клиентов по вопросам использования и распространения программ для ЭВМ и баз данных, а также правового режима служебных произведений.<br><br> 💬 «За годы работы Антон сформировал сильную экспертизу в сопровождении сложных проектов и споров в сфере интеллектуальной собственности. Он глубоко погружается в проект, точно оценивает правовые риски и находит практические решения. <br>Назначение советником закономерно отражает его профессиональный рост и ту роль, которую Антон уже играет в работе практики».<br><br>– Комментирует <a href=\"https://www.pgplaw.ru/to-get-the-team/valentina-orlova/\" target=\"_blank\" rel=\"noopener noreferrer\">Валентина Орлова</a>, партнер, руководитель практики интеллектуальной собственности и товарных знаков «Пепеляев Групп».<br><br>Читать новость <a href=\"https://www.pgplaw.ru/news/press-releases/anton-pchyelkin-naznachen-sovetnikom-pepelyaev-grupp/\" target=\"_blank\" rel=\"noopener noreferrer\">на сайте</a> 👉",
-      "views": 968,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/1998-1-f779b47896b7-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/1998-1-f779b47896b7-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgp_official/1998",
       "forwarded_from": null
     }
   ]

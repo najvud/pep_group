@@ -1,46 +1,24 @@
 {
-  "generated_at": "2026-12-07T09:45:37.549618+00:00",
+  "generated_at": "2026-12-07T23:22:04.535105+00:00",
   "pagination": {
     "page": 2,
     "page_size": 16,
-    "total_posts": 62,
+    "total_posts": 60,
     "total_pages": 4
   },
   "posts": [
-    {
-      "id": 2061,
-      "date": "2026-11-16T07:00:55+00:00",
-      "text": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность\n\nПрежде всего. Обособляется ли запятыми?\n\nЧитайте в карточке правописания!\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
-      "text_html": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность<br><br>Прежде всего. Обособляется ли запятыми?<br><br>Читайте в карточке правописания!<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 856,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2061-1-b95931102946-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2061-1-b95931102946-v4.jpg"
-        },
-        {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2061-2-67bc1bb2fab4-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2061-2-67bc1bb2fab4-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgp_official/2061",
-      "forwarded_from": null
-    },
     {
       "id": 2060,
       "date": "2026-11-13T10:00:36+00:00",
       "text": "💻 Телекоммуникации, медиа, ИТ, персональные данные: дайджест\n\nВ обзоре собрали принятые акты, ключевые законодательные инициативы, регуляторные тренды, судебную практику и события отрасли.\n\nГлавные новости:\n\n🔘 С 1 октября вступили в силу штрафы для маркетплейсов и продавцов товаров.\n\n🔘 Опубликован третий пакет антифрод-поправок.\n\n🔘 Минцифры России готовит правила включения сайтов в «белый список» при отключениях интернета.\n\n🔘 Минцфиры России подготовило поправки в правила ведения реестра отечественного ПО.\n\n🔘 Суд признал дискриминационным запрет на пониженные тарифы страховых взносов для ИТ-компаний с госучастием от 50%.\n\nКакие изменения могут повлиять на бизнес, и на что стоит обратить внимание компаниям — читайте по ссылке 👉\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "💻 Телекоммуникации, медиа, ИТ, персональные данные: дайджест<br><br>В обзоре собрали принятые акты, ключевые законодательные инициативы, регуляторные тренды, судебную практику и события отрасли.<br><br>Главные новости:<br><br>🔘 С 1 октября вступили в силу штрафы для маркетплейсов и продавцов товаров.<br><br>🔘 Опубликован третий пакет антифрод-поправок.<br><br>🔘 Минцифры России готовит правила включения сайтов в «белый список» при отключениях интернета.<br><br>🔘 Минцфиры России подготовило поправки в правила ведения реестра отечественного ПО.<br><br>🔘 Суд признал дискриминационным запрет на пониженные тарифы страховых взносов для ИТ-компаний с госучастием от 50%.<br><br>Какие изменения могут повлиять на бизнес, и на что стоит обратить внимание компаниям — <a href=\"https://www.pgplaw.ru/analytics-and-brochures/telecom-digest/telecom-digest-13-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">читайте по ссылке</a> 👉<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 1810,
+      "views": 1820,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2060-1-ae3a61fb5f41-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2060-1-ae3a61fb5f41-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2060-1-692c739205fd-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2060-1-692c739205fd-v4.jpg"
         }
       ],
       "video_url": null,
@@ -52,13 +30,13 @@
       "date": "2026-11-12T10:30:01+00:00",
       "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️Налоговые новости. Дайджест за 2-8 ноября 2026 г.\n\n▫️ Банкротство: взгляд эксперта. Обзор № 346 за 6–11 ноября 2026 г.\n\nЧитайте другие наши материалы:\n\n🔘 Поправки в НК РФ об административном обжаловании: человек как дополнение к автоматизированному алгоритму?\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки| MAX| Приложение PG",
       "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️<a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-09-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 2-8 ноября 2026 г</a>.<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-12-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 346 за 6–11 ноября 2026 г</a>.<br><br>Читайте другие наши материалы:<br><br>🔘 <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/popravki-v-nk-rf-ob-administrativnom-obzhalovanii/\" target=\"_blank\" rel=\"noopener noreferrer\">Поправки в НК РФ об административном обжаловании: человек как дополнение к автоматизированному алгоритму</a>?<br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки</a>| <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX</a>| <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 776,
+      "views": 777,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2059-1-2490cb5ec1dc-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2059-1-2490cb5ec1dc-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2059-1-38392deb189b-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2059-1-38392deb189b-v4.jpg"
         }
       ],
       "video_url": null,
@@ -70,29 +48,29 @@
       "date": "2026-11-09T10:02:49+00:00",
       "text": "⛏ Недропользование: риски при использовании вскрышных пород и согласовании технических проектов\n\n29–30 октября состоялся ежегодный семинар ЦКР-ТПИ Роснедр, в котором приняли участие представители государственных органов, проектных организаций и добывающих предприятий.\n\n🎙 В качестве спикера выступила Юлия Юрченко, руководитель экологической группы Сибирского офиса «Пепеляев Групп», с докладом на тему «Обращение с отходами недропользования: правоприменительная практика».\n\nВ карточках собрали основные выводы семинара: статистику рассмотрения технических проектов, типовые замечания Росприроднадзора и важные изменения требований к подготовке проектной документации.\n\nПодробнее читайте в алерте на нашем сайте 👈",
       "text_html": "⛏ Недропользование: риски при использовании вскрышных пород и согласовании технических проектов<br><br>29–30 октября состоялся ежегодный семинар ЦКР-ТПИ Роснедр, в котором приняли участие представители государственных органов, проектных организаций и добывающих предприятий.<br><br>🎙 В качестве спикера выступила <a href=\"https://www.pgplaw.ru/to-get-the-team/yurchenko/\" target=\"_blank\" rel=\"noopener noreferrer\">Юлия Юрченко</a>, руководитель экологической группы Сибирского офиса «Пепеляев Групп», с докладом на тему «Обращение с отходами недропользования: правоприменительная практика».<br><br>В карточках собрали основные выводы семинара: статистику рассмотрения технических проектов, типовые замечания Росприроднадзора и важные изменения требований к подготовке проектной документации.<br><br>Подробнее читайте <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/riski-pri-ispolzovanii-vskryshnykh-porod-i-soglasovanii-tekhnicheskikh-proektov/\" target=\"_blank\" rel=\"noopener noreferrer\">в алерте на нашем сайте</a> 👈",
-      "views": 923,
+      "views": 924,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-1-d692240776ad-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2054-1-d692240776ad-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-1-fe1f6a41b6a4-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2054-1-fe1f6a41b6a4-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-2-f436d5d2e701-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2054-2-f436d5d2e701-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-2-699aff420068-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2054-2-699aff420068-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-3-abef6742a9e3-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2054-3-abef6742a9e3-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-3-6e75f0ff3131-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2054-3-6e75f0ff3131-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-4-72f16fe398fe-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2054-4-72f16fe398fe-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-4-cfdf84692013-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2054-4-cfdf84692013-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-5-33c6d0fb7baf-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2054-5-33c6d0fb7baf-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-5-53d0018618ea-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2054-5-53d0018618ea-v4.jpg"
         }
       ],
       "video_url": null,
@@ -109,7 +87,7 @@
       "date": "2026-11-06T09:04:34+00:00",
       "text": "🏢 Китайский клуб «Пепеляев Групп»: актуальные вопросы российского права для китайского бизнеса\n\n28 октября «Пепеляев Групп» совместно с Представительством Китайского комитета содействия международной торговле (CCPIT) провела встречу, посвященную ключевым изменениям российского законодательства и их влиянию на работу китайских компаний в России.\n\n🤝 В мероприятии приняли участие представители ведущих китайских и российских компаний из строительного и энергетического секторов, автомобилестроения и сферы высоких технологий.\n\n🔍 Эксперты «Пепеляев Групп» обсудили с участниками актуальные правовые вопросы, с которыми сталкивается китайский бизнес на российском рынке. В центре внимания были таможенные риски, защита интеллектуальной собственности, экологический сбор в РФ, регулирование экспертиз в трансграничных спорах между КНР и РФ, а также налоговые вопросы. Особый акцент сделали на практических аспектах применения законодательства и потенциальных правовых рисках.\n\n🔥 Специальным гостем встречи стал ансамбль китайской музыки «Дуань». Музыканты исполнили русские мелодии на национальных китайских инструментах — знакомые произведения зазвучали по-новому, а музыка стала мостом между двумя культурами.\n\n⭐️ Благодарим Представительство CCPIT и всех гостей за участие, содержательную дискуссию и интерес к обсуждаемым вопросам. Будем рады новым встречам и продолжению общения в рамках Китайского клуба «Пепеляев Групп»!\n\n#pg_ВостокДелоТонкое",
       "text_html": "🏢 Китайский клуб «Пепеляев Групп»: актуальные вопросы российского права для китайского бизнеса<br><br>28 октября «Пепеляев Групп» совместно с Представительством Китайского комитета содействия международной торговле (CCPIT) провела встречу, посвященную ключевым изменениям российского законодательства и их влиянию на работу китайских компаний в России.<br><br>🤝 В мероприятии приняли участие представители ведущих китайских и российских компаний из строительного и энергетического секторов, автомобилестроения и сферы высоких технологий.<br><br>🔍 Эксперты «Пепеляев Групп» обсудили с участниками актуальные правовые вопросы, с которыми сталкивается китайский бизнес на российском рынке. В центре внимания были таможенные риски, защита интеллектуальной собственности, экологический сбор в РФ, регулирование экспертиз в трансграничных спорах между КНР и РФ, а также налоговые вопросы. Особый акцент сделали на практических аспектах применения законодательства и потенциальных правовых рисках.<br><br>🔥 Специальным гостем встречи стал ансамбль китайской музыки «Дуань». Музыканты исполнили русские мелодии на национальных китайских инструментах — знакомые произведения зазвучали по-новому, а музыка стала мостом между двумя культурами.<br><br>⭐️ Благодарим Представительство CCPIT и всех гостей за участие, содержательную дискуссию и интерес к обсуждаемым вопросам. Будем рады новым встречам и продолжению общения в рамках Китайского клуба «Пепеляев Групп»!<br><br>#pg_ВостокДелоТонкое",
-      "views": 887,
+      "views": 888,
       "comments_count": 0,
       "comments_url": null,
       "photos": [],
@@ -122,13 +100,13 @@
       "date": "2026-11-05T10:05:12+00:00",
       "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️ Налоговые новости. Дайджест за 26 октября - 1 ноября 2026 г.\n\n▫️ Письма Минфина и ФНС, обновления октября 2026 г.\n\n▫️ Ограничения и меры поддержки для бизнеса: дайджест за 19 октября - 1 ноября 2026 г.\n\n▫️ Банкротство: взгляд эксперта. Обзор № 345 за 29 октября – 5 ноября 2026 г.\n\nТакже наши другие материалы:\n\n🔘 Алерт «Недропользование: риски при использовании вскрышных пород и согласовании технических проектов»\n\n🔘 Реинкарнация статьи 169: второй штраф за одно нарушение? Айдар Султанов\nVK| Rutube| YouTube\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-02-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 26 октября - 1 ноября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/pisma-minfina-i-fns-obnovleniya-oktyabrya-2026-g/\" target=\"_blank\" rel=\"noopener noreferrer\">Письма Минфина и ФНС, обновления октября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/sanctions-support-digest/support-digest-02-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Ограничения и меры поддержки для бизнеса: дайджест за 19 октября - 1 ноября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-05-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 345 за 29 октября – 5 ноября 2026 г.</a><br><br>Также наши другие материалы:<br><br>🔘 Алерт «<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/riski-pri-ispolzovanii-vskryshnykh-porod-i-soglasovanii-tekhnicheskikh-proektov/\" target=\"_blank\" rel=\"noopener noreferrer\">Недропользование: риски при использовании вскрышных пород и согласовании технических проектов</a>»<br><br>🔘 Реинкарнация статьи 169: второй штраф за одно нарушение? Айдар Султанов<br><a href=\"https://vkvideo.ru/video-227047542_456239433\" target=\"_blank\" rel=\"noopener noreferrer\">VK</a>| <a href=\"https://rutube.ru/video/7589af5fff6236794affa7008c0209b6/\" target=\"_blank\" rel=\"noopener noreferrer\">Rutube</a>| <a href=\"https://youtu.be/wmGM7PO2dmk\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube</a><br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 810,
+      "views": 812,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2052-1-059018b6d847-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2052-1-059018b6d847-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2052-1-9788d73927f4-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2052-1-9788d73927f4-v4.jpg"
         }
       ],
       "video_url": null,
@@ -145,8 +123,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2051-1-316d5516eb6f-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2051-1-316d5516eb6f-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2051-1-a04e03541b5c-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2051-1-a04e03541b5c-v4.jpg"
         }
       ],
       "video_url": null,
@@ -168,12 +146,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2049-1-0ad8c9f1b5db-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2049-1-0ad8c9f1b5db-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2049-1-36a4e27ccc69-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2049-1-36a4e27ccc69-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2049-2-a074a701eb76-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2049-2-a074a701eb76-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2049-2-3e46337f2361-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2049-2-3e46337f2361-v4.jpg"
         }
       ],
       "video_url": null,
@@ -190,8 +168,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2048-1-a1eb59fcb8d0-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2048-1-a1eb59fcb8d0-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2048-1-6a489180d9bf-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2048-1-6a489180d9bf-v4.jpg"
         }
       ],
       "video_url": null,
@@ -203,13 +181,13 @@
       "date": "2026-10-29T10:02:23+00:00",
       "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️ Налоговые новости. Дайджест за 19-25 октября 2026 г.\n\n▫️ Банкротство: взгляд эксперта. Обзор № 344 за 22–28 октября 2026 г.\n\nТакже смотрите новое видео:\n\n🎬 Антисоциальные сделки по ст. 169 ГК: когда взыскание в доход государства незаконно\nVK| Rutube| YouTube\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-26-10-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 19-25 октября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-28-10-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 344 за 22–28 октября 2026 г.</a><br><br>Также смотрите новое видео:<br><br>🎬 Антисоциальные сделки по ст. 169 ГК: когда взыскание в доход государства незаконно<br><a href=\"https://vkvideo.ru/video-227047542_456239432\" target=\"_blank\" rel=\"noopener noreferrer\">VK</a>| <a href=\"https://rutube.ru/video/bf286559ed6ac4e6550c8f4ed82bf140/\" target=\"_blank\" rel=\"noopener noreferrer\">Rutube</a>| <a href=\"https://youtu.be/9D-FHYml5mM\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube</a><br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 870,
+      "views": 871,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2047-1-0bb76f11ba85-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2047-1-0bb76f11ba85-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2047-1-cdec758fcb9b-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2047-1-cdec758fcb9b-v4.jpg"
         }
       ],
       "video_url": null,
@@ -226,8 +204,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2046-1-2cdb19ec2515-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2046-1-2cdb19ec2515-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2046-1-0070bb1fa869-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2046-1-0070bb1fa869-v4.jpg"
         }
       ],
       "video_url": null,
@@ -244,8 +222,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2045-1-ca1b7a8abb10-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2045-1-ca1b7a8abb10-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2045-1-e2366d15116c-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2045-1-e2366d15116c-v4.jpg"
         }
       ],
       "video_url": null,
@@ -262,8 +240,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2044-1-84fcf44826f6-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2044-1-84fcf44826f6-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2044-1-02b9efe5f2ae-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2044-1-02b9efe5f2ae-v4.jpg"
         }
       ],
       "video_url": null,
@@ -275,13 +253,13 @@
       "date": "2026-10-19T10:03:47+00:00",
       "text": "📌Экспертный центр «Деловой России» под руководством Юлии Литовцевой выступил с инициативами по реформе банкротства\n\n15 октября состоялся XXI форум-съезд «Деловой России», в котором приняла участие Юлия Литовцева, партнёр «Пепеляев Групп», член Генерального совета и руководитель Экспертного центра по правовой политике в сфере банкротства и финансового оздоровления бизнеса «Деловой России».\n \nК форуму Экспертный центр под руководством Юлии подготовил две инициативы по совершенствованию законодательства о банкротстве:\n \n✅Снизить порог для применения комплексной санации с 1 млрд до 500 млн рублей. Это позволит расширить круг компаний, которым будет доступен механизм финансового оздоровления, в том числе предприятий, входящих в единую производственную цепочку.\n\n✅Ускорить вступление в силу новых норм о реабилитационных процедурах — перенести срок с июля 2027 года на 1 января 2027 года, чтобы компании, столкнувшиеся с финансовыми трудностями, могли раньше воспользоваться новыми механизмами восстановления платёжеспособности.\n \n©️Ситуация аналогична той, когда больному кладут в тумбочку лекарство, которое может его спасти, и предлагают подождать еще год. Но даже несколько месяцев для предприятия в кризисе могут оказаться фатальными. Более раннее введение реабилитационных механизмов позволит своевременно принимать меры по восстановлению платёжеспособности компаний, снижать риски их банкротства, сохранять рабочие места и обеспечивать поступления в бюджет©️, — отметила Юлия Литовцева.\n \n📎Обе инициативы переданы на рассмотрение в составе общего пакета предложений «Деловой России», согласованного с Администрацией Президента РФ.",
       "text_html": "📌Экспертный центр «Деловой России» под руководством Юлии Литовцевой выступил с инициативами по реформе банкротства<br><br>15 октября состоялся XXI форум-съезд «Деловой России», в котором приняла участие Юлия Литовцева, партнёр «Пепеляев Групп», член Генерального совета и руководитель Экспертного центра по правовой политике в сфере банкротства и финансового оздоровления бизнеса «Деловой России».<br> <br>К форуму Экспертный центр под руководством Юлии подготовил две инициативы по совершенствованию законодательства о банкротстве:<br> <br>✅Снизить порог для применения комплексной санации с 1 млрд до 500 млн рублей. Это позволит расширить круг компаний, которым будет доступен механизм финансового оздоровления, в том числе предприятий, входящих в единую производственную цепочку.<br><br>✅Ускорить вступление в силу новых норм о реабилитационных процедурах — перенести срок с июля 2027 года на 1 января 2027 года, чтобы компании, столкнувшиеся с финансовыми трудностями, могли раньше воспользоваться новыми механизмами восстановления платёжеспособности.<br> <br>©️Ситуация аналогична той, когда больному кладут в тумбочку лекарство, которое может его спасти, и предлагают подождать еще год. Но даже несколько месяцев для предприятия в кризисе могут оказаться фатальными. Более раннее введение реабилитационных механизмов позволит своевременно принимать меры по восстановлению платёжеспособности компаний, снижать риски их банкротства, сохранять рабочие места и обеспечивать поступления в бюджет©️, — отметила Юлия Литовцева.<br> <br>📎Обе инициативы переданы на рассмотрение в составе общего пакета предложений «Деловой России», согласованного с Администрацией Президента РФ.",
-      "views": 921,
+      "views": 922,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2043-1-1e86859b7d5f-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2043-1-1e86859b7d5f-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2043-1-9a8e421a4333-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2043-1-9a8e421a4333-v4.jpg"
         }
       ],
       "video_url": null,
@@ -298,17 +276,17 @@
       "date": "2026-10-19T07:00:43+00:00",
       "text": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность \n\n☝️ «Вы» или «вы». С прописной или со строчной?\n\nЧитайте в карточке правописания!\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность <br><br>☝️ «Вы» или «вы». С прописной или со строчной?<br><br>Читайте в карточке правописания!<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 868,
+      "views": 869,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2041-1-a70bb6e1edbf-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2041-1-a70bb6e1edbf-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2041-1-f4fc971060f5-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2041-1-f4fc971060f5-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2041-2-2bac8acfeedc-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2041-2-2bac8acfeedc-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2041-2-e06fd954e632-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2041-2-e06fd954e632-v4.jpg"
         }
       ],
       "video_url": null,
@@ -325,13 +303,36 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2040-1-bbee5c10e30c-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2040-1-bbee5c10e30c-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2040-1-5d1f29b23550-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2040-1-5d1f29b23550-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/2040",
       "forwarded_from": null
+    },
+    {
+      "id": 2039,
+      "date": "2026-10-14T13:01:39+00:00",
+      "text": "🔥 Масштабные поправки в Налоговый кодекс. Часть 3\n\nПродолжаем анализировать законопроект № 617-9 и предлагаемые изменения в Налоговый кодекс в специальной серии алертов «Пепеляев Групп».\n\n▫️Международное налогообложение\nПро изменения правил о контролируемых иностранных компаниях; курсовые разницы по валютным требованиям и обязательствам; санкции и убытки, взысканные с контрагентов из недружественных государств и другие темы.\n\n▫️Поддержка компаний в части защиты от БПЛА\nПро безвозмездную передачу имущества и услуг силовым ведомствам, питание людей в укрытиях, порядок применений новых правил.\n \n▫️Все алерты по теме…\n\n#алерты_статьи #изменения_законодательства\n\n🏢 Все осенние поправки в Налоговый кодекс в обзоре на сайте ПГ",
+      "text_html": "🔥 Масштабные поправки в Налоговый кодекс. Часть 3<br><br>Продолжаем анализировать <a href=\"https://sozd.duma.gov.ru/bill/617-9\" target=\"_blank\" rel=\"noopener noreferrer\">законопроект № 617-9</a> и предлагаемые изменения в Налоговый кодекс в специальной <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/?tag=%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F+%D0%B2+%D0%9D%D0%9A+%D0%A0%D0%A4&amp;amp;SIZEN_1=6\" target=\"_blank\" rel=\"noopener noreferrer\">серии алертов «Пепеляев Групп»</a>.<br><br>▫️<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-mezhdunarodnoe-nalogooblozhenie/\" target=\"_blank\" rel=\"noopener noreferrer\">Международное налогообложение</a><br>Про изменения правил о контролируемых иностранных компаниях; курсовые разницы по валютным требованиям и обязательствам; санкции и убытки, взысканные с контрагентов из недружественных государств и другие темы.<br><br>▫️<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-podderzhka-kompaniy-v-chasti-zashchity-ot-bpla/\" target=\"_blank\" rel=\"noopener noreferrer\">Поддержка компаний в части защиты от БПЛА</a><br>Про безвозмездную передачу имущества и услуг силовым ведомствам, питание людей в укрытиях, порядок применений новых правил.<br> <br>▫️<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/?tag=%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F+%D0%B2+%D0%9D%D0%9A+%D0%A0%D0%A4&amp;amp;SIZEN_1=6\" target=\"_blank\" rel=\"noopener noreferrer\">Все алерты по теме…</a><br><br>#алерты_статьи #изменения_законодательства<br><br>🏢 <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/izmeneniya-v-nk-rf-osen-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">Все осенние поправки в Налоговый кодекс в обзоре на сайте ПГ</a>",
+      "views": 916,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2039-1-19cb9ee60452-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2039-1-19cb9ee60452-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/pgp_official/2039",
+      "forwarded_from": {
+        "source_url": "https://t.me/PG_Tax/2980",
+        "channel_url": "https://t.me/s/PG_Tax",
+        "channel_username": "PG_Tax",
+        "channel_title": "PG Tax | Налоги"
+      }
     }
   ]
 }
