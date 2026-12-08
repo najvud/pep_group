@@ -1,12 +1,30 @@
 {
-  "generated_at": "2026-12-07T23:24:50.869261+00:00",
+  "generated_at": "2026-12-08T08:24:07.292829+00:00",
   "pagination": {
     "page": 4,
     "page_size": 16,
-    "total_posts": 56,
+    "total_posts": 57,
     "total_pages": 4
   },
   "posts": [
+    {
+      "id": 1421,
+      "date": "2026-09-23T04:00:01+00:00",
+      "text": "📣 Опубликовано Постановление Правительства РФ от 01.09.2026 № 1121 \"Об утверждении Правил реализации климатических проектов с риском высвобождения парниковых газов\", которым также внесены изменения \n🔸в Правила верификации результатов реализации климатических проектов, утверждённые постановлением Правительства РФ от 24.03.2022 № 455, \n🔸и Правила создания и ведения реестра углеродных единиц, а также проведения операций с углеродными единицами в реестре углеродных единиц, утверждённые постановлением Правительства РФ от 30.04.2022 № 790.\n\n⏱️ Правила вступают в силу с 01.03.2027 и действуют до 01.03.2033.\n\n#ИзмененияЗаконодательства",
+      "text_html": "📣 Опубликовано <a href=\"http://publication.pravo.gov.ru/document/0001202609040022\" target=\"_blank\" rel=\"noopener noreferrer\">Постановление Правительства РФ от 01.09.2026 № 1121 &quot;Об утверждении Правил реализации климатических проектов с риском высвобождения парниковых газов&quot;</a>, которым также внесены изменения <br>🔸в Правила верификации результатов реализации климатических проектов, утверждённые постановлением Правительства РФ от 24.03.2022 № 455, <br>🔸и Правила создания и ведения реестра углеродных единиц, а также проведения операций с углеродными единицами в реестре углеродных единиц, утверждённые постановлением Правительства РФ от 30.04.2022 № 790.<br><br>⏱️ Правила вступают в силу с 01.03.2027 и действуют до 01.03.2033.<br><br>#ИзмененияЗаконодательства",
+      "views": 252,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1421-1-bce64e5779c6-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1421-1-bce64e5779c6-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/pgecology/1421",
+      "forwarded_from": null
+    },
     {
       "id": 1420,
       "date": "2026-09-21T04:01:06+00:00",
@@ -30,8 +48,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1419-1-56d2650bad09-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1419-1-56d2650bad09-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1419-1-959a2f2fa602-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1419-1-959a2f2fa602-v4.jpg"
         }
       ],
       "video_url": null,
@@ -48,8 +66,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1418-1-66ff2d8d90a9-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1418-1-66ff2d8d90a9-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1418-1-48e9fff53edc-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1418-1-48e9fff53edc-v4.jpg"
         }
       ],
       "video_url": null,
@@ -66,8 +84,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1417-1-d7f4d8c66d0d-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1417-1-d7f4d8c66d0d-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1417-1-94eede198f0e-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1417-1-94eede198f0e-v4.jpg"
         }
       ],
       "video_url": null,
@@ -97,8 +115,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1415-1-9d2c387ec279-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1415-1-9d2c387ec279-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1415-1-751dd4092791-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1415-1-751dd4092791-v4.jpg"
         }
       ],
       "video_url": null,
@@ -128,8 +146,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1413-1-d3c14f9bc3c3-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1413-1-d3c14f9bc3c3-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1413-1-9644ce5ac262-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1413-1-9644ce5ac262-v4.jpg"
         }
       ],
       "video_url": null,

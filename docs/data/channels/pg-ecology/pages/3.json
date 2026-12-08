@@ -1,12 +1,30 @@
 {
-  "generated_at": "2026-12-07T23:24:50.867616+00:00",
+  "generated_at": "2026-12-08T08:24:07.291458+00:00",
   "pagination": {
     "page": 3,
     "page_size": 16,
-    "total_posts": 56,
+    "total_posts": 57,
     "total_pages": 4
   },
   "posts": [
+    {
+      "id": 1437,
+      "date": "2026-10-19T04:00:00+00:00",
+      "text": "📣 С 12.10.2026 для проведения контрольных (надзорных) мероприятий при осуществлении федерального государственного экологического контроля (надзора) применяется новый проверочный лист, форма которого утверждена приказом Росприроднадзора от 14.08.2026 \n№ 502.\n\nВ проверочном листе уточнены и добавлены новые вопросы, касающиеся:\n\n✔️постановки на учет, КЭР, технологических нормативов, программы повышения экологической эффективности;\n\n✔️учета, паспортизации, сроков накопления, размещения и передачи вторичных ресурсов;\n\n✔️инвентаризации ИЗАВ, мероприятий при НМУ;\n\n✔️осуществления сбросов сточных вод, подземных вод, соблюдение ограничений деятельности в ВОЗ, Байкальской природной территории, выполнение мероприятий по охране ВБР.\n\n#ИзмененияЗаконодательства",
+      "text_html": "📣 С 12.10.2026 для проведения контрольных (надзорных) мероприятий при осуществлении федерального государственного экологического контроля (надзора) применяется новый проверочный лист, форма которого утверждена <a href=\"http://publication.pravo.gov.ru/document/0001202610010011\" target=\"_blank\" rel=\"noopener noreferrer\">приказом Росприроднадзора от 14.08.2026</a> <br><a href=\"http://publication.pravo.gov.ru/document/0001202610010011\" target=\"_blank\" rel=\"noopener noreferrer\">№ 502</a>.<br><br>В проверочном листе уточнены и добавлены новые вопросы, касающиеся:<br><br>✔️постановки на учет, КЭР, технологических нормативов, программы повышения экологической эффективности;<br><br>✔️учета, паспортизации, сроков накопления, размещения и передачи вторичных ресурсов;<br><br>✔️инвентаризации ИЗАВ, мероприятий при НМУ;<br><br>✔️осуществления сбросов сточных вод, подземных вод, соблюдение ограничений деятельности в ВОЗ, Байкальской природной территории, выполнение мероприятий по охране ВБР.<br><br>#ИзмененияЗаконодательства",
+      "views": 1050,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1437-1-b97fc43334c7-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1437-1-b97fc43334c7-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/pgecology/1437",
+      "forwarded_from": null
+    },
     {
       "id": 1436,
       "date": "2026-10-16T04:00:05+00:00",
@@ -30,8 +48,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1435-1-9c7098bda516-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1435-1-9c7098bda516-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1435-1-999250f5cc9e-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1435-1-999250f5cc9e-v4.jpg"
         }
       ],
       "video_url": null,
@@ -61,8 +79,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1433-1-a129f0a86755-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1433-1-a129f0a86755-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1433-1-ceea65c848b3-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1433-1-ceea65c848b3-v4.jpg"
         }
       ],
       "video_url": null,
@@ -79,8 +97,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1432-1-c3ba6cbaead5-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1432-1-c3ba6cbaead5-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1432-1-5f16ecd2a126-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1432-1-5f16ecd2a126-v4.jpg"
         }
       ],
       "video_url": null,
@@ -97,8 +115,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1431-1-836121fd8611-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1431-1-836121fd8611-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1431-1-5e545f76ea22-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1431-1-5e545f76ea22-v4.jpg"
         }
       ],
       "video_url": null,
@@ -128,8 +146,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1429-1-497c65b22bf6-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1429-1-497c65b22bf6-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1429-1-6f93f768c0ff-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1429-1-6f93f768c0ff-v4.jpg"
         }
       ],
       "video_url": null,
@@ -146,8 +164,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1428-1-b02a473aa59a-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1428-1-b02a473aa59a-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1428-1-ce7cef2c8d21-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1428-1-ce7cef2c8d21-v4.jpg"
         }
       ],
       "video_url": null,
@@ -177,8 +195,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1426-1-b8bb147b5b98-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1426-1-b8bb147b5b98-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1426-1-13887962298a-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1426-1-13887962298a-v4.jpg"
         }
       ],
       "video_url": null,
@@ -208,8 +226,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1424-1-1cb5a50c003a-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1424-1-1cb5a50c003a-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1424-1-d962534d50d7-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1424-1-d962534d50d7-v4.jpg"
         }
       ],
       "video_url": null,
@@ -226,8 +244,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1423-1-af0008b7b86d-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1423-1-af0008b7b86d-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1423-1-f5693bb778d0-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1423-1-f5693bb778d0-v4.jpg"
         }
       ],
       "video_url": null,
@@ -245,24 +263,6 @@
       "photos": [],
       "video_url": null,
       "tg_url": "https://t.me/pgecology/1422",
-      "forwarded_from": null
-    },
-    {
-      "id": 1421,
-      "date": "2026-09-23T04:00:01+00:00",
-      "text": "📣 Опубликовано Постановление Правительства РФ от 01.09.2026 № 1121 \"Об утверждении Правил реализации климатических проектов с риском высвобождения парниковых газов\", которым также внесены изменения \n🔸в Правила верификации результатов реализации климатических проектов, утверждённые постановлением Правительства РФ от 24.03.2022 № 455, \n🔸и Правила создания и ведения реестра углеродных единиц, а также проведения операций с углеродными единицами в реестре углеродных единиц, утверждённые постановлением Правительства РФ от 30.04.2022 № 790.\n\n⏱️ Правила вступают в силу с 01.03.2027 и действуют до 01.03.2033.\n\n#ИзмененияЗаконодательства",
-      "text_html": "📣 Опубликовано <a href=\"http://publication.pravo.gov.ru/document/0001202609040022\" target=\"_blank\" rel=\"noopener noreferrer\">Постановление Правительства РФ от 01.09.2026 № 1121 &quot;Об утверждении Правил реализации климатических проектов с риском высвобождения парниковых газов&quot;</a>, которым также внесены изменения <br>🔸в Правила верификации результатов реализации климатических проектов, утверждённые постановлением Правительства РФ от 24.03.2022 № 455, <br>🔸и Правила создания и ведения реестра углеродных единиц, а также проведения операций с углеродными единицами в реестре углеродных единиц, утверждённые постановлением Правительства РФ от 30.04.2022 № 790.<br><br>⏱️ Правила вступают в силу с 01.03.2027 и действуют до 01.03.2033.<br><br>#ИзмененияЗаконодательства",
-      "views": 252,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1421-1-56b9871bac05-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1421-1-56b9871bac05-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgecology/1421",
       "forwarded_from": null
     }
   ]
