@@ -1,12 +1,30 @@
 {
-  "generated_at": "2026-12-08T20:40:55.881751+00:00",
+  "generated_at": "2026-12-09T05:04:43.502725+00:00",
   "pagination": {
     "page": 2,
     "page_size": 16,
-    "total_posts": 57,
+    "total_posts": 56,
     "total_pages": 4
   },
   "posts": [
+    {
+      "id": 1458,
+      "date": "2026-11-16T04:00:09+00:00",
+      "text": "📣 Проектом постановления Правительства РФ предложена новая редакция Правил создания и эксплуатации системы автоматического контроля выбросов загрязняющих веществ и (или) сбросов загрязняющих веществ, утвержденных постановлением Правительства РФ от 29.05.2025 г. № 779.\n\n☝️Проект Правил учитывает положения проекта федерального закона «О внесении изменений в ст.ст. 1 и 67 Федерального закона «Об охране окружающей среды», разработанного во исполнение поручения Правительства РФ от 01.09.2025 № ДП-П11-32422, и указания Президента РФ от 30.06.2025 № Пр-1481, о разработке проекта федерального закона, направленного на обеспечение внедрения предиктивных систем автоматического контроля выбросов.\n\n⏱️ Проектом предусмотрено вступление обновленных Правил в силу с 01.03.2027 и ограничение их действия до 01.03.2033.\n\n#ПроектНПА",
+      "text_html": "📣 <a href=\"https://regulation.gov.ru/projects/171937/%20\" target=\"_blank\" rel=\"noopener noreferrer\">Проектом постановления Правительства РФ</a> предложена новая редакция Правил создания и эксплуатации системы автоматического контроля выбросов загрязняющих веществ и (или) сбросов загрязняющих веществ, утвержденных постановлением Правительства РФ от 29.05.2025 г. № 779.<br><br>☝️Проект Правил учитывает положения проекта федерального закона «О внесении изменений в ст.ст. 1 и 67 Федерального закона «Об охране окружающей среды», разработанного во исполнение поручения Правительства РФ от 01.09.2025 № ДП-П11-32422, и указания Президента РФ от 30.06.2025 № Пр-1481, о разработке проекта федерального закона, направленного на обеспечение внедрения предиктивных систем автоматического контроля выбросов.<br><br>⏱️ Проектом предусмотрено вступление обновленных Правил в силу с 01.03.2027 и ограничение их действия до 01.03.2033.<br><br>#ПроектНПА",
+      "views": 229,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1458-1-bc71d087d10e-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1458-1-bc71d087d10e-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/pgecology/1458",
+      "forwarded_from": null
+    },
     {
       "id": 1457,
       "date": "2026-11-13T04:00:03+00:00",
@@ -48,8 +66,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1455-1-2315a7faa722-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1455-1-2315a7faa722-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1455-1-471cdb22c0bb-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1455-1-471cdb22c0bb-v4.jpg"
         }
       ],
       "video_url": null,
@@ -84,24 +102,24 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1449-1-86fec8464b6d-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1449-1-86fec8464b6d-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1449-1-6ede45225a1f-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1449-1-6ede45225a1f-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1449-2-5827258afcf5-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1449-2-5827258afcf5-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1449-2-9b5b56d9a7a3-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1449-2-9b5b56d9a7a3-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1449-3-196dd47e44cc-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1449-3-196dd47e44cc-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1449-3-3ac638efe13f-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1449-3-3ac638efe13f-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1449-4-c81704ee386e-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1449-4-c81704ee386e-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1449-4-8c8579128fa2-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1449-4-8c8579128fa2-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1449-5-5f02d26b1b32-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1449-5-5f02d26b1b32-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1449-5-f747e7979b90-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1449-5-f747e7979b90-v4.jpg"
         }
       ],
       "video_url": null,
@@ -118,8 +136,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1448-1-6f8a33e53045-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1448-1-6f8a33e53045-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1448-1-879221f785d5-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1448-1-879221f785d5-v4.jpg"
         }
       ],
       "video_url": null,
@@ -149,8 +167,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1446-1-10af7343a9f5-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1446-1-10af7343a9f5-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1446-1-cb21785ec2d1-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1446-1-cb21785ec2d1-v4.jpg"
         }
       ],
       "video_url": null,
@@ -167,8 +185,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1445-1-1c4a60a2b388-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1445-1-1c4a60a2b388-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1445-1-19915324191d-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1445-1-19915324191d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -198,8 +216,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1443-1-b1fc02d2fea4-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1443-1-b1fc02d2fea4-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1443-1-896264f8b3f9-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1443-1-896264f8b3f9-v4.jpg"
         }
       ],
       "video_url": null,
@@ -229,8 +247,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1441-1-8e98bf3f9247-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1441-1-8e98bf3f9247-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1441-1-d45fafdfb8ca-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1441-1-d45fafdfb8ca-v4.jpg"
         }
       ],
       "video_url": null,
@@ -260,25 +278,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1439-1-e22805a2ecb7-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1439-1-e22805a2ecb7-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1439-1-6e7f540ac07c-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1439-1-6e7f540ac07c-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/pgecology/1439",
-      "forwarded_from": null
-    },
-    {
-      "id": 1438,
-      "date": "2026-10-19T04:01:02+00:00",
-      "text": "☝️С 2021 года вместо единственного вида контроля, осуществляемого органами Росприроднадзора (экологический контроль (надзор) появилось несколько направлений (видов) контроля (надзора):\n\n🔸 Государственный экологический контроль (надзор): соблюдение нормативов НВОС, в соответствии с разрешительными документами, Программами и Планами по снижению НВОС; обращение с отходами, включая лицензирование (Постановление Правительства РФ от 30.06.2021 № 1096);\n\n🔸Государственный земельный контроль (надзор): соблюдение требований по целевому использованию и охране земель, требований к обращению с побочными продуктами животноводства (Постановление Правительства РФ от 30.06.2021 № 1081);\n\n🔸Государственный геологический контроль (надзор): соблюдение требований к рациональному использованию и охране недр, обращению с отходами недропользования (Постановление Правительства РФ от 30.06.2021 № 1095).\n\n🤔 В связи с чем, стали актуальными вопросы разграничения видов (предметов, объектов) контроля (надзора).\n\nСогласно ст. 64 Федерального закона от 31.07.2020 № 248-ФЗ «О государственном и муниципальном контроле и надзоре», решение о проведении КНМ, предусматривающего взаимодействие с контролируемым лицом, документарной проверки, включает:\n\n✔️основание проведения контрольного (надзорного) мероприятия;\n✔️вид контроля;\n✔️объект контроля;\n✔️вид КНМ;\n✔️перечень контрольных (надзорных) действий;\n✔️предмет контрольного (надзорного) мероприятия;\n\nСогласно ст. 37 Закона № 248-ФЗ, проверяющие лица не вправе:\n\n▪️оценивать соблюдение обязательных требований, если оценка соблюдения таких требований не относится к полномочиям контрольного (надзорного) органа;\n\n▪️проводить контрольные (надзорные) мероприятия, совершать контрольные (надзорные) действия, не предусмотренные решением контрольного (надзорного) органа;\n\n▪️требовать представления документов, информации, проб (образцов) продукции (товаров), материалов, веществ, если они не относятся к предмету контрольного (надзорного) мероприятия.\n\n🔎 Будьте бдительны и защищайте свои права эффективно.\n\n#ИзмененияЗаконодательства",
-      "text_html": "☝️С 2021 года вместо единственного вида контроля, осуществляемого органами Росприроднадзора (экологический контроль (надзор) появилось несколько направлений (видов) контроля (надзора):<br><br>🔸 Государственный экологический контроль (надзор): соблюдение нормативов НВОС, в соответствии с разрешительными документами, Программами и Планами по снижению НВОС; обращение с отходами, включая лицензирование (Постановление Правительства РФ от 30.06.2021 № 1096);<br><br>🔸Государственный земельный контроль (надзор): соблюдение требований по целевому использованию и охране земель, требований к обращению с побочными продуктами животноводства (Постановление Правительства РФ от 30.06.2021 № 1081);<br><br>🔸Государственный геологический контроль (надзор): соблюдение требований к рациональному использованию и охране недр, обращению с отходами недропользования (Постановление Правительства РФ от 30.06.2021 № 1095).<br><br>🤔 В связи с чем, стали актуальными вопросы разграничения видов (предметов, объектов) контроля (надзора).<br><br>Согласно ст. 64 Федерального закона от 31.07.2020 № 248-ФЗ «О государственном и муниципальном контроле и надзоре», решение о проведении КНМ, предусматривающего взаимодействие с контролируемым лицом, документарной проверки, включает:<br><br>✔️основание проведения контрольного (надзорного) мероприятия;<br>✔️вид контроля;<br>✔️объект контроля;<br>✔️вид КНМ;<br>✔️перечень контрольных (надзорных) действий;<br>✔️предмет контрольного (надзорного) мероприятия;<br><br>Согласно ст. 37 Закона № 248-ФЗ, проверяющие лица не вправе:<br><br>▪️оценивать соблюдение обязательных требований, если оценка соблюдения таких требований не относится к полномочиям контрольного (надзорного) органа;<br><br>▪️проводить контрольные (надзорные) мероприятия, совершать контрольные (надзорные) действия, не предусмотренные решением контрольного (надзорного) органа;<br><br>▪️требовать представления документов, информации, проб (образцов) продукции (товаров), материалов, веществ, если они не относятся к предмету контрольного (надзорного) мероприятия.<br><br>🔎 Будьте бдительны и защищайте свои права эффективно.<br><br>#ИзмененияЗаконодательства",
-      "views": 1060,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [],
-      "video_url": null,
-      "tg_url": "https://t.me/pgecology/1438",
       "forwarded_from": null
     }
   ]
