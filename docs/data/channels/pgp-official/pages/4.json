@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:12:58.162840+00:00",
+  "generated_at": "2026-12-11T16:26:26.582544+00:00",
   "pagination": {
     "page": 4,
     "page_size": 16,
@@ -7,6 +7,24 @@
     "total_pages": 4
   },
   "posts": [
+    {
+      "id": 2017,
+      "date": "2026-10-01T10:00:39+00:00",
+      "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️ Антимонопольные новости. Дайджест за 17 августа – 20 сентября 2026 г.\n\n▫️ Налоговые новости. Дайджест за 21–27 сентября 2026 г.\n\n▫️ Банкротство: взгляд эксперта. Обзор № 340 за 24–30 сентября 2026 г.\n\n▫️ Налоговые НПА: обзор за 3 квартал 2026 г.\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки | MAX | Приложение PG",
+      "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/antitrust-reviews/antitrust-digest-26-09-25/\" target=\"_blank\" rel=\"noopener noreferrer\">Антимонопольные новости. Дайджест за 17 августа – 20 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-28-09-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 21–27 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-30-09-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 340 за 24–30 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/nalogovye-npa-obzor-za-3-kvartal-2026-g/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые НПА: обзор за 3 квартал 2026 г.</a><br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
+      "views": 662,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2017-1-2d04e86b1cff-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2017-1-2d04e86b1cff-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/pgp_official/2017",
+      "forwarded_from": null
+    },
     {
       "id": 2016,
       "date": "2026-09-30T12:04:23+00:00",
@@ -17,8 +35,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2016-1-15d1406f336d-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2016-1-15d1406f336d-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2016-1-5f4990c4121d-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2016-1-5f4990c4121d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -35,8 +53,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2015-1-50955675a90a-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2015-1-50955675a90a-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2015-1-77f10857541d-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2015-1-77f10857541d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -53,16 +71,16 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-1-e4d2d5929906-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2012-1-e4d2d5929906-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-1-87e0824501a2-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2012-1-87e0824501a2-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-2-09d8fdd21aed-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2012-2-09d8fdd21aed-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-2-acbe6896cef9-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2012-2-acbe6896cef9-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-3-4c93dc91b23c-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2012-3-4c93dc91b23c-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-3-135c7d6a0e84-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2012-3-135c7d6a0e84-v4.jpg"
         }
       ],
       "video_url": null,
@@ -84,8 +102,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2011-1-c0ffb33fba65-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2011-1-c0ffb33fba65-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2011-1-f9258f681de3-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2011-1-f9258f681de3-v4.jpg"
         }
       ],
       "video_url": null,
@@ -102,8 +120,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2010-1-4d76349365d0-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2010-1-4d76349365d0-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2010-1-a13dc5998644-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2010-1-a13dc5998644-v4.jpg"
         }
       ],
       "video_url": null,
@@ -120,12 +138,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2008-1-ca5f2d1ec235-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2008-1-ca5f2d1ec235-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2008-1-3aca6e68d6dc-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2008-1-3aca6e68d6dc-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2008-2-fb1c66a3aedb-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2008-2-fb1c66a3aedb-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2008-2-749c6732cbfb-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2008-2-749c6732cbfb-v4.jpg"
         }
       ],
       "video_url": null,
@@ -142,8 +160,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2007-1-58cdc53fcfab-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2007-1-58cdc53fcfab-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2007-1-7324423a8bd8-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2007-1-7324423a8bd8-v4.jpg"
         }
       ],
       "video_url": null,
@@ -160,8 +178,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2006-1-ad3deab0594b-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2006-1-ad3deab0594b-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2006-1-a772f5660765-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2006-1-a772f5660765-v4.jpg"
         }
       ],
       "video_url": null,
@@ -183,8 +201,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2005-1-9a17e3281c77-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2005-1-9a17e3281c77-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2005-1-8fde71222379-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2005-1-8fde71222379-v4.jpg"
         }
       ],
       "video_url": null,
@@ -201,8 +219,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2004-1-08390c3329e6-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2004-1-08390c3329e6-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2004-1-31856a6845f3-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2004-1-31856a6845f3-v4.jpg"
         }
       ],
       "video_url": null,
@@ -213,28 +231,6 @@
         "channel_username": "PG_Tax",
         "channel_title": "PG Tax | Налоги"
       }
-    },
-    {
-      "id": 2002,
-      "date": "2026-09-11T14:33:35+00:00",
-      "text": "🏆 «Пепеляев Групп» получила сразу несколько наград Best Law Firm Marketing 2026\n\nПроекты компании заняли лидирующие места в профильных номинациях, а специалист по маркетингу и PR отмечена в персональной номинации.\n\n🔥1 место в номинации «Лучший юридический Telegram-канал практики» занял канал налоговой практики PG Tax | Налоги.\n🔘За последние годы канал вырос в полноценное профессиональное медиа с регулярным контентом, авторскими рубриками, видеоформатами и экспертными комментариями. С 2025 года его модератором является советник налоговой практики Алёна Каныгина.\n\n🔥 2 место в номинации «Лучшая спонсорская или партнерская маркетинговая кампания» заняла отраслевая конференция «Закон о защите прав потребителей. Производитель. Продавец. Потребитель».\n🔘Мероприятие было организовано юридической командой МАЗ «Москвич», журналом Legal Insight и юридической компанией «Пепеляев Групп». Конференция объединила представителей автомобильной отрасли и экспертов для обсуждения практических вопросов бизнеса в сфере защиты прав потребителей.\n\n🔥 3 место в номинации «Выход на международный рынок» занял проект по развитию китайского направления «Пепеляев Групп».\n🔘 Более десяти лет компания развивает практику по сопровождению китайских инвесторов в России, одновременно расширяя собственные информационные площадки и инструменты коммуникации с китайской аудиторией.\n\n🔥 В персональной номинации «Восходящая звезда юридического маркетинга» отмечена Варвара Румянцева, специалист по маркетингу и PR «Пепеляев Групп». \n🔘Варвара отвечает за внешние коммуникации компании, взаимодействие со СМИ и развитие digital-каналов.\n\nБлагодарим Право.ru и экспертный совет премии за высокую оценку наших проектов, и поздравляем коллег ⭐️",
-      "text_html": "🏆 «Пепеляев Групп» получила сразу несколько наград Best Law Firm Marketing 2026<br><br>Проекты компании заняли лидирующие места в профильных номинациях, а специалист по маркетингу и PR отмечена в персональной номинации.<br><br>🔥1 место в номинации «Лучший юридический Telegram-канал практики» занял канал налоговой практики <a href=\"https://t.me/PG_Tax\" target=\"_blank\" rel=\"noopener noreferrer\">PG Tax | Налоги.</a><br>🔘За последние годы канал вырос в полноценное профессиональное медиа с регулярным контентом, авторскими рубриками, видеоформатами и экспертными комментариями. С 2025 года его модератором является советник налоговой практики Алёна Каныгина.<br><br>🔥 2 место в номинации «Лучшая спонсорская или партнерская маркетинговая кампания» заняла отраслевая конференция <a href=\"https://www.pgplaw.ru/news/press-releases/eksperty-pepelyaev-grupp-obsudili-zashchitu-prav-potrebiteley-i-borbu-s-potrebitelskim-ekstremizmom/\" target=\"_blank\" rel=\"noopener noreferrer\">«Закон о защите прав потребителей. Производитель. Продавец. Потребитель»</a>.<br>🔘Мероприятие было организовано юридической командой МАЗ «Москвич», журналом Legal Insight и юридической компанией «Пепеляев Групп». Конференция объединила представителей автомобильной отрасли и экспертов для обсуждения практических вопросов бизнеса в сфере защиты прав потребителей.<br><br>🔥 3 место в номинации «Выход на международный рынок» занял проект по <a href=\"https://www.pgplaw.ru/geography-of-services/abroad/china/\" target=\"_blank\" rel=\"noopener noreferrer\">развитию китайского направления</a> «Пепеляев Групп».<br>🔘 Более десяти лет компания развивает практику по сопровождению китайских инвесторов в России, одновременно расширяя собственные информационные площадки и инструменты коммуникации с китайской аудиторией.<br><br>🔥 В персональной номинации «Восходящая звезда юридического маркетинга» отмечена Варвара Румянцева, специалист по маркетингу и PR «Пепеляев Групп». <br>🔘Варвара отвечает за внешние коммуникации компании, взаимодействие со СМИ и развитие digital-каналов.<br><br>Благодарим <a href=\"http://%D0%9F%D1%80%D0%B0%D0%B2%D0%BE.ru/\" target=\"_blank\" rel=\"noopener noreferrer\">Право.ru</a> и экспертный совет премии за высокую оценку наших проектов, и поздравляем коллег ⭐️",
-      "views": 994,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2002-1-06fcd1cd1f80-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2002-1-06fcd1cd1f80-v4.jpg"
-        },
-        {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2002-2-131400b529c3-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2002-2-131400b529c3-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgp_official/2002",
-      "forwarded_from": null
     }
   ]
 }
