@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:57:17.400627+00:00",
+  "generated_at": "2026-12-20T07:44:27.205373+00:00",
   "pagination": {
     "page": 3,
     "page_size": 16,
@@ -71,8 +71,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2044-1-e8d29d70f7b2-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2044-1-e8d29d70f7b2-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2044-1-f3f3f3daf7fb-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2044-1-f3f3f3daf7fb-v4.jpg"
         }
       ],
       "video_url": null,
@@ -89,17 +89,16 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2043-1-c589e5d9ab37-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2043-1-c589e5d9ab37-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2043-1-e15004dd8167-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2043-1-e15004dd8167-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/2043",
       "forwarded_from": {
-        "source_url": "https://t.me/bankrotstvo_mustknow/621",
-        "channel_url": "https://t.me/s/bankrotstvo_mustknow",
-        "channel_username": "bankrotstvo_mustknow",
-        "channel_title": "Банкротство | Взгляд эксперта"
+        "source_url": "https://t.me/pgp_official/2043",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official"
       }
     },
     {
@@ -116,8 +115,8 @@
           "full_url": "data/channels/pgp-official/media/posts/2041-1-d23804422958-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2041-2-218165ce3e53-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2041-2-218165ce3e53-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2041-2-725cf6ddc653-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2041-2-725cf6ddc653-v4.jpg"
         }
       ],
       "video_url": null,
@@ -134,8 +133,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2040-1-64e42345110b-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2040-1-64e42345110b-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2040-1-c5a393a18a2a-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2040-1-c5a393a18a2a-v4.jpg"
         }
       ],
       "video_url": null,
@@ -159,10 +158,9 @@
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/2039",
       "forwarded_from": {
-        "source_url": "https://t.me/PG_Tax/2980",
-        "channel_url": "https://t.me/s/PG_Tax",
-        "channel_username": "PG_Tax",
-        "channel_title": "PG Tax | Налоги"
+        "source_url": "https://t.me/pgp_official/2039",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official"
       }
     },
     {
@@ -175,8 +173,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2038-1-925ced329ab8-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2038-1-925ced329ab8-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2038-1-5b10b7af8602-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2038-1-5b10b7af8602-v4.jpg"
         }
       ],
       "video_url": null,
@@ -193,8 +191,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2037-1-d99b8f23f774-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2037-1-d99b8f23f774-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2037-1-f65f2b528fec-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2037-1-f65f2b528fec-v4.jpg"
         }
       ],
       "video_url": null,
@@ -216,8 +214,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2036-1-aefd6639ee28-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2036-1-aefd6639ee28-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2036-1-af67acd07623-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2036-1-af67acd07623-v4.jpg"
         }
       ],
       "video_url": null,
@@ -234,8 +232,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2035-1-9652fbc332d7-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2035-1-9652fbc332d7-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2035-1-4f5c31df2ee9-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2035-1-4f5c31df2ee9-v4.jpg"
         }
       ],
       "video_url": null,
@@ -252,8 +250,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2034-1-c3f4360b193c-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2034-1-c3f4360b193c-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2034-1-9f147168d784-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2034-1-9f147168d784-v4.jpg"
         }
       ],
       "video_url": null,
@@ -270,20 +268,20 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-1-a294440cdfdd-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2030-1-a294440cdfdd-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-1-7f86ad5ed40c-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-1-7f86ad5ed40c-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-2-f6e53c918902-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2030-2-f6e53c918902-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-2-8d95d1d5b041-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-2-8d95d1d5b041-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-3-991579b9e4a6-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2030-3-991579b9e4a6-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-3-79abb8d607d8-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-3-79abb8d607d8-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-4-d08d7342c779-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2030-4-d08d7342c779-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-4-5d8d68e5ee48-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-4-5d8d68e5ee48-v4.jpg"
         }
       ],
       "video_url": null,
@@ -300,12 +298,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2028-1-fb0b99bf3ee4-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2028-1-fb0b99bf3ee4-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2028-1-685aaa49cd2d-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2028-1-685aaa49cd2d-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2028-2-71b82b1e4d30-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2028-2-71b82b1e4d30-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2028-2-414cbd9ba750-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2028-2-414cbd9ba750-v4.jpg"
         }
       ],
       "video_url": null,
@@ -322,8 +320,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2027-1-d58882c97fb1-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2027-1-d58882c97fb1-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2027-1-e20639153df2-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2027-1-e20639153df2-v4.jpg"
         }
       ],
       "video_url": null,
