@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:32:10.113691+00:00",
+  "generated_at": "2026-12-22T10:44:33.502050+00:00",
   "pagination": {
     "page": 8,
     "page_size": 16,
@@ -7,6 +7,24 @@
     "total_pages": 11
   },
   "posts": [
+    {
+      "id": 2993,
+      "date": "2026-10-20T13:05:22+00:00",
+      "text": "📢 Изменения в налоговом контроле – 2026: что важно знать бизнесу?\n\n29 октября советник «Пепеляев Групп» Пётр Попов проведёт вебинар на платформе Legal Academy, посвящённый изменениям в налоговом администрировании и контроле.\n\nВ центре внимания: новые полномочия налоговых органов, изменения в процедурах проверок и обжалования, а также практические риски для налогоплательщиков.\n\nОсновные темы:\n\n🔴Отнесение доходов и расходов к налоговым периодам в условиях роста ставок. \n🔴Экстерриториальные налоговые проверки: как коммуницировать с инспекторами?\n🔴Новые полномочия при проведении дополнительных мероприятий контроля: осмотр и выемка. \n🔴«Вновь открывшиеся» акты камеральных проверок за пределами сроков.\n🔴Новый порядок учёта смягчающих обстоятельств налоговыми органами.\n🔴Экстерриториальное рассмотрение и видеоконференция «при наличии возможности». Экстерриториальное обжалование.\n🔴«Площадка на триллион», клиентами которой оказались почти все: «бумажный НДС» на последующих звеньях цепи поставок как «неразменный рубль» для инспектора.\n🔴Отсрочка и рассрочка уплаты задолженности.\n\n🗓  29 октября 2026 года, 13:00–14:30 (мск)\n\n⛳️ Онлайн, платформа Legal Academy\n\n🌐 Подробности и регистрация\n\n#мероприятия",
+      "text_html": "📢 Изменения в налоговом контроле – 2026: что важно знать бизнесу?<br><br>29 октября советник «Пепеляев Групп» <a href=\"https://www.pgplaw.ru/to-get-the-team/petr-popov/\" target=\"_blank\" rel=\"noopener noreferrer\">Пётр Попов</a> проведёт вебинар на платформе Legal Academy, посвящённый изменениям в налоговом администрировании и контроле.<br><br>В центре внимания: новые полномочия налоговых органов, изменения в процедурах проверок и обжалования, а также практические риски для налогоплательщиков.<br><br>Основные темы:<br><br>🔴Отнесение доходов и расходов к налоговым периодам в условиях роста ставок. <br>🔴Экстерриториальные налоговые проверки: как коммуницировать с инспекторами?<br>🔴Новые полномочия при проведении дополнительных мероприятий контроля: осмотр и выемка. <br>🔴«Вновь открывшиеся» акты камеральных проверок за пределами сроков.<br>🔴Новый порядок учёта смягчающих обстоятельств налоговыми органами.<br>🔴Экстерриториальное рассмотрение и видеоконференция «при наличии возможности». Экстерриториальное обжалование.<br>🔴«Площадка на триллион», клиентами которой оказались почти все: «бумажный НДС» на последующих звеньях цепи поставок как «неразменный рубль» для инспектора.<br>🔴Отсрочка и рассрочка уплаты задолженности.<br><br>🗓  29 октября 2026 года, 13:00–14:30 (мск)<br><br>⛳️ Онлайн, платформа Legal Academy<br><br>🌐 <a href=\"https://legalacademy.ru/legaltalks/izmeneniya-v-nalogovom-kontrole\" target=\"_blank\" rel=\"noopener noreferrer\">Подробности и регистрация</a><br><br>#мероприятия",
+      "views": 1040,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2993-1-ef26d45f688e-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2993-1-ef26d45f688e-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/PG_Tax/2993",
+      "forwarded_from": null
+    },
     {
       "id": 2992,
       "date": "2026-10-20T11:30:12+00:00",
@@ -17,8 +35,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2992-1-717be686c826-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2992-1-717be686c826-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2992-1-4f563b015f9b-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2992-1-4f563b015f9b-v4.jpg"
         }
       ],
       "video_url": null,
@@ -35,8 +53,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2991-1-8d7a9e239097-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2991-1-8d7a9e239097-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2991-1-015d10a79a8f-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2991-1-015d10a79a8f-v4.jpg"
         }
       ],
       "video_url": null,
@@ -53,8 +71,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2990-1-f5e4fbd7d21c-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2990-1-f5e4fbd7d21c-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2990-1-905df34b6c71-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2990-1-905df34b6c71-v4.jpg"
         }
       ],
       "video_url": null,
@@ -71,8 +89,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2989-1-1ba7937932ac-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2989-1-1ba7937932ac-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2989-1-4918ab5ac476-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2989-1-4918ab5ac476-v4.jpg"
         }
       ],
       "video_url": null,
@@ -89,8 +107,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2988-1-14d19d23c290-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2988-1-14d19d23c290-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2988-1-e2fcc9da020d-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2988-1-e2fcc9da020d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -107,8 +125,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2987-1-92fdb5b45fef-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2987-1-92fdb5b45fef-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2987-1-6e907916cc5f-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2987-1-6e907916cc5f-v4.jpg"
         }
       ],
       "video_url": null,
@@ -125,8 +143,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2986-1-086f06db6cc5-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2986-1-086f06db6cc5-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2986-1-389ab8893710-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2986-1-389ab8893710-v4.jpg"
         }
       ],
       "video_url": null,
@@ -143,8 +161,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2985-1-8f59398f7de8-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2985-1-8f59398f7de8-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2985-1-2be3bbac41bd-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2985-1-2be3bbac41bd-v4.jpg"
         }
       ],
       "video_url": null,
@@ -161,8 +179,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2984-1-dba8ab5eeee1-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2984-1-dba8ab5eeee1-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2984-1-524267d59afe-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2984-1-524267d59afe-v4.jpg"
         }
       ],
       "video_url": null,
@@ -179,8 +197,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2983-1-cbc5f2591ef8-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2983-1-cbc5f2591ef8-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2983-1-5f3043a78d9a-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2983-1-5f3043a78d9a-v4.jpg"
         }
       ],
       "video_url": null,
@@ -197,8 +215,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2982-1-cb9311a4e259-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2982-1-cb9311a4e259-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2982-1-fbeb1e98c0cd-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2982-1-fbeb1e98c0cd-v4.jpg"
         }
       ],
       "video_url": null,
@@ -215,8 +233,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2981-1-27ef0e08d4d5-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2981-1-27ef0e08d4d5-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2981-1-62287291fd40-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2981-1-62287291fd40-v4.jpg"
         }
       ],
       "video_url": null,
@@ -233,8 +251,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2980-1-5b4beeb7a4e7-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2980-1-5b4beeb7a4e7-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2980-1-5ad6e7d02ac0-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2980-1-5ad6e7d02ac0-v4.jpg"
         }
       ],
       "video_url": null,
@@ -251,8 +269,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2979-1-9e5fca16db9d-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2979-1-9e5fca16db9d-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2979-1-ae7029e7a5b0-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2979-1-ae7029e7a5b0-v4.jpg"
         }
       ],
       "video_url": null,
@@ -269,30 +287,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2978-1-1d40d7ac30e7-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2978-1-1d40d7ac30e7-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2978-1-b84d074de092-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2978-1-b84d074de092-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/PG_Tax/2978",
-      "forwarded_from": null
-    },
-    {
-      "id": 2977,
-      "date": "2026-10-13T11:02:50+00:00",
-      "text": "⚖️ Выводы по делу «УГМК» и безнадежная задолженность\n\nВедущий юрист Рустам Галияхметов и Партнер Санкт-Петербургского офиса «Пепеляев Групп» Сергей Сосновский продолжают рассуждать о том, как повлияло увеличение сроков взыскания налоговой задолженности с двух до трех лет на споры о признании задолженности безнадежной.\n\n💬 Мы делились соображениями о том, что изменение с 2023 г. сроков взыскания налоговой задолженности с 2-х до 3-х лет с момента истечения срока исполнения требования не должно применяться к ситуациям, когда нормативный срок на исполнение требования истек до вступления поправок в силу. \n\nОпубликованное недавно определение Верховного Суда по делу УГМК, которое подробно комментировали непосредственные участники процесса, добавляет аргументов.\n\n⏰ Позиция ВС по делу УГМК и сроки принудительного взыскания \n\nБуквально позиция ВС РФ касается сроков налогового контроля. Сроки принудительного взыскания имеют иную природу.\n\nОднако еще в определении 2024 г. по делу «НОВА ПРИНТ» суд подчеркивал, что регламентация сроков взыскания налогов, так же как и сроков проведения налоговых проверок, имеет общие итоговые цели, поскольку направлена на достижение равновесия интересов участников отношений, регулируемых законом, и на обеспечение правовой определенности.\n\n☝️ Значит, и подход к изменению норм о сроках, определяющих полномочия налоговых органов, должен быть единым. \n\nВ силу запрета придания обратной силы поправкам, ухудшающим положение налогоплательщиков (пункт 2 статьи 5 НК РФ), срок обращения за принудительным взысканием налогов по требованию, которое должно было быть исполнено до конца 2022 г. году, определяется законом, действовавшим в тот период.\n \nПоэтому изменение сроков с 2-х до 3-х лет к таким ситуациям неприменимо. Верховный Суд, по нашему мнению, подтвердил эту логику.\n\n#безнадежная_задолженность \n\n➖➖\n📧 Столкнулись с нарушениями сроков проведения налогового контроля? Напишите Рустаму Галияхметову: r.galiyahmetov@pgplaw.ru или Сергею Сосновскому: s.sosnovsky@pgplaw.ru",
-      "text_html": "⚖️ Выводы по делу «УГМК» и безнадежная задолженность<br><br>Ведущий юрист <a href=\"https://www.stqr.ru/64193-164-353%22%20%5Ct%20%22_blank\" target=\"_blank\" rel=\"noopener noreferrer\">Рустам Галияхметов</a> и Партнер Санкт-Петербургского офиса «Пепеляев Групп» <a href=\"https://www.pgplaw.ru/to-get-the-team/sergey-sosnovskiy/%22%20%5Ct%20%22_blank\" target=\"_blank\" rel=\"noopener noreferrer\">Сергей Сосновский</a> продолжают рассуждать о том, как повлияло увеличение сроков взыскания налоговой задолженности с двух до трех лет на споры о признании задолженности безнадежной.<br><br>💬 Мы <a href=\"https://t.me/PG_Tax/2924\" target=\"_blank\" rel=\"noopener noreferrer\">делились</a> соображениями о том, что изменение с 2023 г. сроков взыскания налоговой задолженности с 2-х до 3-х лет с момента истечения срока исполнения требования не должно применяться к ситуациям, когда нормативный срок на исполнение требования истек до вступления поправок в силу. <br><br>Опубликованное недавно <a href=\"https://t.me/PG_Tax/2953\" target=\"_blank\" rel=\"noopener noreferrer\">определение Верховного Суда по делу УГМК</a>, которое подробно комментировали непосредственные участники процесса, добавляет аргументов.<br><br>⏰ Позиция ВС по делу УГМК и сроки принудительного взыскания <br><br>Буквально позиция ВС РФ касается сроков налогового контроля. Сроки принудительного взыскания имеют иную природу.<br><br>Однако еще в определении 2024 г. <a href=\"https://kad.arbitr.ru/Document/Pdf/e4373dff-facb-487c-a6b1-0a9307fa71d9/c0fa665a-65c3-4d5b-8fe7-802ad07d263a/A38-5256-2022_20240604_Opredelenie.pdf?isAddStamp=True\" target=\"_blank\" rel=\"noopener noreferrer\">по делу «НОВА ПРИНТ</a>» суд подчеркивал, что регламентация сроков взыскания налогов, так же как и сроков проведения налоговых проверок, имеет общие итоговые цели, поскольку направлена на достижение равновесия интересов участников отношений, регулируемых законом, и на обеспечение правовой определенности.<br><br>☝️ Значит, и подход к изменению норм о сроках, определяющих полномочия налоговых органов, должен быть единым. <br><br>В силу запрета придания обратной силы поправкам, ухудшающим положение налогоплательщиков (пункт 2 статьи 5 НК РФ), срок обращения за принудительным взысканием налогов по требованию, которое должно было быть исполнено до конца 2022 г. году, определяется законом, действовавшим в тот период.<br> <br>Поэтому изменение сроков с 2-х до 3-х лет к таким ситуациям неприменимо. Верховный Суд, по нашему мнению, подтвердил эту логику.<br><br>#безнадежная_задолженность <br><br>➖➖<br>📧 Столкнулись с нарушениями сроков проведения налогового контроля? Напишите Рустаму Галияхметову: r.galiyahmetov@pgplaw.ru или Сергею Сосновскому: s.sosnovsky@pgplaw.ru",
-      "views": 974,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2977-1-fe5f819bd393-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2977-1-fe5f819bd393-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/PG_Tax/2977",
       "forwarded_from": null
     }
   ]
