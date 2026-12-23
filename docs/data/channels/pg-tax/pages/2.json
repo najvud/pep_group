@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:31:18.244291+00:00",
+  "generated_at": "2026-12-23T02:49:56.099080+00:00",
   "pagination": {
     "page": 2,
     "page_size": 16,
@@ -240,9 +240,10 @@
       "video_url": null,
       "tg_url": "https://t.me/PG_Tax/3090",
       "forwarded_from": {
-        "source_url": "https://t.me/PG_Tax/3090",
-        "channel_url": "https://t.me/s/PG_Tax",
-        "channel_username": "PG_Tax"
+        "source_url": "https://t.me/pgp_official/2094",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official",
+        "channel_title": "Pepeliaev Group | Пепеляев Групп"
       }
     },
     {

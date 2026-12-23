@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:31:18.247139+00:00",
+  "generated_at": "2026-12-23T02:49:56.101678+00:00",
   "pagination": {
     "page": 3,
     "page_size": 16,
@@ -150,9 +150,10 @@
       "video_url": null,
       "tg_url": "https://t.me/PG_Tax/3078",
       "forwarded_from": {
-        "source_url": "https://t.me/PG_Tax/3078",
-        "channel_url": "https://t.me/s/PG_Tax",
-        "channel_username": "PG_Tax"
+        "source_url": "https://t.me/pgp_official/2080",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official",
+        "channel_title": "Pepeliaev Group | Пепеляев Групп"
       }
     },
     {
@@ -201,16 +202,17 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3075-1-b48fa8bcef1a-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3075-1-b48fa8bcef1a-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3075-1-c59b3c71d89a-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3075-1-c59b3c71d89a-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/PG_Tax/3075",
       "forwarded_from": {
-        "source_url": "https://t.me/PG_Tax/3075",
-        "channel_url": "https://t.me/s/PG_Tax",
-        "channel_username": "PG_Tax"
+        "source_url": "https://t.me/pgp_official/2073",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official",
+        "channel_title": "Pepeliaev Group | Пепеляев Групп"
       }
     },
     {
@@ -259,8 +261,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3072-1-55d907f6174f-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3072-1-55d907f6174f-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3072-1-9b2b4381c50d-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3072-1-9b2b4381c50d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -277,8 +279,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3071-1-b02cd5921b38-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3071-1-b02cd5921b38-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3071-1-d9d238daa92b-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3071-1-d9d238daa92b-v4.jpg"
         }
       ],
       "video_url": null,
