@@ -1,12 +1,34 @@
 {
-  "generated_at": "2026-12-23T02:48:44.298469+00:00",
+  "generated_at": "2026-12-23T09:14:19.255800+00:00",
   "pagination": {
     "page": 4,
     "page_size": 16,
-    "total_posts": 59,
+    "total_posts": 60,
     "total_pages": 4
   },
   "posts": [
+    {
+      "id": 2028,
+      "date": "2026-10-07T10:00:01+00:00",
+      "text": "📢 Минпромторг предложил перечень продукции и размеры технологического сбора\n\nМинпромторг подготовил Проект приказа о перечне продукции, которая будет облагаться технологическим сбором, а также о ставках и методике его расчета.\n\n🗓 Вступление в силу планируется с 1 декабря 2026 г.\n\nО том, какая продукция войдёт в перечень и каким будет размер сбора, рассказала Наталья Коваленко, партнёр «Пепеляев Групп».\n\nПодробнее — в карточках ☝️",
+      "text_html": "📢 Минпромторг предложил перечень продукции и размеры технологического сбора<br><br>Минпромторг подготовил <a href=\"https://regulation.gov.ru/projects/171185/\" target=\"_blank\" rel=\"noopener noreferrer\">Проект приказа</a> о перечне продукции, которая будет облагаться технологическим сбором, а также о ставках и методике его расчета.<br><br>🗓 Вступление в силу планируется с 1 декабря 2026 г.<br><br>О том, какая продукция войдёт в перечень и каким будет размер сбора, рассказала <a href=\"https://www.pgplaw.ru/to-get-the-team/natalya-ivashchenko/\" target=\"_blank\" rel=\"noopener noreferrer\">Наталья Коваленко</a>, партнёр «Пепеляев Групп».<br><br>Подробнее — в карточках ☝️",
+      "views": 1750,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2028-1-2d33c628e3d6-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2028-1-2d33c628e3d6-v4.jpg"
+        },
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2028-2-1b3da5d5471d-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2028-2-1b3da5d5471d-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/pgp_official/2028",
+      "forwarded_from": null
+    },
     {
       "id": 2027,
       "date": "2026-10-06T13:03:24+00:00",
@@ -17,8 +39,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2027-1-38e27088d978-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2027-1-38e27088d978-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2027-1-5073971da67a-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2027-1-5073971da67a-v4.jpg"
         }
       ],
       "video_url": null,
@@ -40,8 +62,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2026-1-4f656753e368-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2026-1-4f656753e368-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2026-1-898e5f376fbb-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2026-1-898e5f376fbb-v4.jpg"
         }
       ],
       "video_url": null,
@@ -58,12 +80,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2024-1-48aad5a18e76-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2024-1-48aad5a18e76-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2024-1-d1857ca9e929-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2024-1-d1857ca9e929-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2024-2-d288c9592a52-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2024-2-d288c9592a52-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2024-2-ba399d278099-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2024-2-ba399d278099-v4.jpg"
         }
       ],
       "video_url": null,
@@ -80,8 +102,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2021-1-e6c00218166f-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2021-1-e6c00218166f-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2021-1-eb82cb69aad1-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2021-1-eb82cb69aad1-v4.jpg"
         }
       ],
       "video_url": null,
@@ -98,8 +120,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2020-1-9c44209b64cb-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2020-1-9c44209b64cb-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2020-1-fb43dac1b2ea-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2020-1-fb43dac1b2ea-v4.jpg"
         }
       ],
       "video_url": null,
@@ -116,12 +138,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2018-1-8b19f05952f9-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2018-1-8b19f05952f9-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2018-1-c3b63836a31f-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2018-1-c3b63836a31f-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2018-2-49c946d39904-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2018-2-49c946d39904-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2018-2-2a9a524c57b7-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2018-2-2a9a524c57b7-v4.jpg"
         }
       ],
       "video_url": null,
@@ -138,8 +160,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2017-1-76143934f611-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2017-1-76143934f611-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2017-1-59d926ce9eeb-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2017-1-59d926ce9eeb-v4.jpg"
         }
       ],
       "video_url": null,
@@ -151,13 +173,13 @@
       "date": "2026-09-30T12:04:23+00:00",
       "text": "💻 Фармацевтика в цифровом пространстве (и не только): к эффективности через безопасность\n\nИИ, КИИ, маркетплейсы, хакерские атаки — цифровая повестка всё заметнее влияет на фармацевтический бизнес. Вместе с новыми возможностями появляются и новые правовые риски.\n\nНа встрече 15 октября обсудим:\n\n🔘 От ИИ до КИИ — какие нормативные изменения уже влияют на бизнес-процессы и что необходимо учитывать компаниям.\n\n🔘 Маркетплейсы и онлайн-платформы — как меняется регулирование и что показывает судебная и административная практика.\n\n🔘 Хакерские атаки — ответственность за утрату и повреждение данных.\n\n🔘 Страхование рисков — правовые вопросы страхования убытков от атак на информационные системы и проблем в логистике.\n\n⚙️ Поговорим о том, как меняется правовое поле и какие решения помогут фармкомпаниям учитывать цифровые риски в своей работе.\n\n🌐 Подробности и регистрация\n\n#PG_мероприятия\n\n☝️ Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "💻 Фармацевтика в цифровом пространстве (и не только): к эффективности через безопасность<br><br>ИИ, КИИ, маркетплейсы, хакерские атаки — цифровая повестка всё заметнее влияет на фармацевтический бизнес. Вместе с новыми возможностями появляются и новые правовые риски.<br><br>На встрече 15 октября обсудим:<br><br>🔘 От ИИ до КИИ — какие нормативные изменения уже влияют на бизнес-процессы и что необходимо учитывать компаниям.<br><br>🔘 Маркетплейсы и онлайн-платформы — как меняется регулирование и что показывает судебная и административная практика.<br><br>🔘 Хакерские атаки — ответственность за утрату и повреждение данных.<br><br>🔘 Страхование рисков — правовые вопросы страхования убытков от атак на информационные системы и проблем в логистике.<br><br>⚙️ Поговорим о том, как меняется правовое поле и какие решения помогут фармкомпаниям учитывать цифровые риски в своей работе.<br><br>🌐 <a href=\"https://www.pgplaw.ru/events/upcoming-events/farmatsevtika-v-tsifrovom-prostranstve-i-ne-tolko-k-effektivnosti-cherez-bezopasnost/\" target=\"_blank\" rel=\"noopener noreferrer\">Подробности и регистрация</a><br><br>#PG_мероприятия<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 788,
+      "views": 789,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2016-1-eeb38708268f-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2016-1-eeb38708268f-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2016-1-1cca936cf882-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2016-1-1cca936cf882-v4.jpg"
         }
       ],
       "video_url": null,
@@ -174,8 +196,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2015-1-adb8156baf2e-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2015-1-adb8156baf2e-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2015-1-5943a98689f7-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2015-1-5943a98689f7-v4.jpg"
         }
       ],
       "video_url": null,
@@ -192,16 +214,16 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-1-67cf2dffeb75-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2012-1-67cf2dffeb75-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-1-286ab323dfa5-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2012-1-286ab323dfa5-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-2-665ef2d4fc39-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2012-2-665ef2d4fc39-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-2-4afad488f225-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2012-2-4afad488f225-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-3-2b3bcb5909bc-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2012-3-2b3bcb5909bc-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2012-3-da19d1b370dd-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2012-3-da19d1b370dd-v4.jpg"
         }
       ],
       "video_url": null,
@@ -218,13 +240,13 @@
       "date": "2026-09-24T10:01:04+00:00",
       "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️ Налоговые новости. Дайджест за 14–20 сентября 2026 г.\n\n▫️ Ограничения и меры поддержки для бизнеса: дайджест за 7–20 сентября 2026 г.\n\n▫️ Банкротство: взгляд эксперта. Обзор № 339 за 17–23 сентября 2026 г.\n\n▫️ Значимые споры в сфере недропользования\n\nТакже читайте другие наши материалы:\n\n🔘 Алерт «Новый порядок смягчения штрафов налоговыми органами»\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-21-09-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 14–20 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/sanctions-support-digest/support-digest-21-09-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Ограничения и меры поддержки для бизнеса: дайджест за 7–20 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-23-09-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 339 за 17–23 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/ecology-digest/znachimye-spory-v-sfere-nedropolzovaniya/\" target=\"_blank\" rel=\"noopener noreferrer\">Значимые споры в сфере недропользования</a><br><br>Также читайте другие наши материалы:<br><br>🔘 Алерт <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/novyy-poryadok-smyagcheniya-shtrafov-nalogovymi-organami/\" target=\"_blank\" rel=\"noopener noreferrer\">«Новый порядок смягчения штрафов налоговыми органами»</a><br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 962,
+      "views": 963,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2011-1-79cba194d35e-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2011-1-79cba194d35e-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2011-1-4c49e1212e80-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2011-1-4c49e1212e80-v4.jpg"
         }
       ],
       "video_url": null,
