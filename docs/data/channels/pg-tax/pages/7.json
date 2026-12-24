@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:52:41.102345+00:00",
+  "generated_at": "2026-12-24T07:59:26.795461+00:00",
   "pagination": {
     "page": 7,
     "page_size": 16,
@@ -7,6 +7,29 @@
     "total_pages": 11
   },
   "posts": [
+    {
+      "id": 3015,
+      "date": "2026-10-30T14:01:01+00:00",
+      "text": "⭐️ «Пепеляев Групп» отмечена наградой за вклад в правовую защиту бизнеса\n\n27 октября 2026 года в Конгресс-центре Торгово-промышленной палаты Российской Федерации состоялась торжественная церемония вручения премии «Юридические услуги и защита бизнеса ТОП-50».\n\n🏆 «Пепеляев Групп» стала победителем в номинации «За вклад в правовую защиту бизнеса».\n\nПремия учреждена журналом Russian Business Guide при поддержке Торгово-промышленной палаты РФ и направлена на признание профессиональных достижений в сфере юридического сопровождения и защиты интересов бизнеса.\n\nНаградами отмечаются представители юридического сообщества, чья деятельность способствует устойчивости и развитию российского предпринимательства. Премия также призвана подчеркнуть значимость квалифицированной правовой помощи в решении задач, стоящих перед бизнесом.\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
+      "text_html": "⭐️ «Пепеляев Групп» отмечена наградой за вклад в правовую защиту бизнеса<br><br>27 октября 2026 года в Конгресс-центре Торгово-промышленной палаты Российской Федерации состоялась торжественная церемония вручения премии «Юридические услуги и защита бизнеса ТОП-50».<br><br>🏆 «Пепеляев Групп» стала победителем в номинации «За вклад в правовую защиту бизнеса».<br><br>Премия учреждена журналом Russian Business Guide при поддержке Торгово-промышленной палаты РФ и направлена на признание профессиональных достижений в сфере юридического сопровождения и защиты интересов бизнеса.<br><br>Наградами отмечаются представители юридического сообщества, чья деятельность способствует устойчивости и развитию российского предпринимательства. Премия также призвана подчеркнуть значимость квалифицированной правовой помощи в решении задач, стоящих перед бизнесом.<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
+      "views": 1000,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3015-1-7fba4324ca29-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3015-1-7fba4324ca29-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/PG_Tax/3015",
+      "forwarded_from": {
+        "source_url": "https://t.me/pgp_official/2048",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official",
+        "channel_title": "Pepeliaev Group | Пепеляев Групп"
+      }
+    },
     {
       "id": 3014,
       "date": "2026-10-30T12:01:23+00:00",
@@ -17,8 +40,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3014-1-5c0353b29d23-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3014-1-5c0353b29d23-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3014-1-32a25e64dc02-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3014-1-32a25e64dc02-v4.jpg"
         }
       ],
       "video_url": null,
@@ -35,8 +58,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3013-1-1b1f96ca33a7-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3013-1-1b1f96ca33a7-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3013-1-9db8ed074731-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3013-1-9db8ed074731-v4.jpg"
         }
       ],
       "video_url": null,
@@ -53,8 +76,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3012-1-30f5fa7231d2-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3012-1-30f5fa7231d2-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3012-1-4b4bc5924ec8-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3012-1-4b4bc5924ec8-v4.jpg"
         }
       ],
       "video_url": null,
@@ -71,8 +94,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3011-1-93c1f238943c-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3011-1-93c1f238943c-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3011-1-c3c497c42230-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3011-1-c3c497c42230-v4.jpg"
         }
       ],
       "video_url": null,
@@ -89,8 +112,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3009-1-4096bdab8ee1-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3009-1-4096bdab8ee1-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3009-1-c99c3ec77512-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3009-1-c99c3ec77512-v4.jpg"
         }
       ],
       "video_url": null,
@@ -107,8 +130,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3008-1-81339029f3e1-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3008-1-81339029f3e1-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3008-1-daa40c120dc1-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3008-1-daa40c120dc1-v4.jpg"
         }
       ],
       "video_url": null,
@@ -125,8 +148,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3007-1-3af9f8ec0986-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3007-1-3af9f8ec0986-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3007-1-9536703a69f7-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3007-1-9536703a69f7-v4.jpg"
         }
       ],
       "video_url": null,
@@ -143,8 +166,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3006-1-7df781cc7283-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3006-1-7df781cc7283-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3006-1-645ced347785-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3006-1-645ced347785-v4.jpg"
         }
       ],
       "video_url": null,
@@ -161,8 +184,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3005-1-38d979ec02d2-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3005-1-38d979ec02d2-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3005-1-99bcdeef1b81-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3005-1-99bcdeef1b81-v4.jpg"
         }
       ],
       "video_url": null,
@@ -179,8 +202,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3004-1-4a701b81be31-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3004-1-4a701b81be31-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3004-1-422fb8da2b2d-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3004-1-422fb8da2b2d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -197,8 +220,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3003-1-652acb113804-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3003-1-652acb113804-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3003-1-dd0857456230-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3003-1-dd0857456230-v4.jpg"
         }
       ],
       "video_url": null,
@@ -220,8 +243,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3002-1-47896cdfad7c-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3002-1-47896cdfad7c-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3002-1-74a63eddd3c8-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3002-1-74a63eddd3c8-v4.jpg"
         }
       ],
       "video_url": null,
@@ -238,8 +261,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3001-1-af8df553bc15-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3001-1-af8df553bc15-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3001-1-c2398b8884cb-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3001-1-c2398b8884cb-v4.jpg"
         }
       ],
       "video_url": null,
@@ -256,8 +279,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3000-1-005e1fbb5eed-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3000-1-005e1fbb5eed-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3000-1-cc16221fbeff-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3000-1-cc16221fbeff-v4.jpg"
         }
       ],
       "video_url": null,
@@ -275,24 +298,6 @@
       "photos": [],
       "video_url": null,
       "tg_url": "https://t.me/PG_Tax/2999",
-      "forwarded_from": null
-    },
-    {
-      "id": 2998,
-      "date": "2026-10-22T08:41:43+00:00",
-      "text": "🔥 Всероссийский налоговый форум ТПП РФ\n\n🔘Генпрокуратура РФ направила предписание ФНС и потребовала аннулировать декларации по НДС с участием технических площадок, пояснила ситуацию с контролем в связи с использованием налогоплательщиками \"бумажного НДС\" И.Ю. Александрова, начальник Межрегиональной ИФНС № 4 по крупнейшим налогоплательщикам (видеозапись). \nНалоговые органы отрабатывают «площадки бумажного НДС» и проверяют всю цепочку контрагентов. Компаниям важно понимать кто в этой цепочке, особенно с учетом меняющейся судебной практики в части применения расчетного метода при использовании технической компании: суды применяют иные правовые последствия, чем при работе с добросовестными контрагентами.\n\n   🔴Замглавы ФНС России Дмитрий Сатин: налоговые органы в этом году «существенно усилили внимание к этой теме» в связи с тем, что на фоне роста налоговой нагрузки и удорожания капитала количество компаний, которые выбирают незаконные схемы оптимизации, не уменьшается.\n\n   🔴Глава ТПП РФ Сергей Катырин: выявление таких злоупотреблений затрагивает не только непосредственных участников схем, но и добросовестные компании, которым могут отказывать в вычетах по НДС из-за нарушений других участников оборота. Он предложил исключить «автоматическое вменение умысла без конкретных доказательств» и не допускать многократного взыскания одного и того же ущерба бюджету с разных компаний.\n\n🔘О направлениях стратегии развития налогового мониторинга, риск-ориентированном подходе, справочнике рисков рассказала М.А. Крашенинникова, Начальник Управления налогового мониторинга ФНС России.\nКлючевые направления до 2030 г. были представлены 15 октября в Москве на зимнем Форуме по налоговому мониторингу:\n- развитие риск-ориентированного подхода. Справочник рисков будет наполняться новыми бизнес-ситуациями, критериями и алгоритмами. ИИ будет использоваться для обработки документов, поиска похожих операций и ускорения подготовки аналитики;\n- расширение транзакционного контроля. Со следующего года в Рабочем месте участника НМ планируется реализация Справочника разниц;\n- автоматизация налогового контроля. Приоритетом остается подключение всех участников НМ к интеграционной платформе и дальнейшая реализация сервисов информационного взаимодействия. Будет развиваться Справочник регистров.\n\n🔘Зам. руководителя ФНС России Дмитрий Сатин заявил, что «концепция единого переходного специального налогового режима» должна быть сформирована до конца 2026 или в начале 2027 г. как альтернатива упрощенной системе налогообложения и НПД. Это должно позволить постепенно увеличивать налоговую нагрузку на компании по мере их роста.\n\n✍️ Нормотворчество\n\n🔘Госдума приняла в первом чтении законопроект (№ 1208198-8, инициаторы – группа депутатов и сенаторов), который закрепляет за Банком России постоянное право утверждать перечень офшорных зон.\n\n🔘На вопрос депутата от КПРФ о налоге на сверхприбыль банков Антон Силуанов, министр финансов РФ и теперь вице-премьер ответил, что прибыль банков – это капитал для новых кредитов, а экономика сейчас в них нуждается, поэтому если дополнительно изымать средства у банков, то кредитование снизится.\n\n⚙️ Практика\n\n🔘За шесть месяцев 2026 г. поступления от налогового контроля крупнейших компаний выросли в 4,4 раза и достигли 91 млрд руб. Количество выездных налоговых проверок такого бизнеса увеличилось на 83%, до 55. За весь 2025 год их было 85.\n\n🔘В эксперименте по обелению отрасли предоставления персонала участвуют четыре ключевых заказчика из отраслей физического ритейла и электронной коммерции, в числе исполнителей – уже 1 720 компаний, сообщил зам. руководителя ФНС России Тимур Шиналиев. \nВ e-commerce эксперимент покрывает примерно 35–40% рынка. Участники и ФНС договорились о системе «квазиналогового агентирования», в рамках которой заказчик удерживает и перечисляет на свой ЕНС сумму зарплатных налогов, сумму НДС и в определенную дату уплачивает нужную сумму. Основная задача – сместить фокус внимания с прошлого на текущие процессы.\n\n#главные_налоговые_новости",
-      "text_html": "🔥 Всероссийский налоговый форум ТПП РФ<br><br>🔘Генпрокуратура РФ направила предписание ФНС и потребовала аннулировать декларации по НДС с участием технических площадок, <a href=\"https://nalogoved.ru/news/16984.html\" target=\"_blank\" rel=\"noopener noreferrer\">пояснила</a> ситуацию с контролем в связи с использованием налогоплательщиками \"бумажного НДС\" И.Ю. Александрова, начальник Межрегиональной ИФНС № 4 по крупнейшим налогоплательщикам (<a href=\"https://rutube.ru/video/b8e81c7b95679734fe5a74f7bfff7208/\" target=\"_blank\" rel=\"noopener noreferrer\">видеозапись</a>). <br>Налоговые органы <a href=\"https://kazan.bezformata.com/listnews/biznes-chem-to-ochen/165033785/\" target=\"_blank\" rel=\"noopener noreferrer\">отрабатывают</a> «площадки бумажного НДС» и проверяют всю цепочку контрагентов. Компаниям важно понимать кто в этой цепочке, особенно с учетом меняющейся судебной практики в части применения расчетного метода при использовании технической компании: суды применяют иные правовые последствия, чем при работе с добросовестными контрагентами.<br><br>   🔴Замглавы ФНС России Дмитрий Сатин: налоговые органы в этом году «существенно <a href=\"https://www.kommersant.ru/doc/9044261?query=%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3#~k-highlight=eyJ0aW1lc3RhbXAiOjE3OTI2NDkzMTksImRvY0hhc2giOiJWVUNkWGhINmwxZ0JJemRtYTZCMzBKcXRpQ0tnLWZjQklfOUFRdVJERG9nIiwiZ2FsbGVyeUhhc2giOiJoUDNzLXAzUFFVTy05d0NuOXJTblh0bU5heThDQ3lkTGJ3alFiM1hZWktvIn0\" target=\"_blank\" rel=\"noopener noreferrer\">усилили</a> внимание к этой теме» в связи с тем, что на фоне роста налоговой нагрузки и удорожания капитала количество компаний, которые выбирают незаконные схемы оптимизации, не уменьшается.<br><br>   🔴Глава ТПП РФ Сергей Катырин: <a href=\"https://www.kommersant.ru/doc/9044171?query=%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3#~k-highlight=eyJ0aW1lc3RhbXAiOjE3OTI2NTE3NTMsImRvY0hhc2giOiJGSTNlOXdrRW1vZl9KV1U3LXkzSmJ1SklzMy1VV01kQ2pyVDFRSjY4aERvIiwiZ2FsbGVyeUhhc2giOiJUd1E2X3VTbEJXc1Z3N1BGaE12U00tX0UybW9EalhkeTJNa3EwRnpVLUwwIn0\" target=\"_blank\" rel=\"noopener noreferrer\">выявление</a> таких злоупотреблений затрагивает не только непосредственных участников схем, но и добросовестные компании, которым могут отказывать в вычетах по НДС из-за нарушений других участников оборота. Он предложил исключить «автоматическое вменение умысла без конкретных доказательств» и не допускать многократного взыскания одного и того же ущерба бюджету с разных компаний.<br><br>🔘О направлениях стратегии развития налогового мониторинга, риск-ориентированном подходе, справочнике рисков рассказала М.А. Крашенинникова, Начальник Управления налогового мониторинга ФНС России.<br>Ключевые направления до 2030 г. были <a href=\"https://xn--80aecbyafnmegcfbdc8a8a7m.xn--p1ai/novosti/na-zimnem-forume-obsudili-strategiyu-razvitiya-nalogovogo-monitoringa-do-2030-goda/\" target=\"_blank\" rel=\"noopener noreferrer\">представлены</a> 15 октября в Москве на зимнем Форуме по налоговому мониторингу:<br>- развитие риск-ориентированного подхода. Справочник рисков будет наполняться новыми бизнес-ситуациями, критериями и алгоритмами. ИИ будет использоваться для обработки документов, поиска похожих операций и ускорения подготовки аналитики;<br>- расширение транзакционного контроля. Со следующего года в Рабочем месте участника НМ планируется реализация Справочника разниц;<br>- автоматизация налогового контроля. Приоритетом остается подключение всех участников НМ к интеграционной платформе и дальнейшая реализация сервисов информационного взаимодействия. Будет развиваться Справочник регистров.<br><br>🔘Зам. руководителя ФНС России Дмитрий Сатин <a href=\"https://www.vedomosti.ru/economics/articles/2026/10/22/1239073-kak-vidyat-rezhim-samozanyatosti\" target=\"_blank\" rel=\"noopener noreferrer\">заявил</a>, что «концепция единого переходного специального налогового режима» должна быть сформирована до конца 2026 или в начале 2027 г. как альтернатива упрощенной системе налогообложения и НПД. Это должно позволить постепенно увеличивать налоговую нагрузку на компании по мере их роста.<br><br>✍️ Нормотворчество<br><br>🔘Госдума <a href=\"https://pravo.ru/news/266414/\" target=\"_blank\" rel=\"noopener noreferrer\">приняла</a> в первом чтении законопроект (№ <a href=\"https://sozd.duma.gov.ru/bill/1208198-8#bh_note\" target=\"_blank\" rel=\"noopener noreferrer\">1208198-8</a>, инициаторы – группа депутатов и сенаторов), который закрепляет за Банком России постоянное право утверждать перечень офшорных зон.<br><br>🔘На вопрос депутата от КПРФ о налоге на сверхприбыль банков Антон Силуанов, министр финансов РФ и теперь вице-премьер <a href=\"https://www.vedomosti.ru/politics/articles/2026/10/22/1239081-na-chetireh-novih-vitse-premerov-i-ministra\" target=\"_blank\" rel=\"noopener noreferrer\">ответил</a>, что прибыль банков – это капитал для новых кредитов, а экономика сейчас в них <a href=\"https://www.vedomosti.ru/finance/news/2026/10/21/1238903-siluanov-prizval-ne-toropitsya\" target=\"_blank\" rel=\"noopener noreferrer\">нуждается</a>, поэтому если дополнительно изымать средства у банков, то кредитование снизится.<br><br>⚙️ Практика<br><br>🔘За шесть месяцев 2026 г. поступления от налогового контроля крупнейших компаний <a href=\"https://iz.ru/2188035/mariia-stroiteleva/fns-uzhestochila-kontrol-za-krupnym-biznesom-i-sobrala-vchetvero-bolshe\" target=\"_blank\" rel=\"noopener noreferrer\">выросли</a> в 4,4 раза и достигли 91 млрд руб. Количество выездных налоговых проверок такого бизнеса увеличилось на 83%, до 55. За весь 2025 год их было 85.<br><br>🔘В эксперименте по обелению отрасли предоставления персонала участвуют четыре ключевых заказчика из отраслей физического ритейла и электронной коммерции, в числе исполнителей – уже 1 720 компаний, <a href=\"https://www.vedomosti.ru/management/news/2026/10/21/1238895-fns-nazvala-chislo-uchastnikov\" target=\"_blank\" rel=\"noopener noreferrer\">сообщил</a> зам. руководителя ФНС России Тимур Шиналиев. <br>В e-commerce эксперимент покрывает примерно 35–40% рынка. Участники и ФНС договорились о системе «квазиналогового агентирования», в рамках которой заказчик удерживает и перечисляет на свой ЕНС сумму зарплатных налогов, сумму НДС и в определенную дату уплачивает нужную сумму. Основная задача – сместить фокус внимания с прошлого на текущие процессы.<br><br>#главные_налоговые_новости",
-      "views": 1020,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2998-1-d5a6710d3c93-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2998-1-d5a6710d3c93-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/PG_Tax/2998",
       "forwarded_from": null
     }
   ]
