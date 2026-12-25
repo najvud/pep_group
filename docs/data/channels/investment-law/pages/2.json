@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T07:20:07.011374+00:00",
+  "generated_at": "2026-12-25T14:57:23.916410+00:00",
   "pagination": {
     "page": 2,
     "page_size": 16,
-    "total_posts": 35,
-    "total_pages": 3
+    "total_posts": 32,
+    "total_pages": 2
   },
   "posts": [
     {
@@ -121,8 +121,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/investment-law/media/posts/thumbs/1154-1-5b8e6a9479a6-v4.jpg",
-          "full_url": "data/channels/investment-law/media/posts/1154-1-5b8e6a9479a6-v4.jpg"
+          "thumb_url": "data/channels/investment-law/media/posts/thumbs/1154-1-529ab6ec691b-v4.jpg",
+          "full_url": "data/channels/investment-law/media/posts/1154-1-529ab6ec691b-v4.jpg"
         }
       ],
       "video_url": null,
