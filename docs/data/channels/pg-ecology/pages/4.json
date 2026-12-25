@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:57:28.061920+00:00",
+  "generated_at": "2026-12-25T07:20:22.907231+00:00",
   "pagination": {
     "page": 4,
     "page_size": 16,
@@ -7,6 +7,24 @@
     "total_pages": 4
   },
   "posts": [
+    {
+      "id": 1432,
+      "date": "2026-10-09T04:00:08+00:00",
+      "text": "​#РешаемСпор\n\n⚔️Общество оспорило решение, принятое в июне 2025 г. областным Минприроды об отказе во включении участка недр для добычи песка в перечень участков недр местного значения.\n\n🛡️Минприроды пояснило причины отказа: в границах участка недр располагаются земли сельскохозяйственного назначения, в том числе пашня (сельхозугодья).\n\nА как считаете Вы\n\n1️⃣ Отказ незаконный, перевод сельскохозяйственных угодий для добычи ОПИ в 2025 году допускался при наличии проекта рекультивации земель.\n\n2️⃣ Отказ законный, поскольку с 01.03.2026 перевод таких земель для целей добычи ОПИ допускается лишь при реализации приоритетного проекта, статус которого должен быть подтвержден.",
+      "text_html": "<a href=\"https://hooks.pro/media/2026/09/12/bot1243387615/photos/BJnA/file_2.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">​</a>#РешаемСпор<br><br>⚔️Общество оспорило решение, принятое в июне 2025 г. областным Минприроды об отказе во включении участка недр для добычи песка в перечень участков недр местного значения.<br><br>🛡️Минприроды пояснило причины отказа: в границах участка недр располагаются земли сельскохозяйственного назначения, в том числе пашня (сельхозугодья).<br><br>А как считаете Вы<br><br>1️⃣ Отказ незаконный, перевод сельскохозяйственных угодий для добычи ОПИ в 2025 году допускался при наличии проекта рекультивации земель.<br><br>2️⃣ Отказ законный, поскольку с 01.03.2026 перевод таких земель для целей добычи ОПИ допускается лишь при реализации приоритетного проекта, статус которого должен быть подтвержден.",
+      "views": 317,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1432-1-14254f469835-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1432-1-14254f469835-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/pgecology/1432",
+      "forwarded_from": null
+    },
     {
       "id": 1431,
       "date": "2026-10-07T04:00:01+00:00",
@@ -17,8 +35,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1431-1-5551e561d758-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1431-1-5551e561d758-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1431-1-8fdf455d3516-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1431-1-8fdf455d3516-v4.jpg"
         }
       ],
       "video_url": null,
@@ -48,8 +66,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1429-1-6b6cbd7814a5-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1429-1-6b6cbd7814a5-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1429-1-22ba12acc79a-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1429-1-22ba12acc79a-v4.jpg"
         }
       ],
       "video_url": null,
@@ -66,8 +84,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1428-1-5845dfa3b329-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1428-1-5845dfa3b329-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1428-1-19f9f5a8a7bb-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1428-1-19f9f5a8a7bb-v4.jpg"
         }
       ],
       "video_url": null,
@@ -97,8 +115,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1426-1-a8c767f44349-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1426-1-a8c767f44349-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1426-1-8788a7cea9d4-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1426-1-8788a7cea9d4-v4.jpg"
         }
       ],
       "video_url": null,
@@ -128,30 +146,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1424-1-97d941aea015-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1424-1-97d941aea015-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1424-1-44a2d7df6450-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1424-1-44a2d7df6450-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/pgecology/1424",
-      "forwarded_from": null
-    },
-    {
-      "id": 1423,
-      "date": "2026-09-25T04:00:09+00:00",
-      "text": "#РешаемСпор\n\n⚔️Управление РПН заявлен иск о взыскании с Общества вреда водному объекту, в связи с размещением отходов.\n\n🛡️Общество возразило, что выполняло берегоукрепительные работы на основании проектной документации с применением строительных материалов (побочных продуктов производства карьера), а не отходов.\n\nА как считаете Вы\n\n1️⃣ взыскание денежной компенсации вреда водному объекту зависит от надлежащего установления отнесения используемых строительных материалов к отходам;\n\n2️⃣ вред водному объекту может быть причинен не только размещением отходов, но и иных материалов, в случае нарушения установленных законом ограничений по производству работ в акватории водного объекта.",
-      "text_html": "#РешаемСпор<br><br>⚔️Управление РПН заявлен иск о взыскании с Общества вреда водному объекту, в связи с размещением отходов.<br><br>🛡️Общество возразило, что выполняло берегоукрепительные работы на основании проектной документации с применением строительных материалов (побочных продуктов производства карьера), а не отходов.<br><br>А как считаете Вы<br><br>1️⃣ взыскание денежной компенсации вреда водному объекту зависит от надлежащего установления отнесения используемых строительных материалов к отходам;<br><br>2️⃣ вред водному объекту может быть причинен не только размещением отходов, но и иных материалов, в случае нарушения установленных законом ограничений по производству работ в акватории водного объекта.",
-      "views": 311,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1423-1-0d4fbbdd7874-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1423-1-0d4fbbdd7874-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgecology/1423",
       "forwarded_from": null
     }
   ]
