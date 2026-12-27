@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:14:56.645674+00:00",
+  "generated_at": "2026-12-27T22:55:35.960284+00:00",
   "pagination": {
     "page": 2,
     "page_size": 16,
@@ -118,9 +118,10 @@
       "video_url": null,
       "tg_url": "https://t.me/PG_Tax/3105",
       "forwarded_from": {
-        "source_url": "https://t.me/PG_Tax/3105?single",
-        "channel_url": "https://t.me/s/PG_Tax",
-        "channel_username": "PG_Tax"
+        "source_url": "https://t.me/bankrotstvo_mustknow/669",
+        "channel_url": "https://t.me/s/bankrotstvo_mustknow",
+        "channel_username": "bankrotstvo_mustknow",
+        "channel_title": "Банкротство | Взгляд эксперта"
       }
     },
     {
@@ -187,8 +188,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3100-1-9f35ac2dbd5c-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/3100-1-9f35ac2dbd5c-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/3100-1-21cf2950996c-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/3100-1-21cf2950996c-v4.jpg"
         }
       ],
       "video_url": null,
