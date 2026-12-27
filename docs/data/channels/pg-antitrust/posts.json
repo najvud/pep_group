@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:02:33.980549+00:00",
+  "generated_at": "2026-12-27T01:21:57.728262+00:00",
   "site": {
     "channel_username": "PgAntitrust",
     "channel_title": "PG Antitrust | Антимонопольное право",
@@ -94,9 +94,10 @@
       "video_url": null,
       "tg_url": "https://t.me/PgAntitrust/1500",
       "forwarded_from": {
-        "source_url": "https://t.me/PgAntitrust/1500",
-        "channel_url": "https://t.me/s/PgAntitrust",
-        "channel_username": "PgAntitrust"
+        "source_url": "https://t.me/PG_Tax/3108",
+        "channel_url": "https://t.me/s/PG_Tax",
+        "channel_username": "PG_Tax",
+        "channel_title": "PG Tax | Налоги"
       }
     },
     {
@@ -188,9 +189,10 @@
       "video_url": null,
       "tg_url": "https://t.me/PgAntitrust/1495",
       "forwarded_from": {
-        "source_url": "https://t.me/PgAntitrust/1495",
-        "channel_url": "https://t.me/s/PgAntitrust",
-        "channel_username": "PgAntitrust"
+        "source_url": "https://t.me/bankrotstvo_mustknow/655",
+        "channel_url": "https://t.me/s/bankrotstvo_mustknow",
+        "channel_username": "bankrotstvo_mustknow",
+        "channel_title": "Банкротство | Взгляд эксперта"
       }
     },
     {
@@ -252,8 +254,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1489-1-4f5467df774e-v4.jpg",
-          "full_url": "data/channels/pg-antitrust/media/posts/1489-1-4f5467df774e-v4.jpg"
+          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1489-1-1141718ca02f-v4.jpg",
+          "full_url": "data/channels/pg-antitrust/media/posts/1489-1-1141718ca02f-v4.jpg"
         }
       ],
       "video_url": null,
@@ -277,9 +279,10 @@
       "video_url": null,
       "tg_url": "https://t.me/PgAntitrust/1488",
       "forwarded_from": {
-        "source_url": "https://t.me/PgAntitrust/1488",
-        "channel_url": "https://t.me/s/PgAntitrust",
-        "channel_username": "PgAntitrust"
+        "source_url": "https://t.me/bankrotstvo_mustknow/636",
+        "channel_url": "https://t.me/s/bankrotstvo_mustknow",
+        "channel_username": "bankrotstvo_mustknow",
+        "channel_title": "Банкротство | Взгляд эксперта"
       }
     },
     {
