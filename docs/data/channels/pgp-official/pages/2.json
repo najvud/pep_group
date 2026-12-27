@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:02:18.211042+00:00",
+  "generated_at": "2026-12-27T07:27:28.814536+00:00",
   "pagination": {
     "page": 2,
     "page_size": 16,
@@ -120,10 +120,9 @@
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/2077",
       "forwarded_from": {
-        "source_url": "https://t.me/PG_Tax/3068",
-        "channel_url": "https://t.me/s/PG_Tax",
-        "channel_username": "PG_Tax",
-        "channel_title": "PG Tax | Налоги"
+        "source_url": "https://t.me/pgp_official/2077",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official"
       }
     },
     {
@@ -197,10 +196,10 @@
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/2072",
       "forwarded_from": {
-        "source_url": "https://t.me/premiaLUD/409",
-        "channel_url": "https://t.me/s/premiaLUD",
-        "channel_username": "premiaLUD",
-        "channel_title": "Премия «Лучшие юридические департаменты»"
+        "source_url": "https://t.me/pgp_official/2072",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official",
+        "channel_title": "1:26\n\n  \n    Media is too big\n    VIEW IN TELEGRAM"
       }
     },
     {
@@ -233,10 +232,10 @@
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/2068",
       "forwarded_from": {
-        "source_url": "https://t.me/premiaLUD/387",
-        "channel_url": "https://t.me/s/premiaLUD",
-        "channel_username": "premiaLUD",
-        "channel_title": "Премия «Лучшие юридические департаменты»"
+        "source_url": "https://t.me/pgp_official/2068",
+        "channel_url": "https://t.me/s/pgp_official",
+        "channel_username": "pgp_official",
+        "channel_title": "1:04\n\n  \n    Media is too big\n    VIEW IN TELEGRAM"
       }
     },
     {
@@ -249,8 +248,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-1-5da66fc1bc91-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2063-1-5da66fc1bc91-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-1-480a058e222d-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2063-1-480a058e222d-v4.jpg"
         },
         {
           "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-2-aa952788f6f7-v4.jpg",
