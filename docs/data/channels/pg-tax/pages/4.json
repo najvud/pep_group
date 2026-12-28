@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:55:35.964769+00:00",
+  "generated_at": "2026-12-28T02:34:39.475741+00:00",
   "pagination": {
     "page": 4,
     "page_size": 16,
@@ -42,10 +42,9 @@
       "video_url": null,
       "tg_url": "https://t.me/PG_Tax/3075",
       "forwarded_from": {
-        "source_url": "https://t.me/pgp_official/2073",
-        "channel_url": "https://t.me/s/pgp_official",
-        "channel_username": "pgp_official",
-        "channel_title": "Pepeliaev Group | Пепеляев Групп"
+        "source_url": "https://t.me/PG_Tax/3075",
+        "channel_url": "https://t.me/s/PG_Tax",
+        "channel_username": "PG_Tax"
       }
     },
     {
@@ -209,10 +208,9 @@
       "video_url": null,
       "tg_url": "https://t.me/PG_Tax/3064",
       "forwarded_from": {
-        "source_url": "https://t.me/forbesrussia/103448",
-        "channel_url": "https://t.me/s/forbesrussia",
-        "channel_username": "forbesrussia",
-        "channel_title": "Forbes Russia"
+        "source_url": "https://t.me/PG_Tax/3064",
+        "channel_url": "https://t.me/s/PG_Tax",
+        "channel_username": "PG_Tax"
       }
     },
     {
