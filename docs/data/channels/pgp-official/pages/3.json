@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T20:58:21.588085+00:00",
+  "generated_at": "2026-12-31T01:32:17.369785+00:00",
   "pagination": {
     "page": 3,
     "page_size": 16,
-    "total_posts": 64,
-    "total_pages": 4
+    "total_posts": 66,
+    "total_pages": 5
   },
   "posts": [
     {
@@ -17,24 +17,24 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-1-50124bac656d-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2063-1-50124bac656d-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-1-03c2e9063bcc-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2063-1-03c2e9063bcc-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-2-7656a0bcbd57-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2063-2-7656a0bcbd57-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-2-48281fd3a131-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2063-2-48281fd3a131-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-3-cb81f0a65c4a-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2063-3-cb81f0a65c4a-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-3-33defa737556-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2063-3-33defa737556-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-4-bac13e771ad6-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2063-4-bac13e771ad6-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-4-9c8e259fe82e-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2063-4-9c8e259fe82e-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-5-93e27f603606-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2063-5-93e27f603606-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2063-5-a922bec6a6cc-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2063-5-a922bec6a6cc-v4.jpg"
         }
       ],
       "video_url": null,
@@ -51,12 +51,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2061-1-5adf1804dc3e-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2061-1-5adf1804dc3e-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2061-1-e6eaa80c337d-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2061-1-e6eaa80c337d-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2061-2-4cae0e3c3fb3-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2061-2-4cae0e3c3fb3-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2061-2-de66187a879f-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2061-2-de66187a879f-v4.jpg"
         }
       ],
       "video_url": null,
@@ -73,8 +73,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2060-1-04c8f016a2f3-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2060-1-04c8f016a2f3-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2060-1-767ea4877fdf-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2060-1-767ea4877fdf-v4.jpg"
         }
       ],
       "video_url": null,
@@ -91,8 +91,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2059-1-f938bb0e4f06-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2059-1-f938bb0e4f06-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2059-1-ad960d50ddea-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2059-1-ad960d50ddea-v4.jpg"
         }
       ],
       "video_url": null,
@@ -109,24 +109,24 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-1-83792339cb27-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2054-1-83792339cb27-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-1-b5b5371b679a-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2054-1-b5b5371b679a-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-2-aa7a920bdc81-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2054-2-aa7a920bdc81-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-2-5df238dbbc2b-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2054-2-5df238dbbc2b-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-3-3fc66e3b596b-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2054-3-3fc66e3b596b-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-3-75177a79d618-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2054-3-75177a79d618-v4.jpg"
         },
         {
           "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-4-2a4dd01c1fc2-v4.jpg",
           "full_url": "data/channels/pgp-official/media/posts/2054-4-2a4dd01c1fc2-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-5-5cde53839dcb-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2054-5-5cde53839dcb-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2054-5-94b815d093b2-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2054-5-94b815d093b2-v4.jpg"
         }
       ],
       "video_url": null,
@@ -161,8 +161,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2052-1-dd6f39802eba-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2052-1-dd6f39802eba-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2052-1-256e198d22f8-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2052-1-256e198d22f8-v4.jpg"
         }
       ],
       "video_url": null,
@@ -174,13 +174,13 @@
       "date": "2026-11-02T10:01:35+00:00",
       "text": "​​13 ноября Сергей Сосновский, партнер «Пепеляев Групп, выступит в рамках IV Большой юридической конференции КАДИС «Недвижимость как актив: актуальные вопросы земельного, гражданского и градостроительного права».\n\n✨ Компания «Пепеляев Групп» - информационный партнер мероприятия. \n\nВ центре внимания — правовые вопросы, связанные с объектами деловой и коммерческой недвижимости: земельными участками, производственными, торговыми и офисными объектами, инфраструктурой.\n\nСергей выступит на актуальную тему «Налоговые риски для застройщиков исходя из позиции налоговых органов в разных регионах».\n\nТакже среди ключевых тем конференции:\n\n✔️ Правовое сопровождение сделок с государственной недвижимостью: от аренды до выкупа и судебной защиты.\n\n✔️ Управление рисками при сделках с государственной недвижимостью.\n\n✔️ Возмещение убытков и выкуп земельных участков в случаях установления зон с особыми условиями использования территорий. \n\n✔️ Новый порядок изменения видов разрешенного использования земельного участка.\n\n✔️ Возможности редевелопмента объекта недвижимости без его реконструкции и др. \n\nМероприятие будет интересно, прежде всего, практикующим специалистам – представителям девелоперского и инвестиционного бизнеса.\n\nОрганизаторы: компания КАДИС — официальный представитель и разработчик КонсультантПлюс в Санкт-Петербурге.\n\n👉 Подробнее программе и условиях участия – по ссылке.",
       "text_html": "<a href=\"https://webappcsdfedsssd.controller.bot/media/files/6490755934/AgACAgIAAxkBAAILgGrkS4Ec0IWQq6mcWpzKNvgTv6pAAAITHmsb3GMgS-xsuvyDjwioAQADAgADeQADPQQ?sig=4A_f9wtjyO-eYyGGnjINC01AgksKPIh8EMZXRXFGwME\" target=\"_blank\" rel=\"noopener noreferrer\">​​</a>13 ноября Сергей Сосновский, партнер «Пепеляев Групп, выступит в рамках IV Большой юридической конференции КАДИС «Недвижимость как актив: актуальные вопросы земельного, гражданского и градостроительного права».<br><br>✨ Компания «Пепеляев Групп» - информационный партнер <a href=\"https://kadis.org/meropriyatiya/tematicheskie-seminary/yuridicheskaya-konferentsiya-ob-ekty-nedvizhimosti-aktualnye-voprosy-zakonodatelstva-13-11-2026?utm_source=partner&amp;amp;utm_medium=pepeliaev\" target=\"_blank\" rel=\"noopener noreferrer\">мероприятия</a>. <br><br>В центре внимания — правовые вопросы, связанные с объектами деловой и коммерческой недвижимости: земельными участками, производственными, торговыми и офисными объектами, инфраструктурой.<br><br>Сергей выступит на актуальную тему «Налоговые риски для застройщиков исходя из позиции налоговых органов в разных регионах».<br><br>Также среди ключевых тем конференции:<br><br>✔️ Правовое сопровождение сделок с государственной недвижимостью: от аренды до выкупа и судебной защиты.<br><br>✔️ Управление рисками при сделках с государственной недвижимостью.<br><br>✔️ Возмещение убытков и выкуп земельных участков в случаях установления зон с особыми условиями использования территорий. <br><br>✔️ Новый порядок изменения видов разрешенного использования земельного участка.<br><br>✔️ Возможности редевелопмента объекта недвижимости без его реконструкции и др. <br><br>Мероприятие будет интересно, прежде всего, практикующим специалистам – представителям девелоперского и инвестиционного бизнеса.<br><br>Организаторы: компания КАДИС — официальный представитель и разработчик КонсультантПлюс в Санкт-Петербурге.<br><br>👉 Подробнее программе и условиях участия – по <a href=\"https://kadis.org/meropriyatiya/tematicheskie-seminary/yuridicheskaya-konferentsiya-ob-ekty-nedvizhimosti-aktualnye-voprosy-zakonodatelstva-13-11-2026?utm_source=partner&amp;amp;utm_medium=pepeliaev\" target=\"_blank\" rel=\"noopener noreferrer\">ссылке</a>.",
-      "views": 970,
+      "views": 971,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2051-1-82a42b7fb0ab-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2051-1-82a42b7fb0ab-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2051-1-c46648080514-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2051-1-c46648080514-v4.jpg"
         }
       ],
       "video_url": null,
@@ -197,17 +197,17 @@
       "date": "2026-11-02T07:04:03+00:00",
       "text": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность \n\n☝️ Можно ли озвучить свою позицию?\n\nЧитайте в карточке правописания!\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность <br><br>☝️ Можно ли озвучить свою позицию?<br><br>Читайте в карточке правописания!<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 791,
+      "views": 792,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2049-1-9beb9f02fdef-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2049-1-9beb9f02fdef-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2049-1-6fc8ff96cbe6-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2049-1-6fc8ff96cbe6-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2049-2-6868c44e9b18-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2049-2-6868c44e9b18-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2049-2-eaedfcb48bb9-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2049-2-eaedfcb48bb9-v4.jpg"
         }
       ],
       "video_url": null,
@@ -224,8 +224,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2048-1-ff811ff5a2b6-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2048-1-ff811ff5a2b6-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2048-1-f8d29956e234-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2048-1-f8d29956e234-v4.jpg"
         }
       ],
       "video_url": null,
@@ -242,8 +242,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2047-1-4554b0f57986-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2047-1-4554b0f57986-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2047-1-06680055a568-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2047-1-06680055a568-v4.jpg"
         }
       ],
       "video_url": null,
@@ -260,8 +260,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2046-1-fc15748bb92d-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2046-1-fc15748bb92d-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2046-1-30c846c2e5f3-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2046-1-30c846c2e5f3-v4.jpg"
         }
       ],
       "video_url": null,
@@ -278,8 +278,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2045-1-e50e9d7d059f-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2045-1-e50e9d7d059f-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2045-1-dd6920827fab-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2045-1-dd6920827fab-v4.jpg"
         }
       ],
       "video_url": null,
@@ -296,8 +296,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2044-1-70bfe2923e8d-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2044-1-70bfe2923e8d-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2044-1-b0e2dcb07bc8-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2044-1-b0e2dcb07bc8-v4.jpg"
         }
       ],
       "video_url": null,
@@ -314,8 +314,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2043-1-045e99c15716-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2043-1-045e99c15716-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2043-1-037dd10a77cd-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2043-1-037dd10a77cd-v4.jpg"
         }
       ],
       "video_url": null,
@@ -341,8 +341,8 @@
           "full_url": "data/channels/pgp-official/media/posts/2041-1-4b5bbb6647e0-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2041-2-9569d2d6d41a-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2041-2-9569d2d6d41a-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2041-2-54ec1d0237e2-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2041-2-54ec1d0237e2-v4.jpg"
         }
       ],
       "video_url": null,
