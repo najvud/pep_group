@@ -1,12 +1,25 @@
 {
-  "generated_at": "2026-12-31T08:32:39.055169+00:00",
+  "generated_at": "2026-12-31T16:44:53.144002+00:00",
   "pagination": {
     "page": 11,
     "page_size": 16,
-    "total_posts": 174,
+    "total_posts": 172,
     "total_pages": 11
   },
   "posts": [
+    {
+      "id": 2959,
+      "date": "2026-10-06T11:23:06+00:00",
+      "text": "🔥 Масштабные поправки в Налоговый кодекс  По следам недавних новостей эксперты «Пепеляев Групп» разбирают законопроект № 617-9 в специальной серии алертов на сайте:  ▫️Общие положения Кодекса О расширении перечня налогов и обязательных платежей; об изменениях…",
+      "text_html": "🔥 Масштабные поправки в Налоговый кодекс  По следам недавних новостей эксперты «Пепеляев Групп» разбирают законопроект № 617-9 в специальной серии алертов на сайте:  ▫️Общие положения Кодекса О расширении перечня налогов и обязательных платежей; об изменениях…",
+      "views": 931,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [],
+      "video_url": null,
+      "tg_url": "https://t.me/PG_Tax/2959",
+      "forwarded_from": null
+    },
     {
       "id": 2958,
       "date": "2026-10-06T11:02:07+00:00",
@@ -17,8 +30,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2958-1-84a0e6c03dc8-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2958-1-84a0e6c03dc8-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2958-1-6c15abc18bf3-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2958-1-6c15abc18bf3-v4.jpg"
         }
       ],
       "video_url": null,
@@ -35,8 +48,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2957-1-6992e09a5ccb-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2957-1-6992e09a5ccb-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2957-1-81433b91c72e-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2957-1-81433b91c72e-v4.jpg"
         }
       ],
       "video_url": null,
@@ -53,8 +66,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2956-1-a491cae66431-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2956-1-a491cae66431-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2956-1-868d33304f0d-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2956-1-868d33304f0d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -76,8 +89,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2955-1-144c1a0f867a-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2955-1-144c1a0f867a-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2955-1-4b62dcee3c2c-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2955-1-4b62dcee3c2c-v4.jpg"
         }
       ],
       "video_url": null,
@@ -94,8 +107,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2954-1-dea31f5b6e04-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2954-1-dea31f5b6e04-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2954-1-ae80f41c2d32-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2954-1-ae80f41c2d32-v4.jpg"
         }
       ],
       "video_url": null,
@@ -112,8 +125,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2953-1-10c741830287-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2953-1-10c741830287-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2953-1-5612ae8e4ae1-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2953-1-5612ae8e4ae1-v4.jpg"
         }
       ],
       "video_url": null,
@@ -130,8 +143,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2952-1-503fc29bdc79-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2952-1-503fc29bdc79-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2952-1-614e5e4a34c5-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2952-1-614e5e4a34c5-v4.jpg"
         }
       ],
       "video_url": null,
@@ -148,8 +161,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2951-1-f2bd34d3d03c-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2951-1-f2bd34d3d03c-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2951-1-d09a3d1a2633-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2951-1-d09a3d1a2633-v4.jpg"
         }
       ],
       "video_url": null,
@@ -166,8 +179,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2950-1-8782180e302d-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2950-1-8782180e302d-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2950-1-0a2f0b3a03ae-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2950-1-0a2f0b3a03ae-v4.jpg"
         }
       ],
       "video_url": null,
@@ -184,8 +197,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2949-1-555428dd12e1-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2949-1-555428dd12e1-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2949-1-8e16adf81505-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2949-1-8e16adf81505-v4.jpg"
         }
       ],
       "video_url": null,
@@ -202,71 +215,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2948-1-0de5a00eedf5-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2948-1-0de5a00eedf5-v4.jpg"
+          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2948-1-7415e0e64c9b-v4.jpg",
+          "full_url": "data/channels/pg-tax/media/posts/2948-1-7415e0e64c9b-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/PG_Tax/2948",
-      "forwarded_from": null
-    },
-    {
-      "id": 2947,
-      "date": "2026-09-30T13:04:21+00:00",
-      "text": "🛟 Атака БПЛА: почему важно действовать сразу?\n\nПосле атаки перед предприятием одновременно стоят две задачи: \n\n▫️ как можно быстрее восстановить работу;\n▫️ сохранить доказательства, которые понадобятся через несколько недель или месяцев.\n\n❗️ Особое значение имеет причинная связь: у компании должна быть возможность показать не просто факт атаки БПЛА, а какое именно последствие она вызвала и какое конкретное обязательство вследствие этого невозможно было исполнить. \n\nВ каких ситуациях особенно важно действовать оперативно?\n\n🔘повреждено имущество, произошел пожар, авария или остановка производства;\n🔘 необходимо определить размер ущерба или событие является страховым случаем;\n🔘 предприятие не может исполнять обязательства перед контрагентами;\n🔘необходимо подтвердить обстоятельства непреодолимой силы или сформировать доказательства;\n🔘 возбуждено уголовное дело и требуется добиться признания компании потерпевшей.\n\n☝️ В таких ситуациях необходимо создать единую правовую стратегию – сохранить необходимые доказательства, минимизировать финансовые потери и создать правовую основу для последующего возмещения причиненного ущерба.\n\nПодробнее о том, что делать, если атака уже произошла, — на сайте «Пепеляев Групп»👉",
-      "text_html": "🛟 Атака БПЛА: почему важно действовать сразу?<br><br>После атаки перед предприятием одновременно стоят две задачи: <br><br>▫️ как можно быстрее восстановить работу;<br>▫️ сохранить доказательства, которые понадобятся через несколько недель или месяцев.<br><br>❗️ Особое значение имеет причинная связь: у компании должна быть возможность показать не просто факт атаки БПЛА, а какое именно последствие она вызвала и какое конкретное обязательство вследствие этого невозможно было исполнить. <br><br>В каких ситуациях особенно важно действовать оперативно?<br><br>🔘повреждено имущество, произошел пожар, авария или остановка производства;<br>🔘 необходимо определить размер ущерба или событие является страховым случаем;<br>🔘 предприятие не может исполнять обязательства перед контрагентами;<br>🔘необходимо подтвердить обстоятельства непреодолимой силы или сформировать доказательства;<br>🔘 возбуждено уголовное дело и требуется добиться признания компании потерпевшей.<br><br>☝️ В таких ситуациях необходимо создать единую правовую стратегию – сохранить необходимые доказательства, минимизировать финансовые потери и создать правовую основу для последующего возмещения причиненного ущерба.<br><br>Подробнее о том, что делать, если атака уже произошла, — <a href=\"https://www.pgplaw.ru/practice-and-industry/practices/sanktsii-yuridicheskaya-podderzhka-biznesa/yuridicheskaya-podderzhka-biznesa-posle-atak-bpla/\" target=\"_blank\" rel=\"noopener noreferrer\">на сайте «Пепеляев Групп»</a>👉",
-      "views": 864,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2947-1-898abefe1a99-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2947-1-898abefe1a99-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/PG_Tax/2947",
-      "forwarded_from": {
-        "source_url": "https://t.me/pgp_official/2015",
-        "channel_url": "https://t.me/s/pgp_official",
-        "channel_username": "pgp_official",
-        "channel_title": "Pepeliaev Group | Пепеляев Групп"
-      }
-    },
-    {
-      "id": 2946,
-      "date": "2026-09-30T11:03:14+00:00",
-      "text": "📚 Обновления сайта журнала «Налоговед» в августе\n\nОбращаем внимание на обновленную в августе информацию на сайте журнала «Налоговед» (по рубрикам):\n \n📎 КС РФ о налогах - коротко о постановлениях по делам «Корнер Казань» и гр. Бухмиллер И.Ф., Епифанова А.В.;\n📎 Решения судов ЕС по налогам - является ли дискриминационным регулирование, которое ставит резидентов третьих стран в худшее положение по сравнению с резидентами государств Евросоюза? На этот вопрос ответил Суд ЕС.\n\nПолезного чтения!\n\n#обновление_сайта_Налоговед",
-      "text_html": "📚 Обновления сайта журнала «Налоговед» в августе<br><br>Обращаем внимание на обновленную в августе информацию на сайте журнала «<a href=\"https://nalogoved.ru/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговед</a>» (по рубрикам):<br> <br>📎 КС РФ о налогах - <a href=\"https://nalogoved.ru/ks-rf-o/\" target=\"_blank\" rel=\"noopener noreferrer\">коротко</a> о постановлениях по делам «Корнер Казань» и гр. Бухмиллер И.Ф., Епифанова А.В.;<br>📎 Решения судов ЕС по налогам - является ли дискриминационным регулирование, которое ставит резидентов третьих стран в худшее положение по сравнению с резидентами государств Евросоюза? На этот вопрос <a href=\"https://nalogoved.ru/resheniya-suda-es/16790.html\" target=\"_blank\" rel=\"noopener noreferrer\">ответил</a> Суд ЕС.<br><br>Полезного чтения!<br><br>#обновление_сайта_Налоговед",
-      "views": 924,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2946-1-3ac65a0d9fea-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2946-1-3ac65a0d9fea-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/PG_Tax/2946",
-      "forwarded_from": null
-    },
-    {
-      "id": 2945,
-      "date": "2026-09-30T09:05:24+00:00",
-      "text": "✍️ Нормотворчество\n \n🔘Правительство РФ планирует донастроить систему налогообложения природной ренты — ввести налог в размере от дополнительного дохода, полученного в 2026 г., относительно уровня 2025 г.:\n   🔴для горно-металлургических компаний и производителей удобрений — в размере 30%;\n   🔴для золотодобывающих — в размере 20%. \n\n🛑 Если предложение будет принято, по оценке экспертов, в список могут войти «Норникель», «Полюс», «Селигдар», «Фосагро» и «Русал», которые могут выплатить в бюджет суммарно 100–150 млрд руб., в 2027 г. – 120–206 млрд руб., в 2028 г. – 120–217 млрд руб.\n \n🔘Ассоциация институциональных и розничных инвесторов (АИРИ) попросила Правительство РФ не облагать налогом на пассивные доходы ПИФы для розничных инвесторов, а для ПИФов, доступных только квалифицированным инвесторам, дифференцировать налоги в соответствии с параметрами таких фондов.\n \n🔘Минэкономразвития России разработало проект поправок в НК РФ, меняющий действующий механизм учета расходов компаний на НИОКР. \n\n🛑 Уточняются критерии отнесения работ к НИОКР: поддерживаться будут и чисто прикладные, новые уже не для науки, а лишь для самого налогоплательщика разработки, в том числе и воспроизводящие уже имеющиеся технологии. \n \n⚙️ Практика\n \n🔘Новость о введении налогообложения ПИФ спровоцировала отток 2,7 млрд руб. из ПИФов облигаций, денежного рынка и смешанных фондов.\n \n🔘ФНС России утвердила порядок взаимодействия ее территориальных органов с региональными омбудсменами (Приказ от 24.08.2026 №ЕД-1-9/605@). \n\nℹ️ Оно осуществляется посредством в т. ч. оказания содействия в проведении проверки обстоятельств, подлежащих выяснению при рассмотрении жалоб заявителей, представления сведений, документов, материалов и иной информации, необходимой для рассмотрения таких жалоб.\n\n#главные_налоговые_новости",
-      "text_html": "✍️ Нормотворчество<br> <br>🔘Правительство РФ <a href=\"https://www.vedomosti.ru/analytics/research/articles/2026/09/30/1232927-kakie-kompanii-mogut-zaplatit-nalog-na-sverhdohodi\" target=\"_blank\" rel=\"noopener noreferrer\">планирует</a> донастроить систему налогообложения природной ренты — ввести налог в размере от дополнительного дохода, полученного в 2026 г., относительно уровня 2025 г.:<br>   🔴для горно-металлургических компаний и производителей удобрений — в размере 30%;<br>   🔴для золотодобывающих — в размере 20%. <br><br>🛑 Если предложение будет принято, по оценке экспертов, в список могут войти «Норникель», «Полюс», «Селигдар», «Фосагро» и «Русал», которые могут выплатить в бюджет суммарно 100–150 млрд руб., в 2027 г. – 120–206 млрд руб., в 2028 г. – 120–217 млрд руб.<br> <br>🔘Ассоциация институциональных и розничных инвесторов (АИРИ) <a href=\"https://www.rbc.ru/quote/30/09/2026/6abba6669a794723ee8ff357\" target=\"_blank\" rel=\"noopener noreferrer\">попросила</a> Правительство РФ не облагать налогом на пассивные доходы ПИФы для розничных инвесторов, а для ПИФов, доступных только квалифицированным инвесторам, дифференцировать налоги в соответствии с параметрами таких фондов.<br> <br>🔘Минэкономразвития России <a href=\"https://www.kommersant.ru/doc/8989988?query=%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3\" target=\"_blank\" rel=\"noopener noreferrer\">разработало</a> проект поправок в НК РФ, меняющий действующий механизм учета расходов компаний на НИОКР. <br><br>🛑 Уточняются критерии отнесения работ к НИОКР: поддерживаться будут и чисто прикладные, новые уже не для науки, а лишь для самого налогоплательщика разработки, в том числе и воспроизводящие уже имеющиеся технологии. <br> <br>⚙️ Практика<br> <br>🔘Новость о введении налогообложения ПИФ <a href=\"https://www.vedomosti.ru/investments/articles/2026/09/29/1232786-novost-o-nalogooblozhenii-pifov-vizvala-rasprodazhu\" target=\"_blank\" rel=\"noopener noreferrer\">спровоцировала</a> отток 2,7 млрд руб. из ПИФов облигаций, денежного рынка и смешанных фондов.<br> <br>🔘ФНС России <a href=\"https://www.garant.ru/hotlaw/minfin/2252012/\" target=\"_blank\" rel=\"noopener noreferrer\">утвердила</a> порядок взаимодействия ее территориальных органов с региональными омбудсменами (Приказ от 24.08.2026 №<a href=\"http://publication.pravo.gov.ru/document/0001202609220016\" target=\"_blank\" rel=\"noopener noreferrer\">ЕД-1-9/605@</a>). <br><br>ℹ️ Оно осуществляется посредством в т. ч. оказания содействия в проведении проверки обстоятельств, подлежащих выяснению при рассмотрении жалоб заявителей, представления сведений, документов, материалов и иной информации, необходимой для рассмотрения таких жалоб.<br><br>#главные_налоговые_новости",
-      "views": 977,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-tax/media/posts/thumbs/2945-1-cfa9a78e6fb3-v4.jpg",
-          "full_url": "data/channels/pg-tax/media/posts/2945-1-cfa9a78e6fb3-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/PG_Tax/2945",
       "forwarded_from": null
     }
   ]

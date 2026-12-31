@@ -1,24 +1,46 @@
 {
-  "generated_at": "2026-12-31T08:31:50.433186+00:00",
+  "generated_at": "2026-12-31T16:42:24.382176+00:00",
   "pagination": {
     "page": 4,
     "page_size": 16,
-    "total_posts": 66,
+    "total_posts": 65,
     "total_pages": 5
   },
   "posts": [
+    {
+      "id": 2041,
+      "date": "2026-10-19T07:00:43+00:00",
+      "text": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность \n\n☝️ «Вы» или «вы». С прописной или со строчной?\n\nЧитайте в карточке правописания!\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
+      "text_html": "🔍 Новая неделя – новое правило в рубрике #PG_Грамотность <br><br>☝️ «Вы» или «вы». С прописной или со строчной?<br><br>Читайте в карточке правописания!<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
+      "views": 897,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2041-1-4b5bbb6647e0-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2041-1-4b5bbb6647e0-v4.jpg"
+        },
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2041-2-0b03cd050b0e-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2041-2-0b03cd050b0e-v4.jpg"
+        }
+      ],
+      "video_url": null,
+      "tg_url": "https://t.me/pgp_official/2041",
+      "forwarded_from": null
+    },
     {
       "id": 2040,
       "date": "2026-10-16T13:30:13+00:00",
       "text": "🏛 Валентина Орлова вновь вошла в состав Общественного совета при Роспатенте\n\nВалентина Орлова, партнёр, руководитель практики интеллектуальной собственности и товарных знаков «Пепеляев Групп», переизбрана в состав Общественного совета при Федеральной службе по интеллектуальной собственности (Роспатенте).\n\n▫️Валентина Владимировна входит в состав Общественного совета с 2019 года. На протяжении этого времени она принимает активное участие в его работе, выступая с экспертной оценкой актуальных вопросов в сфере интеллектуальной собственности и совершенствования правового регулирования.\n\n🔘Общественный совет при Роспатенте обеспечивает взаимодействие ведомства с профессиональным и экспертным сообществом, участвует в осуществлении общественного контроля за его деятельностью и обсуждении инициатив, направленных на развитие системы охраны и защиты интеллектуальной собственности.",
       "text_html": "🏛 Валентина Орлова вновь вошла в состав Общественного совета при Роспатенте<br><br><a href=\"https://www.pgplaw.ru/to-get-the-team/valentina-orlova/\" target=\"_blank\" rel=\"noopener noreferrer\">Валентина Орлова</a>, партнёр, руководитель практики интеллектуальной собственности и товарных знаков «Пепеляев Групп», переизбрана в состав Общественного совета при Федеральной службе по интеллектуальной собственности (Роспатенте).<br><br>▫️Валентина Владимировна входит в состав Общественного совета с 2019 года. На протяжении этого времени она принимает активное участие в его работе, выступая с экспертной оценкой актуальных вопросов в сфере интеллектуальной собственности и совершенствования правового регулирования.<br><br>🔘Общественный совет при Роспатенте обеспечивает взаимодействие ведомства с профессиональным и экспертным сообществом, участвует в осуществлении общественного контроля за его деятельностью и обсуждении инициатив, направленных на развитие системы охраны и защиты интеллектуальной собственности.",
-      "views": 967,
+      "views": 968,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2040-1-5277451a5aae-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2040-1-5277451a5aae-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2040-1-776d55fbfc7e-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2040-1-776d55fbfc7e-v4.jpg"
         }
       ],
       "video_url": null,
@@ -58,8 +80,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2038-1-5e82a304c18c-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2038-1-5e82a304c18c-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2038-1-7ca69d6ae346-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2038-1-7ca69d6ae346-v4.jpg"
         }
       ],
       "video_url": null,
@@ -76,8 +98,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2037-1-b53821bfcdf6-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2037-1-b53821bfcdf6-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2037-1-47cf9f1d842f-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2037-1-47cf9f1d842f-v4.jpg"
         }
       ],
       "video_url": null,
@@ -99,8 +121,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2036-1-61dcd9f9dadb-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2036-1-61dcd9f9dadb-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2036-1-5c9c7f37dfa4-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2036-1-5c9c7f37dfa4-v4.jpg"
         }
       ],
       "video_url": null,
@@ -112,13 +134,13 @@
       "date": "2026-10-09T10:02:11+00:00",
       "text": "🌍 «Пепеляев Групп» провела встречу с делегацией КНР во Владивостоке\n\n8 октября в Дальневосточном офисе «Пепеляев Групп» состоялась встреча с делегацией китайской провинции Хэйлунцзян.\n\n🎙Во встрече приняли участие Наталья Присекина, партнёр, руководитель Дальневосточного отделения «Пепеляев Групп», Лю Хуэй, заместитель секретаря Комитета КПК провинции Хэйлунцзян, секретарь политико-юридической комиссии, и г-н У Дэминь, Генеральный консул КНР во Владивостоке.\n\n💡Участники обсудили перспективы сотрудничества в сфере юридического сопровождения китайского бизнеса, а также вопросы взаимодействия в области арбитража и медиации.",
       "text_html": "🌍 «Пепеляев Групп» провела встречу с делегацией КНР во Владивостоке<br><br>8 октября в Дальневосточном офисе «Пепеляев Групп» состоялась встреча с делегацией китайской провинции Хэйлунцзян.<br><br>🎙Во встрече приняли участие <a href=\"https://www.pgplaw.ru/to-get-the-team/prisekina/\" target=\"_blank\" rel=\"noopener noreferrer\">Наталья Присекина</a>, партнёр, руководитель Дальневосточного отделения «Пепеляев Групп», Лю Хуэй, заместитель секретаря Комитета КПК провинции Хэйлунцзян, секретарь политико-юридической комиссии, и г-н У Дэминь, Генеральный консул КНР во Владивостоке.<br><br>💡Участники обсудили перспективы сотрудничества в сфере юридического сопровождения китайского бизнеса, а также вопросы взаимодействия в области арбитража и медиации.",
-      "views": 920,
+      "views": 921,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2035-1-ae7a44d0af4e-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2035-1-ae7a44d0af4e-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2035-1-cad7153cb304-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2035-1-cad7153cb304-v4.jpg"
         }
       ],
       "video_url": null,
@@ -130,13 +152,13 @@
       "date": "2026-10-08T10:32:41+00:00",
       "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️ Налоговые новости. Дайджест за 28 сентября – 4 октября 2026 г.\n\n▫️ СпецИнвестРежимы в Сибири и на Дальнем Востоке. Дайджест 28 сентября – 4 октября 2026 г.\n\n▫️ Ограничения и меры поддержки для бизнеса: дайджест за 21 сентября – 4 октября 2026 г.\n\n▫️ Банкротство: взгляд эксперта. Обзор № 341 за 1–7 октября 2026 г.\n\n▫️ Письма Минфина и ФНС, обновления сентября 2026 г.\n\nЭксперты «Пепеляев Групп» разбирают налоговый законопроект № 617-9 в специальной серии алертов на сайте:🔘 Общие положения Кодекса🔘Порядок учета и применения бонусного вычета расходов на НИОКР\n\n🔘 Новые налоговые правила для частных инвесторов\n\n🔘 НДФЛ для работодателей и страховые взносы\n\n🔘 ТЦО-отчетность и ответственность\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-05-10-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 28 сентября – 4 октября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/spec-invest-obzor/invest-news-digest-05-10-26/\" target=\"_blank\" rel=\"noopener noreferrer\">СпецИнвестРежимы в Сибири и на Дальнем Востоке. Дайджест 28 сентября – 4 октября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/sanctions-support-digest/support-digest-05-10-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Ограничения и меры поддержки для бизнеса: дайджест за 21 сентября – 4 октября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-07-10-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 341 за 1–7 октября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/pisma-minfina-i-fns-obnovleniya-sentyabrya-2026-g/\" target=\"_blank\" rel=\"noopener noreferrer\">Письма Минфина и ФНС, обновления сентября 2026 г.</a><br><br>Эксперты «Пепеляев Групп» разбирают налоговый законопроект № 617-9 в специальной серии алертов на сайте:🔘 <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-obshchie-polozheniya-kodeksa/\" target=\"_blank\" rel=\"noopener noreferrer\">Общие положения Кодекса</a>🔘<a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/bonusnii-vycheta-raskhodov-na-niokr/\" target=\"_blank\" rel=\"noopener noreferrer\">Порядок учета и применения бонусного вычета расходов на НИОКР</a><br><br>🔘 <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/chastnykh-investorov-zhdut-nalogovye-izmeneniya/\" target=\"_blank\" rel=\"noopener noreferrer\">Новые налоговые правила для частных инвесторов</a><br><br>🔘 <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-ndfl-dlya-rabotodateley-i-strakhovye-vznosy/\" target=\"_blank\" rel=\"noopener noreferrer\">НДФЛ для работодателей и страховые взносы</a><br><br>🔘 <a href=\"https://www.pgplaw.ru/analytics-and-brochures/alerts/izmeneniya-v-nk-rf-osen-2026-ttso-otchetnost-i-otvetstvennost/\" target=\"_blank\" rel=\"noopener noreferrer\">ТЦО-отчетность и ответственность</a><br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 922,
+      "views": 923,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2034-1-964da9bef4a6-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2034-1-964da9bef4a6-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2034-1-a7569aa17693-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2034-1-a7569aa17693-v4.jpg"
         }
       ],
       "video_url": null,
@@ -148,25 +170,25 @@
       "date": "2026-10-08T07:32:42+00:00",
       "text": "💰 Защитили производителя оборудования в споре о применении повышенной таможенной пошлины\n\nВ отношении ввезенных комплектующих вместо стандартной нулевой ставки таможенной пошлины Южная электронная таможня применила повышенную ставку (30% от таможенной стоимости). Основанием стало то, что таможня сочла неподтвержденным происхождение товаров: в сертификате о происхождении в качестве страны назначения была указана Беларусь, а грузополучателем – белорусский посредник, а не российская компания.\n\n▫️Юристы «Пепеляев Групп» разработали правовую позицию, согласно которой указание в сертификате Беларуси в качестве страны назначения и белорусского посредника в качестве грузополучателя не опровергает происхождение товаров.\n\nРассказываем подробнее о деле в карточках и на сайте 👉\n\n#pg_победы",
       "text_html": "💰 Защитили производителя оборудования в споре о применении повышенной таможенной пошлины<br><br>В отношении ввезенных комплектующих вместо стандартной нулевой ставки таможенной пошлины Южная электронная таможня применила повышенную ставку (30% от таможенной стоимости). Основанием стало то, что таможня сочла неподтвержденным происхождение товаров: в сертификате о происхождении в качестве страны назначения была указана Беларусь, а грузополучателем – белорусский посредник, а не российская компания.<br><br>▫️Юристы «Пепеляев Групп» разработали правовую позицию, согласно которой указание в сертификате Беларуси в качестве страны назначения и белорусского посредника в качестве грузополучателя не опровергает происхождение товаров.<br><br>Рассказываем подробнее о деле в карточках и <a href=\"https://www.pgplaw.ru/our-experience/256760/\" target=\"_blank\" rel=\"noopener noreferrer\">на сайте</a> 👉<br><br>#pg_победы",
-      "views": 782,
+      "views": 783,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-1-55dd00c11fca-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2030-1-55dd00c11fca-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-1-eee5aa54a2c6-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-1-eee5aa54a2c6-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-2-ce7a8dca9da7-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2030-2-ce7a8dca9da7-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-2-a52296fb3ad7-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-2-a52296fb3ad7-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-3-e34792962c2a-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2030-3-e34792962c2a-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-3-ceadd7e03f5f-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-3-ceadd7e03f5f-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-4-772955f977f1-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2030-4-772955f977f1-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-4-c2a5139f9cc3-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-4-c2a5139f9cc3-v4.jpg"
         }
       ],
       "video_url": null,
@@ -183,12 +205,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2028-1-513ca7f5f071-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2028-1-513ca7f5f071-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2028-1-fa461091eecd-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2028-1-fa461091eecd-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2028-2-3c77fb95e091-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2028-2-3c77fb95e091-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2028-2-64a6291050aa-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2028-2-64a6291050aa-v4.jpg"
         }
       ],
       "video_url": null,
@@ -205,8 +227,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2027-1-12c5f0c7697c-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2027-1-12c5f0c7697c-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2027-1-5b40905697c9-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2027-1-5b40905697c9-v4.jpg"
         }
       ],
       "video_url": null,
@@ -223,13 +245,13 @@
       "date": "2026-10-06T09:35:15+00:00",
       "text": "🎤Лидия Горшкова выступит на конференции Crypto & Trade Finance 2026\n\n20 октября партнёр, руководитель банковской и финансовой практики «Пепеляев Групп» Лидия Горшкова примет участие в конференции Crypto & Trade Finance 2026, организованной ICC Russia.\n\n🔍В рамках сессии «Правовой фарватер: цифровые активы между экспериментом и рынком» Лидия выступит с темой «Один цифровой мир – пять правовых языков».\n\nГде проходят границы между криптовалютой, цифровой валютой, цифровыми правами, цифровыми финансовыми активами и цифровым рублём – и как выбранная квалификация меняет режим сделки?\n\n▫️В своём выступлении Лидия расскажет, как изменился регуляторный ландшафт в 2026 году, как на практике определить правовую природу цифрового инструмента и где проходит граница между законными и незаконными операциями.\n\n🔴Дата: 20 октября 2026\n🔴Время: 10:00 – 18:00\n🔴Место: г. Москва, ул. Лесная, д. 7, БЦ «Белые сады»\n\n👉Подробнее о программе и регистрация – на сайте организатора.\nПо промокоду ICCRCRYPTO2010 - скидка для участников 20%.",
       "text_html": "🎤Лидия Горшкова выступит на конференции Crypto & Trade Finance 2026<br><br>20 октября партнёр, руководитель банковской и финансовой практики «Пепеляев Групп» <a href=\"https://www.pgplaw.ru/to-get-the-team/lidiya-gorshkova/\" target=\"_blank\" rel=\"noopener noreferrer\">Лидия Горшкова</a> примет участие в конференции Crypto & Trade Finance 2026, организованной ICC Russia.<br><br>🔍В рамках сессии «Правовой фарватер: цифровые активы между экспериментом и рынком» Лидия выступит с темой «Один цифровой мир – пять правовых языков».<br><br>Где проходят границы между криптовалютой, цифровой валютой, цифровыми правами, цифровыми финансовыми активами и цифровым рублём – и как выбранная квалификация меняет режим сделки?<br><br>▫️В своём выступлении Лидия расскажет, как изменился регуляторный ландшафт в 2026 году, как на практике определить правовую природу цифрового инструмента и где проходит граница между законными и незаконными операциями.<br><br>🔴Дата: 20 октября 2026<br>🔴Время: 10:00 – 18:00<br>🔴Место: г. Москва, ул. Лесная, д. 7, БЦ «Белые сады»<br><br>👉Подробнее о программе и регистрация – <a href=\"https://iccwbo.ru/crypto-trade-26\" target=\"_blank\" rel=\"noopener noreferrer\">на сайте организатора.</a><br>По промокоду ICCRCRYPTO2010 - скидка для участников 20%.",
-      "views": 839,
+      "views": 840,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2026-1-a75e2dd5fd3d-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2026-1-a75e2dd5fd3d-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2026-1-c1b15e528025-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2026-1-c1b15e528025-v4.jpg"
         }
       ],
       "video_url": null,
@@ -241,17 +263,17 @@
       "date": "2026-10-05T07:05:10+00:00",
       "text": "💡 Новая неделя – новое правило в рубрике #PGГрамотность\n\n🔘 Уплатить или оплатить. Какое слово выбрать?\n\nЧитайте в карточке правописания!\n\n🏢 Подписаться на рассылки | MAX | Приложение PG",
       "text_html": "💡 Новая неделя – новое правило в рубрике #PGГрамотность<br><br>🔘 Уплатить или оплатить. Какое слово выбрать?<br><br>Читайте в карточке правописания!<br><br>🏢 <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 767,
+      "views": 768,
       "comments_count": 0,
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2024-1-a63d86037802-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2024-1-a63d86037802-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2024-1-1a6d4a91920b-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2024-1-1a6d4a91920b-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2024-2-6ebf8dbe1673-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2024-2-6ebf8dbe1673-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2024-2-abecfd679a90-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2024-2-abecfd679a90-v4.jpg"
         }
       ],
       "video_url": null,
@@ -268,8 +290,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2021-1-64442a540ef1-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2021-1-64442a540ef1-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2021-1-5d438026ddea-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2021-1-5d438026ddea-v4.jpg"
         }
       ],
       "video_url": null,
@@ -286,8 +308,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2020-1-ef33b413aa49-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2020-1-ef33b413aa49-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2020-1-aca6add3b469-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2020-1-aca6add3b469-v4.jpg"
         }
       ],
       "video_url": null,
@@ -304,34 +326,16 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2018-1-b4932bf72642-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2018-1-b4932bf72642-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2018-1-dc05d42729cd-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2018-1-dc05d42729cd-v4.jpg"
         },
         {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2018-2-9d5c56cbdfa9-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2018-2-9d5c56cbdfa9-v4.jpg"
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2018-2-a714879594c6-v4.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2018-2-a714879594c6-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/pgp_official/2018",
-      "forwarded_from": null
-    },
-    {
-      "id": 2017,
-      "date": "2026-10-01T10:00:39+00:00",
-      "text": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»\n\nЧто изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?\n\n▫️ Антимонопольные новости. Дайджест за 17 августа – 20 сентября 2026 г.\n\n▫️ Налоговые новости. Дайджест за 21–27 сентября 2026 г.\n\n▫️ Банкротство: взгляд эксперта. Обзор № 340 за 24–30 сентября 2026 г.\n\n▫️ Налоговые НПА: обзор за 3 квартал 2026 г.\n\n#pg_обзоры_недели\n\n☝️ Подписаться на рассылки | MAX | Приложение PG",
-      "text_html": "🏢 Еженедельная подборка обзоров от практик «Пепеляев Групп»<br><br>Что изменилось за последнюю неделю, и на что стоит обратить внимание бизнесу?<br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/antitrust-reviews/antitrust-digest-26-09-25/\" target=\"_blank\" rel=\"noopener noreferrer\">Антимонопольные новости. Дайджест за 17 августа – 20 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/tax-news-digest-28-09-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые новости. Дайджест за 21–27 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/bankruptcy-must-read/bankruptcy-digest-30-09-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Банкротство: взгляд эксперта. Обзор № 340 за 24–30 сентября 2026 г.</a><br><br>▫️ <a href=\"https://www.pgplaw.ru/analytics-and-brochures/tax-reviews/nalogovye-npa-obzor-za-3-kvartal-2026-g/\" target=\"_blank\" rel=\"noopener noreferrer\">Налоговые НПА: обзор за 3 квартал 2026 г.</a><br><br>#pg_обзоры_недели<br><br>☝️ <a href=\"https://www.pgplaw.ru/subscribe/\" target=\"_blank\" rel=\"noopener noreferrer\">Подписаться на рассылки |</a> <a href=\"https://max.ru/id7707301372_biz\" target=\"_blank\" rel=\"noopener noreferrer\">MAX |</a> <a href=\"https://t.me/pgp_official/1769\" target=\"_blank\" rel=\"noopener noreferrer\">Приложение PG</a>",
-      "views": 668,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2017-1-1a73dedb48bf-v4.jpg",
-          "full_url": "data/channels/pgp-official/media/posts/2017-1-1a73dedb48bf-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgp_official/2017",
       "forwarded_from": null
     }
   ]
