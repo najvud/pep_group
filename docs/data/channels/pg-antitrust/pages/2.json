@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:16:08.756379+00:00",
+  "generated_at": "2027-01-01T10:21:47.921868+00:00",
   "pagination": {
     "page": 2,
     "page_size": 16,
@@ -108,10 +108,9 @@
       "video_url": null,
       "tg_url": "https://t.me/PgAntitrust/1480",
       "forwarded_from": {
-        "source_url": "https://t.me/pgp_official/2046",
-        "channel_url": "https://t.me/s/pgp_official",
-        "channel_username": "pgp_official",
-        "channel_title": "Pepeliaev Group | Пепеляев Групп"
+        "source_url": "https://t.me/PgAntitrust/1480",
+        "channel_url": "https://t.me/s/PgAntitrust",
+        "channel_username": "PgAntitrust"
       }
     },
     {
@@ -124,8 +123,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1479-1-8ba3511a991c-v4.jpg",
-          "full_url": "data/channels/pg-antitrust/media/posts/1479-1-8ba3511a991c-v4.jpg"
+          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1479-1-f78af6eb9b60-v4.jpg",
+          "full_url": "data/channels/pg-antitrust/media/posts/1479-1-f78af6eb9b60-v4.jpg"
         }
       ],
       "video_url": null,
@@ -196,17 +195,16 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1475-1-c6a242c8e6e5-v4.jpg",
-          "full_url": "data/channels/pg-antitrust/media/posts/1475-1-c6a242c8e6e5-v4.jpg"
+          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1475-1-9d67d6483e13-v4.jpg",
+          "full_url": "data/channels/pg-antitrust/media/posts/1475-1-9d67d6483e13-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/PgAntitrust/1475",
       "forwarded_from": {
-        "source_url": "https://t.me/pgp_official/2015",
-        "channel_url": "https://t.me/s/pgp_official",
-        "channel_username": "pgp_official",
-        "channel_title": "Pepeliaev Group | Пепеляев Групп"
+        "source_url": "https://t.me/PgAntitrust/1475",
+        "channel_url": "https://t.me/s/PgAntitrust",
+        "channel_username": "PgAntitrust"
       }
     },
     {
@@ -237,8 +235,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1473-1-9fb09a4d5e2c-v4.jpg",
-          "full_url": "data/channels/pg-antitrust/media/posts/1473-1-9fb09a4d5e2c-v4.jpg"
+          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1473-1-fd6195f1fcef-v4.jpg",
+          "full_url": "data/channels/pg-antitrust/media/posts/1473-1-fd6195f1fcef-v4.jpg"
         }
       ],
       "video_url": null,
