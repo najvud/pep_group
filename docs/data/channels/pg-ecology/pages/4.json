@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T23:56:14.769428+00:00",
+  "generated_at": "2027-01-02T04:27:46.672511+00:00",
   "pagination": {
     "page": 4,
     "page_size": 16,
-    "total_posts": 57,
+    "total_posts": 56,
     "total_pages": 4
   },
   "posts": [
@@ -30,8 +30,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1435-1-4e3ce145fb93-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1435-1-4e3ce145fb93-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1435-1-1343b9c1aae8-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1435-1-1343b9c1aae8-v4.jpg"
         }
       ],
       "video_url": null,
@@ -61,8 +61,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1433-1-67af25a05544-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1433-1-67af25a05544-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1433-1-7fa3ceab20dd-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1433-1-7fa3ceab20dd-v4.jpg"
         }
       ],
       "video_url": null,
@@ -79,8 +79,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1432-1-12702327d0ca-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1432-1-12702327d0ca-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1432-1-d02aca9cec95-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1432-1-d02aca9cec95-v4.jpg"
         }
       ],
       "video_url": null,
@@ -97,8 +97,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1431-1-831e62e08835-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1431-1-831e62e08835-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1431-1-c7e90029813c-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1431-1-c7e90029813c-v4.jpg"
         }
       ],
       "video_url": null,
@@ -128,30 +128,12 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1429-1-0bf8d029ebc9-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1429-1-0bf8d029ebc9-v4.jpg"
+          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1429-1-5b302c69cc02-v4.jpg",
+          "full_url": "data/channels/pg-ecology/media/posts/1429-1-5b302c69cc02-v4.jpg"
         }
       ],
       "video_url": null,
       "tg_url": "https://t.me/pgecology/1429",
-      "forwarded_from": null
-    },
-    {
-      "id": 1428,
-      "date": "2026-10-02T04:00:04+00:00",
-      "text": "#РешаемСпор\n\n⚔️Росприроднадзор заявил иск о взыскании вреда почвам, в результате перекрытия искусственными сооружениями (иловыми картами).\n\n🛡️Ответчик возразил, что иловые площадки относятся к инженерным сооружениям для обработки и обезвоживания осадка сточных вод и не являются объектами размещения отходов, значит, исчисление вреда необоснованно.\n\nА как считаете Вы\n\n1️⃣ размещение на земельном участке сооружения для экологически безопасного обращения с осадками очистки сточных вод, не является основанием для исчисления вреда;\n\n2️⃣ исчисление вреда по Методике № 238 предусмотрено не только за перекрытие почв отходами, но и любыми искусственными покрытиями и (или) объектами.",
-      "text_html": "#РешаемСпор<br><br>⚔️Росприроднадзор заявил иск о взыскании вреда почвам, в результате перекрытия искусственными сооружениями (иловыми картами).<br><br>🛡️Ответчик возразил, что иловые площадки относятся к инженерным сооружениям для обработки и обезвоживания осадка сточных вод и не являются объектами размещения отходов, значит, исчисление вреда необоснованно.<br><br>А как считаете Вы<br><br>1️⃣ размещение на земельном участке сооружения для экологически безопасного обращения с осадками очистки сточных вод, не является основанием для исчисления вреда;<br><br>2️⃣ исчисление вреда по Методике № 238 предусмотрено не только за перекрытие почв отходами, но и любыми искусственными покрытиями и (или) объектами.",
-      "views": 351,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-ecology/media/posts/thumbs/1428-1-59a8c3188fec-v4.jpg",
-          "full_url": "data/channels/pg-ecology/media/posts/1428-1-59a8c3188fec-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgecology/1428",
       "forwarded_from": null
     }
   ]
