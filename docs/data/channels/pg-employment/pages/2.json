@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T23:56:48.869016+00:00",
+  "generated_at": "2027-01-02T11:43:23.702083+00:00",
   "pagination": {
     "page": 2,
     "page_size": 16,
-    "total_posts": 31,
+    "total_posts": 30,
     "total_pages": 2
   },
   "posts": [
@@ -56,8 +56,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-employment/media/posts/thumbs/2028-1-06c697dd2bad-v4.jpg",
-          "full_url": "data/channels/pg-employment/media/posts/2028-1-06c697dd2bad-v4.jpg"
+          "thumb_url": "data/channels/pg-employment/media/posts/thumbs/2028-1-c54eb10ff08d-v4.jpg",
+          "full_url": "data/channels/pg-employment/media/posts/2028-1-c54eb10ff08d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -100,8 +100,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-employment/media/posts/thumbs/2025-1-1b7051f4c0ab-v4.jpg",
-          "full_url": "data/channels/pg-employment/media/posts/2025-1-1b7051f4c0ab-v4.jpg"
+          "thumb_url": "data/channels/pg-employment/media/posts/thumbs/2025-1-5a899dfc6a2e-v4.jpg",
+          "full_url": "data/channels/pg-employment/media/posts/2025-1-5a899dfc6a2e-v4.jpg"
         }
       ],
       "video_url": null,
@@ -118,8 +118,8 @@
       "comments_url": null,
       "photos": [
         {
-          "thumb_url": "data/channels/pg-employment/media/posts/thumbs/2024-1-a29508fa1f9d-v4.jpg",
-          "full_url": "data/channels/pg-employment/media/posts/2024-1-a29508fa1f9d-v4.jpg"
+          "thumb_url": "data/channels/pg-employment/media/posts/thumbs/2024-1-20f99bf4c80d-v4.jpg",
+          "full_url": "data/channels/pg-employment/media/posts/2024-1-20f99bf4c80d-v4.jpg"
         }
       ],
       "video_url": null,
@@ -202,24 +202,6 @@
       "photos": [],
       "video_url": null,
       "tg_url": "https://t.me/pgEmployment/2018",
-      "forwarded_from": null
-    },
-    {
-      "id": 2017,
-      "date": "2026-10-02T09:30:55+00:00",
-      "text": "🗓 Приглашаем принять участие в заседании Комплаенс Клуба – ведущей дискуссионно-экспертной площадки для обсуждения современных тенденций и перспектив развития антикоррупционного и иных видов комплаенса. \n\nВ рамках дискуссии рассмотрим практические вопросы применения дисциплинарных мер в ситуациях конфликта интересов и связанные с этим трудовые и комплаенс-риски компаний. \n\nТакже обсудим:\n\n▫️ Где проходит граница между частным интересом работника и нарушением трудовых обязанностей? \n\n▫️ Какие меры вправе применять работодатель и как обеспечить обоснованность принимаемых решений?\n\nВ центре внимания — взаимодействие трудовых и комплаенс-процедур, выявление и урегулирование конфликтов интересов, проведение служебных проверок, документирование нарушений, оценка тяжести проступка и соразмерности взыскания, а также типичные ошибки работодателей и подходы судебной практики.\n\n🗓 Дата: 20 октября 2026 г.\n\n📍 Место: офис «Пепеляев Групп»\n\nРегистрация доступна по ссылке 👉\n\n#pg_мероприятия",
-      "text_html": "🗓 Приглашаем принять участие в заседании Комплаенс Клуба – ведущей дискуссионно-экспертной площадки для обсуждения современных тенденций и перспектив развития антикоррупционного и иных видов комплаенса. <br><br>В рамках дискуссии рассмотрим практические вопросы применения дисциплинарных мер в ситуациях конфликта интересов и связанные с этим трудовые и комплаенс-риски компаний. <br><br>Также обсудим:<br><br>▫️ Где проходит граница между частным интересом работника и нарушением трудовых обязанностей? <br><br>▫️ Какие меры вправе применять работодатель и как обеспечить обоснованность принимаемых решений?<br><br>В центре внимания — взаимодействие трудовых и комплаенс-процедур, выявление и урегулирование конфликтов интересов, проведение служебных проверок, документирование нарушений, оценка тяжести проступка и соразмерности взыскания, а также типичные ошибки работодателей и подходы судебной практики.<br><br>🗓 Дата: 20 октября 2026 г.<br><br>📍 Место: офис «Пепеляев Групп»<br><br>Регистрация доступна <a href=\"https://www.pgplaw.ru/events/upcoming-events/primenenie-distsiplinarnykh-mer-pri-konflikte-interesov-riski-kompaniy-i-luchshie-praktiki/\" target=\"_blank\" rel=\"noopener noreferrer\">по ссылке</a> 👉<br><br>#pg_мероприятия",
-      "views": 1810,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-employment/media/posts/thumbs/2017-1-6e26b7b113e1-v4.jpg",
-          "full_url": "data/channels/pg-employment/media/posts/2017-1-6e26b7b113e1-v4.jpg"
-        }
-      ],
-      "video_url": null,
-      "tg_url": "https://t.me/pgEmployment/2017",
       "forwarded_from": null
     }
   ]
